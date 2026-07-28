@@ -1332,6 +1332,7 @@
     document.querySelectorAll('.jumplist').forEach(el => el.classList.remove('visible'));
     const jl = document.getElementById('jump-' + id);
     if (jl) jl.classList.add('visible');
+    window.scrollTo(0, 0);
   }
   function toggleStep(headerEl) {
     headerEl.parentElement.classList.toggle('open');

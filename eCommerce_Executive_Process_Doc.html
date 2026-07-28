@@ -2027,6 +2027,7 @@
     btn.classList.add('active');
     document.querySelectorAll('.jumplist').forEach(el => el.classList.remove('visible'));
     document.getElementById('jump-' + id).classList.add('visible');
+    window.scrollTo(0, 0);
   }
   function toggleStep(headerEl) {
     headerEl.parentElement.classList.toggle('open');
