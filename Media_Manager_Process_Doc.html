@@ -317,6 +317,19 @@
       <a href="#s6-metrics">Metrics</a>
       <a href="#s6-related">Related Documents</a>
     </div>
+
+    <button class="section-tab" data-tab="section7" onclick="showTab('section7', this)">Section 7: Weekly Performance Check-In</button>
+    <div class="jumplist" id="jump-section7">
+      <a href="#s7-purpose">Purpose</a>
+      <a href="#s7-scope">Scope</a>
+      <a href="#s7-attendees">Attendees</a>
+      <a href="#s7-prep">Pre-Meeting Preparation</a>
+      <a href="#s7-snapshot">Data Snapshot Template</a>
+      <a href="#s7-agenda">Meeting Agenda</a>
+      <a href="#s7-postmtg">Post-Meeting Actions</a>
+      <a href="#s7-exceptions">Exceptions &amp; Edge Cases</a>
+      <a href="#s7-metrics">Metrics</a>
+    </div>
   </nav>
 
   <main>
@@ -1662,6 +1675,261 @@
       </div>
 
     </div><!-- /section6 -->
+
+    <!-- ================= SECTION 7: WEEKLY PERFORMANCE CHECK-IN ================= -->
+    <div class="tab-content" id="section7">
+
+      <div class="card" id="s7-purpose">
+        <h2>Purpose</h2>
+        <p>This meeting exists so the Media Manager gives the eCommerce Manager a clear, structured view of paid media performance every week — what campaigns are producing results, what is not, where money was spent, what the data says about landing pages and conversion, and what decisions need to be made. It is a 1-hour working session, not a status update. The outcome is a shared understanding of performance and a list of agreed actions for the following week.</p>
+        <div class="quote">This is distinct from the Section 6 Creative Performance Sync — that meeting is about creative refresh decisions. This one is about commercial performance: spend, efficiency, conversion, and ROI.</div>
+      </div>
+
+      <div class="card" id="s7-scope">
+        <h2>Scope</h2>
+        <div class="scope-cols">
+          <div>
+            <h4>In Scope</h4>
+            <ul class="plain">
+              <li>Weekly paid media performance review across Meta, Google, and TikTok</li>
+              <li>Budget pacing — spend to date vs monthly budget allocation per brand</li>
+              <li>Campaign-level ROAS, CPC, CTR, CPM, and frequency</li>
+              <li>Landing page traffic analysis — which pages users arrive on, where they drop off</li>
+              <li>CRO flag-raising — pages with poor conversion rates that need attention</li>
+              <li>Observed AOV and conversion rate vs expected targets</li>
+              <li>Ad quality and relevance scores</li>
+              <li>Scale / pause / test decisions for the following week</li>
+              <li>Brands covered: <strong>Shortcutx</strong> and <strong>Tradishot</strong> (Solulu Beauty to be added in a future phase)</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Out of Scope</h4>
+            <ul class="plain">
+              <li>Creative refresh decisions — handled in Section 6 (Weekly Creative Performance Sync)</li>
+              <li>Campaign brief or concept development</li>
+              <li>Shopee marketplace performance — tracked separately by eCommerce Manager</li>
+              <li>KOL or content decisions</li>
+              <li>Unit economics modelling — covered in Section 1 pre-plan sign-off process</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="s7-attendees">
+        <h2>Attendees</h2>
+        <table class="data">
+          <tr><th>Role</th><th>Attendance</th><th>Responsibility in the Meeting</th></tr>
+          <tr>
+            <td><span class="badge badge-mm">Media Manager</span></td>
+            <td>Required — meeting lead</td>
+            <td>Prepares and presents all data. Drives the agenda. Proposes scale / pause / test decisions. Records action items.</td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-em">eCommerce Manager</span></td>
+            <td>Required</td>
+            <td>Provides marketplace context (platform sales, conversion signals from Shopee). Validates AOV observations. Confirms or challenges proposed actions based on ground-level eCommerce data. Owns CRO flags that go to the website or product listing.</td>
+          </tr>
+        </table>
+        <p class="note" style="margin-top:1rem;">Head of Marketing is <em>not</em> a standing attendee. The MM escalates decisions that exceed authority or budget thresholds to HoM separately after the check-in.</p>
+      </div>
+
+      <div class="card" id="s7-prep">
+        <h2>Pre-Meeting Preparation</h2>
+        <p>The Media Manager must pull and organise the following data <strong>before the meeting starts</strong>. Do not arrive at the check-in without this ready. Allow at least 45–60 minutes of prep time before the meeting.</p>
+
+        <h3>For Each Brand (Shortcutx &amp; Tradishot)</h3>
+        <table class="data">
+          <tr><th>Data Point</th><th>Where to Pull From</th><th>What to Note</th></tr>
+          <tr><td>Total spend for the week</td><td>Meta Ads Manager / Google Ads / TikTok Ads Manager</td><td>Split by platform. Flag if pacing is ahead or behind monthly budget.</td></tr>
+          <tr><td>Budget remaining this month</td><td>Budget tracker (Section 4 process)</td><td>How many weeks left and how much remaining — is pacing sustainable?</td></tr>
+          <tr><td>ROAS by campaign</td><td>Ads Manager — campaign view</td><td>Top 3 performing campaigns. Bottom 3. Flag anything below the ROAS threshold.</td></tr>
+          <tr><td>CPC, CTR, CPM, Frequency</td><td>Ads Manager — ad set / ad level</td><td>Frequency above 3 = creative fatigue risk. Flag for Section 6 if confirmed.</td></tr>
+          <tr><td>Conversion rate (website)</td><td>GA4 / Google Data Studio</td><td>Overall CVR for the week. Compare to prior week and to the monthly average.</td></tr>
+          <tr><td>Top landing pages by sessions</td><td>GA4 → Landing Pages report</td><td>Which pages paid traffic arrives at. Note bounce rates and exit rates per page.</td></tr>
+          <tr><td>Conversion rate by landing page</td><td>GA4 → Landing Pages + Goals</td><td>Flag pages with high traffic but low CVR — these are CRO candidates.</td></tr>
+          <tr><td>Observed AOV</td><td>Shopify Analytics or GA4 E-commerce</td><td>Compare to target AOV. Note any deviation and possible cause (promo, product mix, bundle uptake).</td></tr>
+          <tr><td>Ad quality / relevance scores</td><td>Meta: Ad relevance diagnostics. Google: Quality Score. TikTok: Creative performance ranking.</td><td>Flag any ad showing Below Average across quality, engagement, or conversion ranking.</td></tr>
+        </table>
+
+        <h3 style="margin-top:1.5rem;">Before You Walk In — Checklist</h3>
+        <ul class="plain" style="columns:2;gap:2rem;">
+          <li>☐ Weekly spend pulled for both brands, split by platform</li>
+          <li>☐ Budget pacing calculated — weeks remaining vs budget remaining</li>
+          <li>☐ Top 3 + bottom 3 campaigns identified per brand</li>
+          <li>☐ ROAS flagged against threshold for each brand</li>
+          <li>☐ CVR for the week pulled from GA4 and compared to prior week</li>
+          <li>☐ Landing page report pulled — sessions, bounce rate, CVR by page</li>
+          <li>☐ CRO flags identified (high traffic, low CVR pages)</li>
+          <li>☐ AOV pulled from Shopify/GA4 and compared to target</li>
+          <li>☐ Ad quality scores checked across Meta, Google, TikTok</li>
+          <li>☐ Last week's action items reviewed — what was actioned, what wasn't</li>
+        </ul>
+      </div>
+
+      <div class="card" id="s7-snapshot">
+        <h2>Data Snapshot Template</h2>
+        <p>Bring this table to the meeting — one column per brand, filled in before you arrive. It gives attendees a shared view in the first 2 minutes of each brand's segment without needing to navigate dashboards live.</p>
+        <table class="data">
+          <tr>
+            <th>Metric</th>
+            <th>Source</th>
+            <th>Shortcutx</th>
+            <th>Tradishot</th>
+            <th>Solulu (future)</th>
+          </tr>
+          <tr><td>Total spend (week)</td><td>Ads Manager</td><td></td><td></td><td>—</td></tr>
+          <tr><td>Budget remaining (month)</td><td>Budget tracker</td><td></td><td></td><td>—</td></tr>
+          <tr><td>Pacing status</td><td>Budget tracker</td><td>On track / Ahead / Behind</td><td>On track / Ahead / Behind</td><td>—</td></tr>
+          <tr><td>Overall ROAS</td><td>Ads Manager</td><td></td><td></td><td>—</td></tr>
+          <tr><td>ROAS vs threshold</td><td>Section 1 plan</td><td>Above / Below</td><td>Above / Below</td><td>—</td></tr>
+          <tr><td>Top campaign (name + ROAS)</td><td>Ads Manager</td><td></td><td></td><td>—</td></tr>
+          <tr><td>Worst campaign (name + ROAS)</td><td>Ads Manager</td><td></td><td></td><td>—</td></tr>
+          <tr><td>CPC</td><td>Ads Manager</td><td></td><td></td><td>—</td></tr>
+          <tr><td>CTR</td><td>Ads Manager</td><td></td><td></td><td>—</td></tr>
+          <tr><td>CPM</td><td>Ads Manager</td><td></td><td></td><td>—</td></tr>
+          <tr><td>Highest frequency ad set</td><td>Meta Ads Manager</td><td></td><td></td><td>—</td></tr>
+          <tr><td>Conversion rate (website)</td><td>GA4</td><td></td><td></td><td>—</td></tr>
+          <tr><td>CVR vs prior week</td><td>GA4</td><td>↑ / ↓ / → %</td><td>↑ / ↓ / → %</td><td>—</td></tr>
+          <tr><td>Top landing page (sessions)</td><td>GA4</td><td></td><td></td><td>—</td></tr>
+          <tr><td>Lowest CVR landing page</td><td>GA4</td><td></td><td></td><td>—</td></tr>
+          <tr><td>Observed AOV</td><td>Shopify / GA4</td><td></td><td></td><td>—</td></tr>
+          <tr><td>AOV vs target</td><td>Section 1 plan</td><td>Above / Below / On target</td><td>Above / Below / On target</td><td>—</td></tr>
+          <tr><td>Ad quality flag</td><td>Meta / Google / TikTok</td><td>None / [Ad name flagged]</td><td>None / [Ad name flagged]</td><td>—</td></tr>
+          <tr><td>Proposed action for next week</td><td>MM judgement</td><td></td><td></td><td>—</td></tr>
+        </table>
+      </div>
+
+      <div class="card" id="s7-agenda">
+        <h2>Meeting Agenda</h2>
+        <p>Total: 1 hour. MM leads throughout. eCommerce Manager should come prepared with platform-side context (Shopee performance, fulfilment signals, any product issues affecting conversion).</p>
+        <table class="data">
+          <tr><th style="width:14%;">Time</th><th style="width:22%;">Segment</th><th>What Gets Covered</th><th style="width:18%;">Who Leads</th></tr>
+
+          <tr style="background:var(--blue-light);">
+            <td><strong>0:00 – 0:05</strong></td>
+            <td><strong>Opening</strong></td>
+            <td>Quick recap of last week's agreed actions — what was done, what is still open. Flag any carry-overs that affect this week's plan.</td>
+            <td>MM</td>
+          </tr>
+
+          <tr>
+            <td colspan="4" style="background:#f5f0ef;font-weight:700;font-size:0.85rem;letter-spacing:0.04em;padding:8px 12px;">SHORTCUTX — 25 minutes</td>
+          </tr>
+          <tr>
+            <td>0:05 – 0:08</td>
+            <td>Spend &amp; Pacing</td>
+            <td>Total spend for the week by platform. Pacing against monthly budget — on track, ahead, or behind. Flag immediately if overpacing or underpacing significantly.</td>
+            <td>MM presents</td>
+          </tr>
+          <tr>
+            <td>0:08 – 0:16</td>
+            <td>Campaign Performance</td>
+            <td>Walk through the data snapshot: overall ROAS, top 3 performing campaigns (name, spend, ROAS), bottom 3 (name, spend, ROAS). Identify what to scale, what to pause, what to watch. Note any campaigns approaching budget cap.</td>
+            <td>MM presents / eCM validates</td>
+          </tr>
+          <tr>
+            <td>0:16 – 0:21</td>
+            <td>Landing Pages &amp; CRO</td>
+            <td>Which pages paid traffic is arriving at. Sessions and bounce rate per landing page. Conversion rate by page — flag any page with high traffic but poor CVR as a CRO candidate. Agree whether the flag goes to the DMM or needs further investigation first.</td>
+            <td>MM presents / eCM discusses</td>
+          </tr>
+          <tr>
+            <td>0:21 – 0:26</td>
+            <td>Key Metrics: CVR · AOV · Ad Quality</td>
+            <td>Overall website conversion rate vs prior week and target. Observed AOV vs target — note if promo or bundle mechanics are distorting it. Ad quality / relevance scores — flag any Below Average rating and discuss whether it is a creative, audience, or landing page problem.</td>
+            <td>MM presents / eCM validates AOV</td>
+          </tr>
+          <tr>
+            <td>0:26 – 0:30</td>
+            <td>Decisions</td>
+            <td>Agree actions: campaigns to scale (increase budget), campaigns to pause, new tests to set up, CRO pages to action. All decisions are noted with an owner and a deadline. Decisions that require budget changes above the MM's authority are flagged to HoM post-meeting.</td>
+            <td>MM + eCM joint</td>
+          </tr>
+
+          <tr>
+            <td colspan="4" style="background:#f5f0ef;font-weight:700;font-size:0.85rem;letter-spacing:0.04em;padding:8px 12px;">TRADISHOT — 25 minutes</td>
+          </tr>
+          <tr>
+            <td>0:30 – 0:33</td>
+            <td>Spend &amp; Pacing</td>
+            <td>Same structure as Shortcutx — total spend by platform, pacing vs budget.</td>
+            <td>MM presents</td>
+          </tr>
+          <tr>
+            <td>0:33 – 0:41</td>
+            <td>Campaign Performance</td>
+            <td>ROAS overview, top and bottom campaigns, scale/pause/watch decisions.</td>
+            <td>MM presents / eCM validates</td>
+          </tr>
+          <tr>
+            <td>0:41 – 0:46</td>
+            <td>Landing Pages &amp; CRO</td>
+            <td>Landing page sessions, bounce rates, CVR per page. CRO flags.</td>
+            <td>MM presents / eCM discusses</td>
+          </tr>
+          <tr>
+            <td>0:46 – 0:51</td>
+            <td>Key Metrics: CVR · AOV · Ad Quality</td>
+            <td>CVR vs prior week and target. AOV vs target. Ad quality scores.</td>
+            <td>MM presents / eCM validates AOV</td>
+          </tr>
+          <tr>
+            <td>0:51 – 0:55</td>
+            <td>Decisions</td>
+            <td>Scale / pause / test decisions. CRO flags. Action items with owners.</td>
+            <td>MM + eCM joint</td>
+          </tr>
+
+          <tr style="background:var(--blue-light);">
+            <td><strong>0:55 – 1:00</strong></td>
+            <td><strong>Wrap-Up</strong></td>
+            <td>Read back all action items — owner, deadline, and expected outcome. Confirm the date and time of next week's check-in. Flag anything that needs to go to HoM before next week.</td>
+            <td>MM</td>
+          </tr>
+        </table>
+
+        <div class="quote" style="margin-top:1rem;">When Solulu Beauty is added: extend the meeting to 1h15 and allocate 20 minutes per brand (Shortcutx, Tradishot, Solulu) with a 5-minute opening and 10-minute wrap-up. The structure per brand stays identical.</div>
+      </div>
+
+      <div class="card" id="s7-postmtg">
+        <h2>Post-Meeting Actions</h2>
+        <table class="data">
+          <tr><th>Action</th><th>Owner</th><th>Deadline</th></tr>
+          <tr><td>Send meeting summary with all agreed action items to eCommerce Manager</td><td>Media Manager</td><td>Same day, by end of business</td></tr>
+          <tr><td>Update ClickUp with each action item — owner, brand, deadline, and context</td><td>Media Manager</td><td>Same day, by end of business</td></tr>
+          <tr><td>Implement campaign changes agreed in the meeting (scale / pause / budget shifts)</td><td>Media Manager</td><td>Within 24 hours of the meeting</td></tr>
+          <tr><td>Escalate any decisions that require HoM sign-off (budget threshold exceedance, campaign pauses with significant commercial impact)</td><td>Media Manager</td><td>Same day</td></tr>
+          <tr><td>Route CRO flags to the Digital Marketing Manager with a brief explaining which page, the CVR issue, and the traffic volume affected</td><td>Media Manager</td><td>Within 24 hours</td></tr>
+          <tr><td>Flag creative fatigue signals (frequency above 3) to the Section 6 Weekly Creative Performance Sync for the following week</td><td>Media Manager</td><td>Added to Section 6 prep before next sync</td></tr>
+        </table>
+      </div>
+
+      <div class="card" id="s7-exceptions">
+        <h2>Exceptions &amp; Edge Cases</h2>
+        <table class="data">
+          <tr><th>Situation</th><th>Action</th></tr>
+          <tr><td>eCommerce Manager cannot attend a week</td><td>MM sends the completed data snapshot and a written summary of proposed actions. eCM reviews async and replies with approvals or pushback within 24 hours. Do not delay campaign decisions waiting for a response beyond 24 hours.</td></tr>
+          <tr><td>A campaign requires an immediate budget decision mid-week (e.g. a top performer is running out of budget and ROAS is strong)</td><td>MM acts on it within their authority limit, then flags at the check-in as a decision already made. If it exceeds the authority limit, MM raises it with HoM directly — does not wait for the weekly check-in.</td></tr>
+          <tr><td>Data is unavailable or incomplete for one brand</td><td>MM flags at the start of that brand's segment, presents what is available, notes what is missing and why, and carries the gap forward to next week. Do not skip the segment — discuss what is available.</td></tr>
+          <tr><td>A major performance drop is discovered in prep (not a weekly trend — a sudden crash)</td><td>Do not wait for the check-in. Alert eCommerce Manager and HoM immediately. Use the check-in to debrief and agree on recovery actions.</td></tr>
+          <tr><td>A new campaign launches mid-week</td><td>Include it in the check-in with a note that data is too early to be actionable. Monitor for the following week before making scale/pause decisions — do not optimise within 3 days of launch.</td></tr>
+        </table>
+      </div>
+
+      <div class="card" id="s7-metrics">
+        <h2>Metrics</h2>
+        <table class="data">
+          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
+          <tr><td>Check-in held on schedule</td><td>Every week, no more than 1 skip per month</td><td>Calendar / ClickUp attendance log</td></tr>
+          <tr><td>Data snapshot prepared before the meeting</td><td>100% of weeks — MM arrives with all rows filled in</td><td>Snapshot shared with eCM before the meeting starts</td></tr>
+          <tr><td>Action items recorded and sent same day</td><td>100%</td><td>ClickUp task creation timestamp vs meeting date</td></tr>
+          <tr><td>Campaign changes implemented within 24 hours</td><td>100% of agreed changes</td><td>Ads Manager change log vs meeting date</td></tr>
+          <tr><td>CRO flags actioned within the week</td><td>Flagged to DMM within 24 hours; DMM response within 48 hours</td><td>ClickUp task timestamps</td></tr>
+          <tr><td>Meeting duration</td><td>No more than 60 minutes (75 minutes once Solulu is added)</td><td>Calendar block end time vs actual end time</td></tr>
+        </table>
+      </div>
+
+    </div><!-- /section7 -->
 
     <footer class="doc-footer">Media Manager Process Documentation &mdash; Confidential Internal Use Only</footer>
 
