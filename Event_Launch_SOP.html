@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event Launch Content — SOP</title>
+<style>
+  :root {
+    --navy: #1A1A1A;
+    --blue: #A6373C;
+    --blue-light: #F7EFEF;
+    --border: #E3DEDE;
+    --text: #262222;
+    --muted: #6E6660;
+    --confirm-bg: #FFF7E6;
+    --confirm-border: #F0B429;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    background: #F7F9FC;
+  }
+  header.top {
+    background: var(--navy);
+    color: #fff;
+    padding: 28px 32px 22px;
+    border-top: 6px solid var(--blue);
+  }
+  header.top h1 { margin: 0 0 6px; font-size: 24px; }
+  header.top .meta { font-size: 13px; color: #E8D0D0; }
+  .layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  nav.side {
+    width: 260px;
+    flex-shrink: 0;
+    padding: 24px 16px;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+  .section-tab {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+  }
+  .section-tab.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .jumplist { margin-top: 18px; border-top: 1px solid var(--border); padding-top: 14px; display: none; }
+  .jumplist.visible { display: block; }
+  .jumplist a {
+    display: block;
+    font-size: 13px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+  .jumplist a:hover { background: var(--blue-light); color: var(--blue); }
+  main {
+    flex: 1;
+    padding: 24px 32px 80px;
+    min-width: 0;
+  }
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+  .card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px 26px;
+    margin-bottom: 20px;
+  }
+  .card h2 {
+    margin: 0 0 12px;
+    font-size: 19px;
+    color: var(--navy);
+    border-bottom: 2px solid var(--blue);
+    padding-bottom: 8px;
+  }
+  .card h3 { color: var(--blue); font-size: 15px; margin: 18px 0 6px; }
+  .card p { line-height: 1.55; font-size: 14px; margin: 0 0 10px; }
+  .pill-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  ul.plain { margin: 6px 0 14px; padding-left: 20px; }
+  ul.plain li { font-size: 14px; line-height: 1.5; margin-bottom: 4px; }
+  ol.plain { margin: 6px 0 14px; padding-left: 20px; }
+  ol.plain li { font-size: 14px; line-height: 1.5; margin-bottom: 6px; }
+  .scope-cols { display: flex; gap: 24px; flex-wrap: wrap; }
+  .scope-cols > div { flex: 1; min-width: 240px; }
+  .scope-cols h4 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  table.data {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 16px;
+    font-size: 13.5px;
+  }
+  table.data th {
+    background: var(--navy);
+    color: #fff;
+    text-align: left;
+    padding: 9px 12px;
+  }
+  table.data td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table.data tr:nth-child(even) td { background: var(--blue-light); }
+  .note {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+    margin-top: -6px;
+    margin-bottom: 14px;
+  }
+  .step {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  .step-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    cursor: pointer;
+    background: var(--blue-light);
+  }
+  .step-header:hover { background: #E8EFF8; }
+  .step-header .title { font-weight: 600; font-size: 14px; color: var(--navy); }
+  .step-header .chev { font-size: 13px; color: var(--muted); transition: transform .15s ease; }
+  .step.open .step-header .chev { transform: rotate(90deg); }
+  .step-body { display: none; padding: 14px 18px 18px; font-size: 14px; }
+  .step.open .step-body { display: block; }
+  .field { margin-bottom: 8px; }
+  .field .label { font-weight: 600; color: var(--navy); }
+  .quote {
+    border-left: 3px solid var(--blue);
+    background: var(--blue-light);
+    padding: 12px 16px;
+    font-style: italic;
+    font-size: 13.5px;
+    line-height: 1.55;
+    margin: 8px 0 16px;
+    border-radius: 0 6px 6px 0;
+  }
+  .expand-all {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    cursor: pointer;
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+  .expand-all:hover { background: var(--blue-light); }
+  footer.doc-footer { text-align: center; font-size: 12px; color: var(--muted); padding: 20px 0 40px; }
+  .diagram-wrap { overflow-x: auto; }
+  .diagram-wrap svg { max-width: 700px; width: 100%; height: auto; display: block; margin: 0 auto; }
+
+  /* Timeline */
+  .timeline { display: flex; flex-direction: column; gap: 0; margin: 8px 0 16px; }
+  .tl-row { display: flex; align-items: stretch; }
+  .tl-day {
+    width: 150px;
+    flex-shrink: 0;
+    background: var(--navy);
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #3A3A3A;
+  }
+  .tl-day.reg   { background: #2C5282; }
+  .tl-day.push  { background: #2B6CB0; }
+  .tl-day.final { background: #5C5C00; }
+  .tl-day.event { background: var(--blue); }
+  .tl-day.post  { background: #2B6B3A; }
+  .tl-content {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 13.5px;
+    line-height: 1.5;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+  }
+  .tl-content strong { display: block; margin-bottom: 2px; color: var(--navy); font-size: 13px; }
+  .tl-row:first-child .tl-day  { border-radius: 8px 0 0 0; border-top: 1px solid var(--border); }
+  .tl-row:first-child .tl-content { border-radius: 0 8px 0 0; border-top: 1px solid var(--border); }
+  .tl-row:last-child .tl-day   { border-radius: 0 0 0 8px; border-bottom: none; }
+  .tl-row:last-child .tl-content { border-radius: 0 0 8px 0; border-bottom: none; }
+  .tl-day   { border-left: 1px solid var(--border); }
+  .tl-content { border-right: 1px solid var(--border); }
+
+  /* Track selector badge */
+  .track-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+  }
+  .track-badge.reg-track { background: #EBF4FF; color: #2C5282; border: 1px solid #BEE3F8; }
+  .track-badge.walkin-track { background: #F0FFF4; color: #2B6B3A; border: 1px solid #9AE6B4; }
+
+  @media (max-width: 860px) {
+    .layout { flex-direction: column; }
+    nav.side { width: 100%; position: static; max-height: none; }
+    main { padding: 16px 16px 60px; }
+    header.top { padding: 20px 20px 16px; }
+    header.top h1 { font-size: 20px; }
+    header.top .meta { font-size: 15px; }
+    .section-tab { font-size: 16px; padding: 14px 14px; }
+    .jumplist a { font-size: 15px; padding: 8px 10px; }
+    .card { padding: 18px 18px; }
+    .card h2 { font-size: 22px; }
+    .card h3 { font-size: 18px; }
+    .card p { font-size: 17px; }
+    ul.plain li { font-size: 17px; line-height: 1.6; }
+    ol.plain li { font-size: 17px; line-height: 1.6; }
+    .scope-cols h4 { font-size: 15px; }
+    table.data { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table.data th { font-size: 14px; padding: 9px 10px; }
+    table.data td { font-size: 15px; padding: 9px 10px; }
+    .step-header { padding: 14px 16px; min-height: 50px; }
+    .step-header .title { font-size: 17px; }
+    .step-body { font-size: 16px; padding: 14px 16px 18px; }
+    .note { font-size: 14px; }
+    .quote { font-size: 16px; }
+    .expand-all { font-size: 14px; padding: 8px 14px; }
+    .tl-day { width: 120px; font-size: 11.5px; }
+    .tl-content { font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All processes</a>
+  <h1>Event Launch Content SOP</h1>
+  <div class="meta">Owner: Hidayat — Head of Digital Marketing &nbsp;|&nbsp; Last Updated: August 2026 &nbsp;|&nbsp; Applies to: Shortcutx, Tradishot, Solulu Beauty, Omiee &nbsp;|&nbsp; Review Cadence: Quarterly</div>
+</header>
+
+<div class="layout">
+  <nav class="side">
+
+    <button class="section-tab active" data-tab="section1" onclick="showTab('section1', this)">Section 1: Registration Events</button>
+    <div class="jumplist visible" id="jump-section1">
+      <a href="#s1-purpose">Purpose</a>
+      <a href="#s1-scope">Scope &amp; Examples</a>
+      <a href="#s1-raci">RACI Matrix</a>
+      <a href="#s1-programme">Content Programme</a>
+      <a href="#s1-diagram">Programme Diagram</a>
+      <a href="#s1-steps">Detailed Steps</a>
+      <a href="#s1-exceptions">Exceptions &amp; Edge Cases</a>
+      <a href="#s1-metrics">Metrics</a>
+    </div>
+
+    <button class="section-tab" data-tab="section2" onclick="showTab('section2', this)">Section 2: Walk-in / No Registration</button>
+    <div class="jumplist" id="jump-section2">
+      <a href="#s2-purpose">Purpose</a>
+      <a href="#s2-scope">Scope &amp; Examples</a>
+      <a href="#s2-raci">RACI Matrix</a>
+      <a href="#s2-calendar">7-Day Content Calendar</a>
+      <a href="#s2-diagram">Flow Diagram</a>
+      <a href="#s2-steps">Detailed Steps</a>
+      <a href="#s2-exceptions">Exceptions &amp; Edge Cases</a>
+      <a href="#s2-metrics">Metrics</a>
+    </div>
+
+  </nav>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 1 — REGISTRATION EVENTS
+    ═══════════════════════════════════════════ -->
+    <div id="section1" class="tab-content active">
+
+      <div class="card" id="s1-purpose">
+        <span class="track-badge reg-track">Registration Required</span>
+        <h2>Purpose</h2>
+        <p>For events where the audience must register — IRL meetups, brand activations, ticketed sessions — content must begin at least <strong>1.5 to 2 months before the event date</strong>. This lead time exists to drive registrations, build anticipation progressively, and give the team enough runway to produce quality assets without scrambling.</p>
+        <p>The content programme runs in four phases: <strong>Announce → Registration Push → Final Urgency → Event &amp; Post</strong>. Missing the announcement window compresses all four phases and typically results in low registration numbers.</p>
+      </div>
+
+      <div class="card" id="s1-scope">
+        <h2>Scope &amp; Examples</h2>
+        <div class="scope-cols">
+          <div>
+            <h4>This track applies to</h4>
+            <ul class="plain">
+              <li>Events with a defined registration link or sign-up flow</li>
+              <li>IRL brand meetups (e.g. Shortcutx IRL)</li>
+              <li>Ticketed brand experiences or activations</li>
+              <li>Exclusive community events with limited capacity</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not this track</h4>
+            <ul class="plain">
+              <li>Walk-in events where anyone can attend without signing up (use Section 2)</li>
+              <li>Trade shows or fairs where the brand has a booth but the event is third-party organised</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="s1-raci">
+        <h2>RACI Matrix</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Step</th>
+                <th>Responsible</th>
+                <th>Accountable</th>
+                <th>Consulted</th>
+                <th>Informed</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Content programme planned</td>
+                <td>Content lead (e.g. Dhora)</td>
+                <td>Hidayat</td>
+                <td>Nick</td>
+                <td>CEO</td>
+              </tr>
+              <tr>
+                <td>Asset creation (video / design)</td>
+                <td>Assigned creator (e.g. Adib)</td>
+                <td>Content lead</td>
+                <td>Hidayat</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Registration link &amp; landing page live</td>
+                <td>Digital Marketing Manager</td>
+                <td>Hidayat</td>
+                <td>Content lead</td>
+                <td>CEO</td>
+              </tr>
+              <tr>
+                <td>Approval of each phase's content</td>
+                <td>Hidayat</td>
+                <td>Hidayat</td>
+                <td>Content lead</td>
+                <td>CEO</td>
+              </tr>
+              <tr>
+                <td>Live event coverage</td>
+                <td>Content lead</td>
+                <td>Content lead</td>
+                <td>Hidayat</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Post-event recap &amp; follow-up</td>
+                <td>Content lead</td>
+                <td>Hidayat</td>
+                <td>—</td>
+                <td>CEO</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="s1-programme">
+        <h2>Content Programme</h2>
+        <p>The programme opens <strong>6–8 weeks before the event</strong>. Every phase must be planned and assets assigned before the Announce phase goes live.</p>
+        <div class="timeline">
+          <div class="tl-row">
+            <div class="tl-day">Week -8 to -7</div>
+            <div class="tl-content"><strong>Content Programme Locked</strong> All four phases planned. Every post/Story has a topic, owner, and due date. Registration link must be live or confirmed before Announce begins.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day reg">Week -6 to -5</div>
+            <div class="tl-content"><strong>Announce</strong> Event identity revealed — what it is, why it's happening, who should come. Registration opens. Posts introduce the concept; Stories drive swipe-ups to the sign-up link.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day push">Week -4 to -3</div>
+            <div class="tl-content"><strong>Registration Push</strong> Deepen the value proposition — highlights, speakers or guests, sneak peeks of the experience. Testimonials or recaps from previous events if available. Remind the audience the link is open.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day push">Week -2 to -1</div>
+            <div class="tl-content"><strong>Registration Push (Continued)</strong> Spots remaining callouts, FAQs, logistics information (venue, what to bring, what to expect). Personal reminder Stories from Hidayat or a brand face if relevant.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day final">Days -3 to -1</div>
+            <div class="tl-content"><strong>Final Urgency</strong> Last-chance messaging. "We're almost full" or hard deadline close. Practical logistics: time, location, parking, what to bring. Countdown Stories.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day event">Event Day</div>
+            <div class="tl-content"><strong>Live Coverage</strong> IG Stories throughout the day — arrival, setup, crowd moments, product activations. 1–2 real-time feed posts. Capture enough content for the post-event recap.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day post">Day +1 to +3</div>
+            <div class="tl-content"><strong>Post-Event Recap</strong> Highlights reel, key moments, attendee reactions. Tag attendees where possible. Tease the next event if applicable. Close the loop with CEO if any commitments were made publicly.</div>
+          </div>
+        </div>
+        <p class="note">Minimum lead time is 6 weeks. If the event is confirmed with less than 6 weeks' notice, compress proportionally but never skip the Announce or Urgency phases.</p>
+      </div>
+
+      <div class="card" id="s1-diagram">
+        <h2>Programme Diagram</h2>
+        <div class="diagram-wrap">
+          <svg viewBox="0 0 700 130" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+            <defs>
+              <marker id="ev1-arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L8,3 z" fill="#6E6660"/>
+              </marker>
+            </defs>
+            <!-- Locked -->
+            <rect x="10" y="35" width="88" height="56" rx="7" fill="#1A1A1A"/>
+            <text x="54" y="60" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Programme</text>
+            <text x="54" y="73" text-anchor="middle" fill="#E8D0D0" font-size="8">Locked</text>
+            <text x="54" y="84" text-anchor="middle" fill="#C8B8B4" font-size="7.5">Wk -8 to -7</text>
+            <line x1="98" y1="63" x2="114" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev1-arrow)"/>
+            <!-- Announce -->
+            <rect x="114" y="35" width="88" height="56" rx="7" fill="#2C5282"/>
+            <text x="158" y="60" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Announce</text>
+            <text x="158" y="73" text-anchor="middle" fill="#BEE3F8" font-size="8">Reg opens</text>
+            <text x="158" y="84" text-anchor="middle" fill="#BEE3F8" font-size="7.5">Wk -6 to -5</text>
+            <line x1="202" y1="63" x2="218" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev1-arrow)"/>
+            <!-- Reg Push -->
+            <rect x="218" y="35" width="88" height="56" rx="7" fill="#2B6CB0"/>
+            <text x="262" y="57" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Registration</text>
+            <text x="262" y="69" text-anchor="middle" fill="#BEE3F8" font-size="8.5" font-weight="600">Push</text>
+            <text x="262" y="82" text-anchor="middle" fill="#BEE3F8" font-size="7.5">Wk -4 to -1</text>
+            <line x1="306" y1="63" x2="322" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev1-arrow)"/>
+            <!-- Final Urgency -->
+            <rect x="322" y="35" width="88" height="56" rx="7" fill="#5C5C00"/>
+            <text x="366" y="57" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Final</text>
+            <text x="366" y="69" text-anchor="middle" fill="#FFFFCC" font-size="8.5" font-weight="600">Urgency</text>
+            <text x="366" y="82" text-anchor="middle" fill="#FFFFCC" font-size="7.5">Day -3 to -1</text>
+            <line x1="410" y1="63" x2="426" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev1-arrow)"/>
+            <!-- Live Coverage -->
+            <rect x="426" y="35" width="88" height="56" rx="7" fill="#A6373C"/>
+            <text x="470" y="57" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Live</text>
+            <text x="470" y="69" text-anchor="middle" fill="#F7EFEF" font-size="8.5" font-weight="600">Coverage</text>
+            <text x="470" y="82" text-anchor="middle" fill="#F7EFEF" font-size="7.5">Event Day</text>
+            <line x1="514" y1="63" x2="530" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev1-arrow)"/>
+            <!-- Post-Event -->
+            <rect x="530" y="35" width="88" height="56" rx="7" fill="#2B6B3A"/>
+            <text x="574" y="57" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Post-Event</text>
+            <text x="574" y="69" text-anchor="middle" fill="#C6F6D5" font-size="8.5" font-weight="600">Recap</text>
+            <text x="574" y="82" text-anchor="middle" fill="#C6F6D5" font-size="7.5">Day +1 to +3</text>
+            <!-- Timeline bar -->
+            <rect x="10" y="110" width="608" height="4" rx="2" fill="#E3DEDE"/>
+            <text x="10" y="125" fill="#6E6660" font-size="8">← 6–8 weeks minimum lead time</text>
+            <text x="618" y="125" text-anchor="end" fill="#6E6660" font-size="8">Event →</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="card" id="s1-steps">
+        <h2>Detailed Steps</h2>
+        <button class="expand-all" onclick="toggleAll('s1step', this)">Expand all</button>
+
+        <div class="step" id="s1step1">
+          <div class="step-header" onclick="toggleStep('s1step1')">
+            <span class="title">Step 1 — Lock the Content Programme (Week -8 to -7)</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead, with Hidayat's sign-off</div>
+            <div class="field"><span class="label">When:</span> 6–8 weeks before the event date</div>
+            <div class="field"><span class="label">How:</span> Build the full content plan — one entry per post/Story across all four phases. Every slot must have a topic, format, owner, and due date. Confirm the registration link is live or has a confirmed go-live date before the Announce phase begins.</div>
+            <div class="field"><span class="label">Output:</span> Approved content programme visible to the whole team. Registration link confirmed live.</div>
+          </div>
+        </div>
+
+        <div class="step" id="s1step2">
+          <div class="step-header" onclick="toggleStep('s1step2')">
+            <span class="title">Step 2 — Announce Phase (Week -6 to -5)</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead (execution), Hidayat (approval)</div>
+            <div class="field"><span class="label">How:</span> Reveal the event. Posts should answer: What is it? Why should I care? Who is it for? Stories should drive swipe-up to the registration link from day one. Do not hold back the registration link — the goal is to start collecting sign-ups immediately.</div>
+            <div class="field"><span class="label">Output:</span> Registration link live and being driven to. First sign-ups logged.</div>
+          </div>
+        </div>
+
+        <div class="step" id="s1step3">
+          <div class="step-header" onclick="toggleStep('s1step3')">
+            <span class="title">Step 3 — Registration Push (Week -4 to -1)</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead (execution), Hidayat (approval per phase)</div>
+            <div class="field"><span class="label">How:</span> Deepen the case for attending — highlights, guest speakers, past event recaps if available, FAQs, logistics detail. Track registration numbers weekly. If sign-ups are below target by Week -2, escalate to Hidayat for additional push (paid boost, direct outreach).</div>
+            <div class="field"><span class="label">Output:</span> Steady registration growth. Logistics content (venue, timing, what to expect) published no later than Week -1.</div>
+          </div>
+        </div>
+
+        <div class="step" id="s1step4">
+          <div class="step-header" onclick="toggleStep('s1step4')">
+            <span class="title">Step 4 — Final Urgency (Day -3 to -1)</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead</div>
+            <div class="field"><span class="label">How:</span> Last-chance messaging. If capacity allows, highlight remaining spots. Countdown Stories. Practical day-of information — venue, arrival time, what to bring. The tone shifts from "why should I come" to "here's everything you need for tomorrow."</div>
+            <div class="field"><span class="label">Output:</span> Registered attendees have all the information they need. Final push to any uncommitted followers.</div>
+          </div>
+        </div>
+
+        <div class="step" id="s1step5">
+          <div class="step-header" onclick="toggleStep('s1step5')">
+            <span class="title">Step 5 — Live Event Coverage (Event Day)</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead (primary), with support from assigned creator</div>
+            <div class="field"><span class="label">How:</span> Continuous IG Stories throughout the day — arrival, setup, crowd moments, activations, product placements. Post 1–2 real-time feed posts. Capture raw footage and photos for Day +1 recap — designate one person responsible for capturing, not just posting.</div>
+            <div class="field"><span class="label">Output:</span> Real-time Stories active throughout. Enough raw content captured for a full post-event recap.</div>
+          </div>
+        </div>
+
+        <div class="step" id="s1step6">
+          <div class="step-header" onclick="toggleStep('s1step6')">
+            <span class="title">Step 6 — Post-Event Recap (Day +1 to +3)</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead</div>
+            <div class="field"><span class="label">How:</span> Highlights reel, key moments, attendee reactions. Tag attendees where possible. If a next event is planned or likely, tease it. Hidayat briefs the CEO on outcomes and attendance numbers within Day +1.</div>
+            <div class="field"><span class="label">Output:</span> Recap post published. CEO briefed. Any follow-up commitments (e.g. "we'll send you X") actioned.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="card" id="s1-exceptions">
+        <h2>Exceptions &amp; Edge Cases</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr><th>Scenario</th><th>What to Do</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Event confirmed with less than 6 weeks' notice</td>
+                <td>Compress the Announce and Registration Push phases proportionally. Announce immediately upon confirmation. Flag compressed timeline to CEO upfront. Do not skip the Final Urgency or Post-Event phases.</td>
+              </tr>
+              <tr>
+                <td>Registration numbers well below target by Week -2</td>
+                <td>Escalate to Hidayat. Consider a paid boost on the Announce content, direct personal outreach, or extending the registration window. Do not wait until the week of the event to flag low sign-ups.</td>
+              </tr>
+              <tr>
+                <td>Registration link not ready when Announce is due</td>
+                <td>Do not announce without the registration link. Delay the Announce phase by up to one week. If still not ready, escalate to Hidayat immediately — this is a blocking issue.</td>
+              </tr>
+              <tr>
+                <td>Event cancelled after announcement</td>
+                <td>Hidayat owns the communication to registered attendees and to the public on social. Content lead prepares a draft for Hidayat's review. Do not post any cancellation notice without Hidayat's explicit approval.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="s1-metrics">
+        <h2>Metrics</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Content programme locked</td>
+                <td>6–8 weeks before event</td>
+                <td>Programme approval timestamp vs. event date</td>
+              </tr>
+              <tr>
+                <td>Registration link live at Announce</td>
+                <td>100% of registration events</td>
+                <td>Link confirmed live before first Announce post</td>
+              </tr>
+              <tr>
+                <td>Post-event recap published</td>
+                <td>Within 48 hours of event</td>
+                <td>Post timestamp vs. event end time</td>
+              </tr>
+              <tr>
+                <td>Live Stories active during event</td>
+                <td>Continuous throughout event hours</td>
+                <td>Story gap check in IG insights</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div><!-- /section1 -->
+
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 2 — WALK-IN / NO REGISTRATION EVENTS
+    ═══════════════════════════════════════════ -->
+    <div id="section2" class="tab-content">
+
+      <div class="card" id="s2-purpose">
+        <span class="track-badge walkin-track">No Registration Required</span>
+        <h2>Purpose</h2>
+        <p>For events where the audience can walk in without signing up — brand booths at third-party fairs, pop-ups, community festivals — the content window is <strong>7 days leading up to the event, live on the day, and post-event</strong>.</p>
+        <p>Content must be fresh and timely. The goal is to create FOMO among followers who haven't come yet (during the event) and a sense of inclusion for those who did (post-event). There is no registration funnel to drive — the only objectives are awareness, footfall, and community engagement.</p>
+      </div>
+
+      <div class="card" id="s2-scope">
+        <h2>Scope &amp; Examples</h2>
+        <div class="scope-cols">
+          <div>
+            <h4>This track applies to</h4>
+            <ul class="plain">
+              <li>Third-party fairs and festivals where the brand has a booth (e.g. Celebfest)</li>
+              <li>Pop-up activations with open access</li>
+              <li>Community or market events — no sign-up required</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not this track</h4>
+            <ul class="plain">
+              <li>Events where the audience must register or buy a ticket (use Section 1)</li>
+              <li>Internal team events or training sessions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="s2-raci">
+        <h2>RACI Matrix</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Step</th>
+                <th>Responsible</th>
+                <th>Accountable</th>
+                <th>Consulted</th>
+                <th>Informed</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>7-day content plan built</td>
+                <td>Content lead (e.g. Dhora)</td>
+                <td>Hidayat</td>
+                <td>Nick</td>
+                <td>CEO</td>
+              </tr>
+              <tr>
+                <td>Asset creation</td>
+                <td>Assigned creator (e.g. Adib)</td>
+                <td>Content lead</td>
+                <td>Hidayat</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Live event Stories &amp; posts</td>
+                <td>Content lead</td>
+                <td>Content lead</td>
+                <td>Hidayat</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Post-event recap</td>
+                <td>Content lead</td>
+                <td>Hidayat</td>
+                <td>—</td>
+                <td>CEO</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="s2-calendar">
+        <h2>7-Day Content Calendar</h2>
+        <p>The content plan must be approved <strong>no later than 7 days before the event</strong>. All lead-up assets must be produced and ready before Day -7 ends.</p>
+        <div class="timeline">
+          <div class="tl-row">
+            <div class="tl-day">Day -7</div>
+            <div class="tl-content"><strong>Content Plan Locked</strong> All pre-event, day-of, and post-event content assigned. Assets for Days -6 to -1 must be produced and approved before this deadline.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day reg">Day -6 to -4</div>
+            <div class="tl-content"><strong>Awareness</strong> Announce the event. What's happening, where, when. Who should come. The brand's presence at the event. No sign-up needed — just show up.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day push">Day -3 to -2</div>
+            <div class="tl-content"><strong>Excitement Build</strong> What to look forward to — booth preview, product activations, any exclusive at-event offers. Team or brand face content. Build anticipation without overselling.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day final">Day -1</div>
+            <div class="tl-content"><strong>Final Teaser</strong> "We're there tomorrow." Practical details — location within the venue, opening hours, how to find us. Countdown Story if relevant.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day event">Event Day</div>
+            <div class="tl-content"><strong>Live Coverage (IGS + Posts)</strong> IG Stories continuously throughout — crowd energy, product moments, team faces, real reactions. At least 1 feed post during the event. Capture footage for the recap in parallel — one person posts, one person captures.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day post">Day +1 to +2</div>
+            <div class="tl-content"><strong>Post-Event Recap</strong> Highlights, best moments, attendee shoutouts. Thank the audience for coming. If there's a next event already, tease it here.</div>
+          </div>
+        </div>
+        <p class="note">Content must feel fresh and spontaneous — especially on the day. Avoid over-scheduled, stiff content during live coverage. Stories should look like you're actually there.</p>
+      </div>
+
+      <div class="card" id="s2-diagram">
+        <h2>Flow Diagram</h2>
+        <div class="diagram-wrap">
+          <svg viewBox="0 0 700 130" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+            <defs>
+              <marker id="ev2-arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L8,3 z" fill="#6E6660"/>
+              </marker>
+            </defs>
+            <rect x="10" y="35" width="98" height="56" rx="7" fill="#1A1A1A"/>
+            <text x="59" y="60" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Plan Locked</text>
+            <text x="59" y="73" text-anchor="middle" fill="#C8B8B4" font-size="7.5">Day -7</text>
+            <line x1="108" y1="63" x2="124" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev2-arrow)"/>
+
+            <rect x="124" y="35" width="98" height="56" rx="7" fill="#2C5282"/>
+            <text x="173" y="60" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Awareness</text>
+            <text x="173" y="73" text-anchor="middle" fill="#BEE3F8" font-size="7.5">Day -6 to -4</text>
+            <line x1="222" y1="63" x2="238" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev2-arrow)"/>
+
+            <rect x="238" y="35" width="98" height="56" rx="7" fill="#2B6CB0"/>
+            <text x="287" y="57" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Excitement</text>
+            <text x="287" y="69" text-anchor="middle" fill="#BEE3F8" font-size="8.5" font-weight="600">Build</text>
+            <text x="287" y="82" text-anchor="middle" fill="#BEE3F8" font-size="7.5">Day -3 to -2</text>
+            <line x1="336" y1="63" x2="352" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev2-arrow)"/>
+
+            <rect x="352" y="35" width="98" height="56" rx="7" fill="#5C5C00"/>
+            <text x="401" y="57" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Final</text>
+            <text x="401" y="69" text-anchor="middle" fill="#FFFFCC" font-size="8.5" font-weight="600">Teaser</text>
+            <text x="401" y="82" text-anchor="middle" fill="#FFFFCC" font-size="7.5">Day -1</text>
+            <line x1="450" y1="63" x2="466" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev2-arrow)"/>
+
+            <rect x="466" y="35" width="98" height="56" rx="7" fill="#A6373C"/>
+            <text x="515" y="54" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Live</text>
+            <text x="515" y="66" text-anchor="middle" fill="#F7EFEF" font-size="8.5" font-weight="600">IGS + Posts</text>
+            <text x="515" y="78" text-anchor="middle" fill="#F7EFEF" font-size="7.5">Event Day</text>
+            <line x1="564" y1="63" x2="580" y2="63" stroke="#6E6660" stroke-width="1.5" marker-end="url(#ev2-arrow)"/>
+
+            <rect x="580" y="35" width="110" height="56" rx="7" fill="#2B6B3A"/>
+            <text x="635" y="57" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">Post-Event</text>
+            <text x="635" y="69" text-anchor="middle" fill="#C6F6D5" font-size="8.5" font-weight="600">Recap</text>
+            <text x="635" y="82" text-anchor="middle" fill="#C6F6D5" font-size="7.5">Day +1 to +2</text>
+
+            <rect x="10" y="108" width="680" height="4" rx="2" fill="#E3DEDE"/>
+            <text x="10" y="123" fill="#6E6660" font-size="8">← 7-day lead</text>
+            <text x="690" y="123" text-anchor="end" fill="#6E6660" font-size="8">Event →</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="card" id="s2-steps">
+        <h2>Detailed Steps</h2>
+        <button class="expand-all" onclick="toggleAll('s2step', this)">Expand all</button>
+
+        <div class="step" id="s2step1">
+          <div class="step-header" onclick="toggleStep('s2step1')">
+            <span class="title">Step 1 — Lock the 7-Day Content Plan</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead, with Hidayat's sign-off</div>
+            <div class="field"><span class="label">When:</span> No later than 7 days before the event</div>
+            <div class="field"><span class="label">How:</span> Populate the full content plan — lead-up posts, Day-of coverage plan (who posts Stories, who captures), post-event recap brief. All lead-up assets must be produced and approved before Day -7 ends.</div>
+            <div class="field"><span class="label">Output:</span> Approved content plan. Pre-produced lead-up assets ready to schedule.</div>
+          </div>
+        </div>
+
+        <div class="step" id="s2step2">
+          <div class="step-header" onclick="toggleStep('s2step2')">
+            <span class="title">Step 2 — Lead-Up Content (Day -6 to -1)</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead (scheduling), assigned creator (assets)</div>
+            <div class="field"><span class="label">How:</span> Pre-produced posts go out on schedule. Day -1 content should feel personal — someone from the team confirming "we'll be there tomorrow." If possible, shoot Day -1 content fresh rather than relying entirely on pre-produced material.</div>
+            <div class="field"><span class="label">Output:</span> Consistent daily presence in the 6 days before the event.</div>
+          </div>
+        </div>
+
+        <div class="step" id="s2step3">
+          <div class="step-header" onclick="toggleStep('s2step3')">
+            <span class="title">Step 3 — Live Event Coverage (Event Day)</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead, with a designated capture person</div>
+            <div class="field"><span class="label">How:</span> IG Stories run continuously — do not go silent for more than 2 hours during event hours. At least 1 feed post during the event itself. One team member focuses on posting Stories in real-time; a second focuses on capturing raw footage for the recap. These are two different jobs on the day.</div>
+            <div class="field"><span class="label">Output:</span> Active Stories throughout event hours. 1+ feed post. Enough raw content for a full recap.</div>
+            <div class="quote">Stories should look like you're actually there — candid, energetic, real. Overly polished content defeats the purpose of live coverage.</div>
+          </div>
+        </div>
+
+        <div class="step" id="s2step4">
+          <div class="step-header" onclick="toggleStep('s2step4')">
+            <span class="title">Step 4 — Post-Event Recap (Day +1 to +2)</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead</div>
+            <div class="field"><span class="label">When:</span> Published within 48 hours of the event ending</div>
+            <div class="field"><span class="label">How:</span> Curate the best moments. Tag the event organiser and any notable attendees. Thank the community. If any product sold out or had strong interest at the event, note it in the caption — it signals demand and builds brand credibility.</div>
+            <div class="field"><span class="label">Output:</span> Recap post live within 48 hours.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="card" id="s2-exceptions">
+        <h2>Exceptions &amp; Edge Cases</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr><th>Scenario</th><th>What to Do</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Event confirmed with less than 7 days' notice</td>
+                <td>Compress the lead-up phases. Announce immediately. Prioritise Day -1 teaser and live Day-of coverage. Skip Days -6 to -4 awareness if there isn't time — it's more important that live coverage and the recap are strong.</td>
+              </tr>
+              <tr>
+                <td>No one available to cover the event live</td>
+                <td>Escalate to Hidayat before the event — not on the day. Identify a backup (another team member, even a KOL) before confirming the brand's presence. If no live coverage is possible, reconsider the level of pre-event promotion, since you won't be able to deliver on audience expectations.</td>
+              </tr>
+              <tr>
+                <td>Event is rained out or significantly disrupted</td>
+                <td>Post an honest, brief update in Stories. Don't over-explain. Hidayat approves any public-facing statement about the disruption before posting.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="s2-metrics">
+        <h2>Metrics</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Content plan locked</td>
+                <td>7 days before event</td>
+                <td>Plan approval timestamp vs. event date</td>
+              </tr>
+              <tr>
+                <td>Stories active during event</td>
+                <td>No gap longer than 2 hours during event hours</td>
+                <td>IG Story archive review post-event</td>
+              </tr>
+              <tr>
+                <td>Feed post during event</td>
+                <td>Minimum 1 post on the event day</td>
+                <td>Post timestamp</td>
+              </tr>
+              <tr>
+                <td>Recap published</td>
+                <td>Within 48 hours of event end</td>
+                <td>Post timestamp vs. event end time</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div><!-- /section2 -->
+
+    <footer class="doc-footer">
+      Event Launch Content SOP &nbsp;·&nbsp; Owner: Hidayat &nbsp;·&nbsp; Last Updated: August 2026
+    </footer>
+
+  </main>
+</div>
+
+<script>
+  function showTab(id, btn) {
+    document.querySelectorAll('.tab-content').forEach(function(el) { el.classList.remove('active'); });
+    document.querySelectorAll('.section-tab').forEach(function(el) { el.classList.remove('active'); });
+    document.querySelectorAll('.jumplist').forEach(function(el) { el.classList.remove('visible'); });
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+    var jl = document.getElementById('jump-' + id);
+    if (jl) jl.classList.add('visible');
+    window.scrollTo(0, 0);
+  }
+
+  function toggleStep(id) {
+    var el = document.getElementById(id);
+    if (el) el.classList.toggle('open');
+  }
+
+  function toggleAll(prefix, btn) {
+    var steps = document.querySelectorAll('[id^="' + prefix + '"]');
+    var anyOpen = Array.from(steps).some(function(s) { return s.classList.contains('open'); });
+    steps.forEach(function(s) {
+      if (anyOpen) s.classList.remove('open');
+      else s.classList.add('open');
+    });
+    btn.textContent = anyOpen ? 'Expand all' : 'Collapse all';
+  }
+</script>
+
+</body>
+</html>
