@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Launch Content Planning & Team Handover — SOP</title>
+<style>
+  :root {
+    --navy: #1A1A1A;
+    --blue: #A6373C;
+    --blue-light: #F7EFEF;
+    --border: #E3DEDE;
+    --text: #262222;
+    --muted: #6E6660;
+    --confirm-bg: #FFF7E6;
+    --confirm-border: #F0B429;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    background: #F7F9FC;
+  }
+  header.top {
+    background: var(--navy);
+    color: #fff;
+    padding: 28px 32px 22px;
+    border-top: 6px solid var(--blue);
+  }
+  header.top h1 { margin: 0 0 6px; font-size: 24px; }
+  header.top .meta { font-size: 13px; color: #E8D0D0; }
+  .layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  nav.side {
+    width: 260px;
+    flex-shrink: 0;
+    padding: 24px 16px;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+  .section-tab {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+  }
+  .section-tab.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .jumplist { margin-top: 18px; border-top: 1px solid var(--border); padding-top: 14px; display: none; }
+  .jumplist.visible { display: block; }
+  .jumplist a {
+    display: block;
+    font-size: 13px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+  .jumplist a:hover { background: var(--blue-light); color: var(--blue); }
+  main {
+    flex: 1;
+    padding: 24px 32px 80px;
+    min-width: 0;
+  }
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+  .card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px 26px;
+    margin-bottom: 20px;
+  }
+  .card h2 {
+    margin: 0 0 12px;
+    font-size: 19px;
+    color: var(--navy);
+    border-bottom: 2px solid var(--blue);
+    padding-bottom: 8px;
+  }
+  .card h3 { color: var(--blue); font-size: 15px; margin: 18px 0 6px; }
+  .card p { line-height: 1.55; font-size: 14px; margin: 0 0 10px; }
+  .pill-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  ul.plain { margin: 6px 0 14px; padding-left: 20px; }
+  ul.plain li { font-size: 14px; line-height: 1.5; margin-bottom: 4px; }
+  ol.plain { margin: 6px 0 14px; padding-left: 20px; }
+  ol.plain li { font-size: 14px; line-height: 1.5; margin-bottom: 6px; }
+  .scope-cols { display: flex; gap: 24px; flex-wrap: wrap; }
+  .scope-cols > div { flex: 1; min-width: 240px; }
+  .scope-cols h4 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  table.data {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 16px;
+    font-size: 13.5px;
+  }
+  table.data th {
+    background: var(--navy);
+    color: #fff;
+    text-align: left;
+    padding: 9px 12px;
+  }
+  table.data td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table.data tr:nth-child(even) td { background: var(--blue-light); }
+  .note {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+    margin-top: -6px;
+    margin-bottom: 14px;
+  }
+  .step {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  .step-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    cursor: pointer;
+    background: var(--blue-light);
+  }
+  .step-header:hover { background: #E8EFF8; }
+  .step-header .title { font-weight: 600; font-size: 14px; color: var(--navy); }
+  .step-header .chev { font-size: 13px; color: var(--muted); transition: transform .15s ease; }
+  .step.open .step-header .chev { transform: rotate(90deg); }
+  .step-body { display: none; padding: 14px 18px 18px; font-size: 14px; }
+  .step.open .step-body { display: block; }
+  .field { margin-bottom: 8px; }
+  .field .label { font-weight: 600; color: var(--navy); }
+  .quote {
+    border-left: 3px solid var(--blue);
+    background: var(--blue-light);
+    padding: 12px 16px;
+    font-style: italic;
+    font-size: 13.5px;
+    line-height: 1.55;
+    margin: 8px 0 16px;
+    border-radius: 0 6px 6px 0;
+  }
+  .confirm-box {
+    background: var(--confirm-bg);
+    border: 1px solid var(--confirm-border);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+  }
+  .confirm-box h3 { margin: 0 0 8px; color: #8A6300; font-size: 14px; }
+  .confirm-box p, .confirm-box ul.plain li { color: #6B4E00; font-size: 13.5px; }
+  .expand-all {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    cursor: pointer;
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+  .expand-all:hover { background: var(--blue-light); }
+  footer.doc-footer { text-align: center; font-size: 12px; color: var(--muted); padding: 20px 0 40px; }
+  .diagram-wrap { overflow-x: auto; }
+  .diagram-wrap svg { max-width: 700px; width: 100%; height: auto; display: block; margin: 0 auto; }
+
+  /* Timeline cards for content calendar */
+  .timeline { display: flex; flex-direction: column; gap: 0; margin: 8px 0 16px; }
+  .tl-row {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+  }
+  .tl-day {
+    width: 130px;
+    flex-shrink: 0;
+    background: var(--navy);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #3A3A3A;
+  }
+  .tl-day.launch { background: var(--blue); }
+  .tl-day.proof { background: #2B6B3A; }
+  .tl-day.bts { background: #5C5C00; }
+  .tl-content {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 13.5px;
+    line-height: 1.5;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+  }
+  .tl-content strong { display: block; margin-bottom: 2px; color: var(--navy); font-size: 13px; }
+  .tl-row:first-child .tl-day { border-radius: 8px 0 0 0; }
+  .tl-row:first-child .tl-content { border-radius: 0 8px 0 0; border-top: 1px solid var(--border); }
+  .tl-row:last-child .tl-day { border-radius: 0 0 0 8px; border-bottom: none; }
+  .tl-row:last-child .tl-content { border-radius: 0 0 8px 0; border-bottom: none; }
+  .tl-row:first-child .tl-day, .tl-row:first-child .tl-content { border-top: 1px solid var(--border); }
+  .tl-day { border-left: 1px solid var(--border); }
+  .tl-content { border-right: 1px solid var(--border); }
+
+  @media (max-width: 860px) {
+    .layout { flex-direction: column; }
+    nav.side { width: 100%; position: static; max-height: none; }
+    main { padding: 16px 16px 60px; }
+    header.top { padding: 20px 20px 16px; }
+    header.top h1 { font-size: 20px; }
+    header.top .meta { font-size: 15px; }
+    .section-tab { font-size: 16px; padding: 14px 14px; }
+    .jumplist a { font-size: 15px; padding: 8px 10px; }
+    .card { padding: 18px 18px; }
+    .card h2 { font-size: 22px; }
+    .card h3 { font-size: 18px; }
+    .card p { font-size: 17px; }
+    ul.plain li { font-size: 17px; line-height: 1.6; }
+    ol.plain li { font-size: 17px; line-height: 1.6; }
+    .scope-cols h4 { font-size: 15px; }
+    table.data { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table.data th { font-size: 14px; padding: 9px 10px; }
+    table.data td { font-size: 15px; padding: 9px 10px; }
+    .step-header { padding: 14px 16px; min-height: 50px; }
+    .step-header .title { font-size: 17px; }
+    .step-body { font-size: 16px; padding: 14px 16px 18px; }
+    .note { font-size: 14px; }
+    .quote { font-size: 16px; }
+    .expand-all { font-size: 14px; padding: 8px 14px; }
+    .tl-day { width: 110px; font-size: 12px; }
+    .tl-content { font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All processes</a>
+  <h1>Launch Content Planning &amp; Team Handover Protocol</h1>
+  <div class="meta">Owner: Hidayat — Head of Digital Marketing &nbsp;|&nbsp; Last Updated: August 2026 &nbsp;|&nbsp; Applies to: Shortcutx, Tradishot, Solulu Beauty, Omiee &nbsp;|&nbsp; Review Cadence: Quarterly</div>
+</header>
+
+<div class="layout">
+  <nav class="side">
+
+    <button class="section-tab active" data-tab="section1" onclick="showTab('section1', this)">Section 1: Launch Content Planning</button>
+    <div class="jumplist visible" id="jump-section1">
+      <a href="#s1-purpose">Purpose</a>
+      <a href="#s1-scope">Scope</a>
+      <a href="#s1-raci">RACI Matrix</a>
+      <a href="#s1-calendar">7-Day Content Calendar</a>
+      <a href="#s1-diagram">Process Flow Diagram</a>
+      <a href="#s1-steps">Detailed Steps</a>
+      <a href="#s1-exceptions">Exceptions &amp; Edge Cases</a>
+      <a href="#s1-metrics">Metrics</a>
+      <a href="#s1-related">Related Documents</a>
+    </div>
+
+    <button class="section-tab" data-tab="section2" onclick="showTab('section2', this)">Section 2: Team Handover Protocol</button>
+    <div class="jumplist" id="jump-section2">
+      <a href="#s2-purpose">Purpose</a>
+      <a href="#s2-steps">Handover Steps</a>
+      <a href="#s2-exceptions">Exceptions</a>
+      <a href="#s2-comms">Communication Norms</a>
+    </div>
+
+  </nav>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 1 — LAUNCH CONTENT PLANNING
+    ═══════════════════════════════════════════ -->
+    <div id="section1" class="tab-content active">
+
+      <div class="card" id="s1-purpose">
+        <h2>Purpose</h2>
+        <p>This SOP standardises how social media content is planned ahead of every product launch. It was created after CEO feedback that the Deep Sleep launch under-planned IG content and relied too heavily on the Shopee listing for discoverability and sales conversion.</p>
+        <p>Social should carry <strong>equal weight to the e-commerce listing</strong> (Shopee / TikTok Shop), not trail behind it as an afterthought. This process applies to all four brands at every launch, without exception.</p>
+      </div>
+
+      <div class="card" id="s1-scope">
+        <h2>Scope</h2>
+        <div class="scope-cols">
+          <div>
+            <h4>Included</h4>
+            <ul class="plain">
+              <li>All IG posts and Stories planning for product launches</li>
+              <li>All four brands: Shortcutx, Tradishot, Solulu Beauty, Omiee</li>
+              <li>Every launch, including compressed or urgent timelines</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Excluded</h4>
+            <ul class="plain">
+              <li>E-commerce listing content (Shopee / TikTok Shop) — covered under separate platform playbooks</li>
+              <li>Always-on content not tied to a launch window</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="s1-raci">
+        <h2>RACI Matrix</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>Step</th>
+                <th>Responsible</th>
+                <th>Accountable</th>
+                <th>Consulted</th>
+                <th>Informed</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Content plan built</td>
+                <td>Content lead (e.g. Dhora)</td>
+                <td>Hidayat</td>
+                <td>Nick</td>
+                <td>CEO</td>
+              </tr>
+              <tr>
+                <td>Asset creation (video / design)</td>
+                <td>Assigned creator (e.g. Adib)</td>
+                <td>Content lead</td>
+                <td>Hidayat</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>Approval</td>
+                <td>Hidayat</td>
+                <td>Hidayat</td>
+                <td>Content lead</td>
+                <td>CEO</td>
+              </tr>
+              <tr>
+                <td>Scheduling &amp; posting</td>
+                <td>Content lead</td>
+                <td>Content lead</td>
+                <td>—</td>
+                <td>Hidayat</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="s1-calendar">
+        <h2>7-Day Content Calendar</h2>
+        <p>Every launch follows this sequence, no exceptions. The content plan must be drafted, approved, and visible to the full team <strong>by no later than Day -7</strong>.</p>
+        <div class="timeline">
+          <div class="tl-row">
+            <div class="tl-day">Day -7</div>
+            <div class="tl-content"><strong>Content Plan Locked</strong> Full launch window planned and assigned. Every post/Story has a topic, owner, and due date. Visible to the whole team by end of day.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day">Day -7 to -5</div>
+            <div class="tl-content"><strong>Education</strong> What the product is, the problem it solves. Build awareness before selling.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day">Day -4 to -2</div>
+            <div class="tl-content"><strong>Mechanism</strong> How it works, how to take or use it, ingredients or key specs. Convert awareness into intent.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day bts">Day -1</div>
+            <div class="tl-content"><strong>Behind-the-Scenes</strong> Warehouse / packing shots, anticipation build. Human element before the reveal.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day launch">Launch Day</div>
+            <div class="tl-content"><strong>Official Reveal + Where to Buy</strong> The product is live. Posts cross-link to the e-commerce listing. This should feel like a payoff, not a surprise.</div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-day proof">Day +1 to +2</div>
+            <div class="tl-content"><strong>Social Proof</strong> Usage demos, FAQs, early customer reactions. Not raw introductory content — assume the audience already knows what the product is.</div>
+          </div>
+        </div>
+        <p class="note">The sequence is fixed. Under a compressed timeline, proportionally compress — do not skip phases.</p>
+      </div>
+
+      <div class="card" id="s1-diagram">
+        <h2>Process Flow Diagram</h2>
+        <div class="diagram-wrap">
+          <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+            <defs>
+              <marker id="lc-arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L8,3 z" fill="#6E6660"/>
+              </marker>
+            </defs>
+            <!-- Step boxes -->
+            <!-- Box 1: Plan locked -->
+            <rect x="10" y="70" width="90" height="60" rx="7" fill="#1A1A1A"/>
+            <text x="55" y="97" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="600">Content Plan</text>
+            <text x="55" y="111" text-anchor="middle" fill="#E8D0D0" font-size="8.5">Locked by Day -7</text>
+            <!-- arrow -->
+            <line x1="100" y1="100" x2="118" y2="100" stroke="#6E6660" stroke-width="1.5" marker-end="url(#lc-arrow)"/>
+            <!-- Box 2: Education -->
+            <rect x="118" y="70" width="90" height="60" rx="7" fill="#2C5282"/>
+            <text x="163" y="97" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="600">Education</text>
+            <text x="163" y="111" text-anchor="middle" fill="#BEE3F8" font-size="8.5">Day -7 to -5</text>
+            <!-- arrow -->
+            <line x1="208" y1="100" x2="226" y2="100" stroke="#6E6660" stroke-width="1.5" marker-end="url(#lc-arrow)"/>
+            <!-- Box 3: Mechanism -->
+            <rect x="226" y="70" width="90" height="60" rx="7" fill="#2B6CB0"/>
+            <text x="271" y="97" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="600">Mechanism</text>
+            <text x="271" y="111" text-anchor="middle" fill="#BEE3F8" font-size="8.5">Day -4 to -2</text>
+            <!-- arrow -->
+            <line x1="316" y1="100" x2="334" y2="100" stroke="#6E6660" stroke-width="1.5" marker-end="url(#lc-arrow)"/>
+            <!-- Box 4: BTS -->
+            <rect x="334" y="70" width="90" height="60" rx="7" fill="#5C5C00"/>
+            <text x="379" y="97" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="600">Behind-the-Scenes</text>
+            <text x="379" y="111" text-anchor="middle" fill="#FFFFCC" font-size="8.5">Day -1</text>
+            <!-- arrow -->
+            <line x1="424" y1="100" x2="442" y2="100" stroke="#6E6660" stroke-width="1.5" marker-end="url(#lc-arrow)"/>
+            <!-- Box 5: Launch Day -->
+            <rect x="442" y="70" width="90" height="60" rx="7" fill="#A6373C"/>
+            <text x="487" y="97" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="600">Launch Reveal</text>
+            <text x="487" y="111" text-anchor="middle" fill="#F7EFEF" font-size="8.5">Launch Day</text>
+            <!-- arrow -->
+            <line x1="532" y1="100" x2="550" y2="100" stroke="#6E6660" stroke-width="1.5" marker-end="url(#lc-arrow)"/>
+            <!-- Box 6: Social Proof -->
+            <rect x="550" y="70" width="90" height="60" rx="7" fill="#2B6B3A"/>
+            <text x="595" y="97" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="600">Social Proof</text>
+            <text x="595" y="111" text-anchor="middle" fill="#C6F6D5" font-size="8.5">Day +1 to +2</text>
+            <!-- Labels underneath -->
+            <text x="55" y="148" text-anchor="middle" fill="#6E6660" font-size="8">Plan &amp; approve</text>
+            <text x="163" y="148" text-anchor="middle" fill="#6E6660" font-size="8">Problem awareness</text>
+            <text x="271" y="148" text-anchor="middle" fill="#6E6660" font-size="8">Build intent</text>
+            <text x="379" y="148" text-anchor="middle" fill="#6E6660" font-size="8">Anticipation</text>
+            <text x="487" y="148" text-anchor="middle" fill="#6E6660" font-size="8">Drive purchase</text>
+            <text x="595" y="148" text-anchor="middle" fill="#6E6660" font-size="8">Reinforce &amp; convert</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="card" id="s1-steps">
+        <h2>Detailed Steps</h2>
+        <button class="expand-all" onclick="toggleAll('s1step', this)">Expand all</button>
+
+        <div class="step" id="s1step1">
+          <div class="step-header" onclick="toggleStep('s1step1')">
+            <span class="title">Step 1 — Build the 7-Day Content Lock</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Content lead, with Hidayat's sign-off</div>
+            <div class="field"><span class="label">When:</span> No later than 7 days before any product launch, across any brand</div>
+            <div class="field"><span class="label">How:</span> Populate the content calendar with one entry per post/Story — topic, format, owner, due date — following the Day -7 to Day +2 flow. Every slot must be assigned before the calendar is marked approved.</div>
+            <div class="field"><span class="label">Output:</span> Approved content calendar visible to the full team before Day -7 ends</div>
+          </div>
+        </div>
+
+        <div class="step" id="s1step2">
+          <div class="step-header" onclick="toggleStep('s1step2')">
+            <span class="title">Step 2 — Asset Creation and Check-in</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Assigned creator per asset (e.g. Adib)</div>
+            <div class="field"><span class="label">When:</span> Per the due date set in Step 1 — minimum 48 hours before the post's scheduled date</div>
+            <div class="field"><span class="label">How:</span> Asset delivered to content lead for review against the plan. Content lead checks it matches the intended stage (education vs. proof vs. reveal). No chasing — if an asset is not submitted on time, content lead flags to Hidayat immediately.</div>
+            <div class="field"><span class="label">Output:</span> Approved, launch-ready asset logged in the tracker as "Ready"</div>
+            <div class="quote">An asset that doesn't match its intended stage is held for revision, not posted off-plan — even under time pressure.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="card" id="s1-exceptions">
+        <h2>Exceptions &amp; Edge Cases</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr><th>Scenario</th><th>What to Do</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Unplanned / urgent launch with less than 7 days' notice</td>
+                <td>Compress the flow proportionally, but the sequence (Education → Mechanism → Proof) is not skipped. Flag the compressed timeline to Hidayat and CEO upfront.</td>
+              </tr>
+              <tr>
+                <td>Asset doesn't match its intended launch stage</td>
+                <td>Content lead holds it and requests a revision rather than posting off-plan, even under time pressure.</td>
+              </tr>
+              <tr>
+                <td>Creator misses their delivery deadline</td>
+                <td>Content lead escalates to Hidayat immediately — does not chase informally. Hidayat reassigns or adjusts.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="s1-metrics">
+        <h2>Metrics</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Content plan locked before launch</td>
+                <td>100% of launches, 7 days ahead</td>
+                <td>Content calendar approval timestamp vs. launch date</td>
+              </tr>
+              <tr>
+                <td>Assets chased after their due date</td>
+                <td>0 per launch</td>
+                <td>Tracker status log</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="s1-related">
+        <h2>Related Documents</h2>
+        <ul class="plain">
+          <li>Brand-specific content calendars — Shortcutx, Tradishot, Solulu Beauty, Omiee</li>
+          <li>E-commerce listing playbook (Shopee / TikTok Shop) — separate document</li>
+        </ul>
+      </div>
+
+    </div><!-- /section1 -->
+
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 2 — TEAM HANDOVER PROTOCOL
+    ═══════════════════════════════════════════ -->
+    <div id="section2" class="tab-content">
+
+      <div class="card" id="s2-purpose">
+        <h2>Purpose</h2>
+        <p>This protocol applies to the whole team, any time someone goes on leave — planned or sick. It is separate from launch planning but applies equally during a launch window.</p>
+        <p>The root cause this addresses: a launch-week delay where a video asset sat with a creator until the CEO personally asked for it. Nothing in the team's workload should depend on chasing someone or waiting for them to be asked.</p>
+      </div>
+
+      <div class="card" id="s2-steps">
+        <h2>Handover Steps</h2>
+        <button class="expand-all" onclick="toggleAll('s2step', this)">Expand all</button>
+
+        <div class="step" id="s2step1">
+          <div class="step-header" onclick="toggleStep('s2step1')">
+            <span class="title">Step 1 — Log All In-Progress Tasks Before Leave Starts</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> The team member going on leave, Responsible for logging their own handover where possible</div>
+            <div class="field"><span class="label">When:</span> Before leave starts. For sick leave — as soon as practicable. If the team member cannot log it, Hidayat covers the log with the team.</div>
+            <div class="field"><span class="label">How:</span> All in-progress tasks and their status are logged in the shared tracker with: current status, what the next action is, and who it's assigned to. Every task must be clear enough for someone else to pick up without asking the absent person.</div>
+            <div class="field"><span class="label">Output:</span> All in-progress work is visible and actionable by the rest of the team without needing to be chased</div>
+          </div>
+        </div>
+
+        <div class="step" id="s2step2">
+          <div class="step-header" onclick="toggleStep('s2step2')">
+            <span class="title">Step 2 — Hidayat Reviews and Reassigns</span>
+            <span class="chev">&#9654;</span>
+          </div>
+          <div class="step-body">
+            <div class="field"><span class="label">Who:</span> Hidayat, with Nick consulted</div>
+            <div class="field"><span class="label">When:</span> At the point of leave, or as soon as the handover log is available</div>
+            <div class="field"><span class="label">How:</span> Hidayat reviews the tracker, confirms all tasks are covered, and reassigns any that are time-sensitive or at risk. Nick is briefed directly by Hidayat — not informed secondhand.</div>
+            <div class="field"><span class="label">Output:</span> No task has a single point of failure. Hidayat can account for all in-progress work to the CEO at any time.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="card" id="s2-exceptions">
+        <h2>Exceptions</h2>
+        <div style="overflow-x:auto;">
+          <table class="data">
+            <thead>
+              <tr><th>Scenario</th><th>What to Do</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Team member on sick leave with no handover logged</td>
+                <td>Hidayat reviews their last known task status with the wider team and reassigns. This is treated as a process gap to close — not chased informally or escalated to the CEO before Hidayat has covered it.</td>
+              </tr>
+              <tr>
+                <td>Leave happens during a launch window</td>
+                <td>Apply both SOPs simultaneously. The handover log is filed first, then the launch content tracker is reviewed to confirm all assets have a clear owner.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card" id="s1-metrics" style="border:none; padding: 0; margin-bottom: 0;">
+          <h3>Metrics</h3>
+          <div style="overflow-x:auto;">
+            <table class="data">
+              <thead>
+                <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Handovers logged before / at start of leave</td>
+                  <td>100% of leave instances</td>
+                  <td>Handover log entries vs. leave records</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="s2-comms">
+        <h2>Communication Norms</h2>
+        <p class="note">These norms govern how Hidayat communicates about launch execution — upward to the CEO, and downward to direct reports.</p>
+
+        <h3>To the CEO</h3>
+        <ul class="plain">
+          <li>Own misses at the <strong>process level</strong>, not by naming individuals. Redirecting blame to a specific team member reads as weak ownership at Hidayat's level.</li>
+          <li>Keep replies <strong>concise and forward-looking</strong> — focus on what's being fixed, not on explaining what went wrong in detail.</li>
+          <li>When the CEO flags something directly to a report of Hidayat's (e.g. Nick), Hidayat still personally briefs that report himself — so ownership of the team's execution stays visibly his.</li>
+        </ul>
+
+        <h3>To Direct Reports (e.g. Nick)</h3>
+        <ul class="plain">
+          <li>Nick is briefed <strong>directly by Hidayat</strong> about process changes or launch issues — not informed secondhand from the CEO.</li>
+          <li>Individual accountability conversations (e.g. with the specific creator or content lead involved) happen <strong>privately and separately</strong> from CEO correspondence.</li>
+        </ul>
+
+        <div class="quote">
+          "When she flags something to one of my team, I still brief them myself. That's how it should work — she shouldn't have to run my team's internal comms."
+        </div>
+      </div>
+
+    </div><!-- /section2 -->
+
+    <footer class="doc-footer">
+      Launch Content Planning &amp; Team Handover Protocol &nbsp;·&nbsp; Owner: Hidayat &nbsp;·&nbsp; Last Updated: August 2026
+    </footer>
+
+  </main>
+</div>
+
+<script>
+  function showTab(id, btn) {
+    document.querySelectorAll('.tab-content').forEach(function(el) { el.classList.remove('active'); });
+    document.querySelectorAll('.section-tab').forEach(function(el) { el.classList.remove('active'); });
+    document.querySelectorAll('.jumplist').forEach(function(el) { el.classList.remove('visible'); });
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+    var jl = document.getElementById('jump-' + id);
+    if (jl) jl.classList.add('visible');
+    window.scrollTo(0, 0);
+  }
+
+  function toggleStep(id) {
+    var el = document.getElementById(id);
+    if (el) el.classList.toggle('open');
+  }
+
+  function toggleAll(prefix, btn) {
+    var steps = document.querySelectorAll('[id^="' + prefix + '"]');
+    var anyOpen = Array.from(steps).some(function(s) { return s.classList.contains('open'); });
+    steps.forEach(function(s) {
+      if (anyOpen) s.classList.remove('open');
+      else s.classList.add('open');
+    });
+    btn.textContent = anyOpen ? 'Expand all' : 'Collapse all';
+  }
+</script>
+
+</body>
+</html>
