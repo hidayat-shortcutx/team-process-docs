@@ -250,6 +250,7 @@
     .tl-content { font-size: 15px; }
   }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
@@ -264,22 +265,16 @@
 
     <button class="section-tab active" data-tab="section1" onclick="showTab('section1', this)">Section 1: Launch Content Planning</button>
     <div class="jumplist visible" id="jump-section1">
-      <a href="#s1-purpose">Purpose</a>
       <a href="#s1-scope">Scope</a>
-      <a href="#s1-raci">RACI Matrix</a>
       <a href="#s1-calendar">7-Day Content Calendar</a>
       <a href="#s1-diagram">Process Flow Diagram</a>
       <a href="#s1-steps">Detailed Steps</a>
-      <a href="#s1-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s1-metrics">Metrics</a>
       <a href="#s1-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section2" onclick="showTab('section2', this)">Section 2: Team Handover Protocol</button>
     <div class="jumplist" id="jump-section2">
-      <a href="#s2-purpose">Purpose</a>
       <a href="#s2-steps">Handover Steps</a>
-      <a href="#s2-exceptions">Exceptions</a>
       <a href="#s2-comms">Communication Norms</a>
     </div>
 
@@ -291,12 +286,6 @@
          SECTION 1 — LAUNCH CONTENT PLANNING
     ═══════════════════════════════════════════ -->
     <div id="section1" class="tab-content active">
-
-      <div class="card" id="s1-purpose">
-        <h2>Purpose</h2>
-        <p>This SOP standardises how social media content is planned ahead of every product launch. It was created after CEO feedback that the Deep Sleep launch under-planned IG content and relied too heavily on the Shopee listing for discoverability and sales conversion.</p>
-        <p>Social should carry <strong>equal weight to the e-commerce listing</strong> (Shopee / TikTok Shop), not trail behind it as an afterthought. This process applies to all four brands at every launch, without exception.</p>
-      </div>
 
       <div class="card" id="s1-scope">
         <h2>Scope</h2>
@@ -312,63 +301,16 @@
           <div>
             <h4>Excluded</h4>
             <ul class="plain">
-              <li>E-commerce listing content (Shopee / TikTok Shop) — covered under separate platform playbooks</li>
-              <li>Always-on content not tied to a launch window</li>
+              <li>E-commerce listing content (Shopee / TikTok Shop): covered in separate platform playbooks</li>
+              <li>Always-on content not tied to a launch</li>
             </ul>
           </div>
         </div>
       </div>
 
-      <div class="card" id="s1-raci">
-        <h2>RACI Matrix</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr>
-                <th>Step</th>
-                <th>Responsible</th>
-                <th>Accountable</th>
-                <th>Consulted</th>
-                <th>Informed</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Content plan built</td>
-                <td>Content lead (e.g. Dhora)</td>
-                <td>Hidayat</td>
-                <td>Nick</td>
-                <td>CEO</td>
-              </tr>
-              <tr>
-                <td>Asset creation (video / design)</td>
-                <td>Assigned creator (e.g. Adib)</td>
-                <td>Content lead</td>
-                <td>Hidayat</td>
-                <td>—</td>
-              </tr>
-              <tr>
-                <td>Approval</td>
-                <td>Hidayat</td>
-                <td>Hidayat</td>
-                <td>Content lead</td>
-                <td>CEO</td>
-              </tr>
-              <tr>
-                <td>Scheduling &amp; posting</td>
-                <td>Content lead</td>
-                <td>Content lead</td>
-                <td>—</td>
-                <td>Hidayat</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
       <div class="card" id="s1-calendar">
         <h2>7-Day Content Calendar</h2>
-        <p>Every launch follows this sequence, no exceptions. The content plan must be drafted, approved, and visible to the full team <strong>by no later than Day -7</strong>.</p>
+        <p>Every launch follows this sequence, no exceptions. The content plan must be drafted, approved, and visible to the whole team <strong>by Day -7 at the latest</strong>.</p>
         <div class="timeline">
           <div class="tl-row">
             <div class="tl-day">Day -7</div>
@@ -395,7 +337,7 @@
             <div class="tl-content"><strong>Social Proof</strong> Usage demos, FAQs, early customer reactions. Not raw introductory content — assume the audience already knows what the product is.</div>
           </div>
         </div>
-        <p class="note">The sequence is fixed. Under a compressed timeline, proportionally compress — do not skip phases.</p>
+        <p class="note">The sequence is fixed. If the timeline is short, shorten each phase in proportion. Don't skip phases.</p>
       </div>
 
       <div class="card" id="s1-diagram">
@@ -464,9 +406,9 @@
           </div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Content lead, with Hidayat's sign-off</div>
-            <div class="field"><span class="label">When:</span> No later than 7 days before any product launch, across any brand</div>
-            <div class="field"><span class="label">How:</span> Populate the content calendar with one entry per post/Story — topic, format, owner, due date — following the Day -7 to Day +2 flow. Every slot must be assigned before the calendar is marked approved.</div>
-            <div class="field"><span class="label">Output:</span> Approved content calendar visible to the full team before Day -7 ends</div>
+            <div class="field"><span class="label">When:</span> At least 7 days before any product launch, for any brand</div>
+            <div class="field"><span class="label">How:</span> Fill in the content calendar with one entry per post or Story (topic, format, owner, due date), following the Day -7 to Day +2 flow. Every slot must have an owner before the calendar is marked approved.</div>
+            <div class="field"><span class="label">Output:</span> Approved content calendar that the whole team can see before Day -7 ends</div>
           </div>
         </div>
 
@@ -477,68 +419,20 @@
           </div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Assigned creator per asset (e.g. Adib)</div>
-            <div class="field"><span class="label">When:</span> Per the due date set in Step 1 — minimum 48 hours before the post's scheduled date</div>
-            <div class="field"><span class="label">How:</span> Asset delivered to content lead for review against the plan. Content lead checks it matches the intended stage (education vs. proof vs. reveal). No chasing — if an asset is not submitted on time, content lead flags to Hidayat immediately.</div>
-            <div class="field"><span class="label">Output:</span> Approved, launch-ready asset logged in the tracker as "Ready"</div>
-            <div class="quote">An asset that doesn't match its intended stage is held for revision, not posted off-plan — even under time pressure.</div>
+            <div class="field"><span class="label">When:</span> By the due date set in Step 1, at least 48 hours before the post's scheduled date</div>
+            <div class="field"><span class="label">How:</span> The asset goes to the content lead to check against the plan. The content lead checks it fits the right stage (education, proof, or reveal). No chasing: if an asset isn't submitted on time, the content lead flags it to Hidayat straight away.</div>
+            <div class="field"><span class="label">Output:</span> An approved, launch-ready asset logged in the tracker as "Ready"</div>
+            <div class="quote">An asset that doesn't fit its stage is held for changes, not posted off-plan, even when time is tight.</div>
           </div>
         </div>
 
       </div>
 
-      <div class="card" id="s1-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr><th>Scenario</th><th>What to Do</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Unplanned / urgent launch with less than 7 days' notice</td>
-                <td>Compress the flow proportionally, but the sequence (Education → Mechanism → Proof) is not skipped. Flag the compressed timeline to Hidayat and CEO upfront.</td>
-              </tr>
-              <tr>
-                <td>Asset doesn't match its intended launch stage</td>
-                <td>Content lead holds it and requests a revision rather than posting off-plan, even under time pressure.</td>
-              </tr>
-              <tr>
-                <td>Creator misses their delivery deadline</td>
-                <td>Content lead escalates to Hidayat immediately — does not chase informally. Hidayat reassigns or adjusts.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="card" id="s1-metrics">
-        <h2>Metrics</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Content plan locked before launch</td>
-                <td>100% of launches, 7 days ahead</td>
-                <td>Content calendar approval timestamp vs. launch date</td>
-              </tr>
-              <tr>
-                <td>Assets chased after their due date</td>
-                <td>0 per launch</td>
-                <td>Tracker status log</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
       <div class="card" id="s1-related">
         <h2>Related Documents</h2>
         <ul class="plain">
-          <li>Brand-specific content calendars — Shortcutx, Tradishot, Solulu Beauty, Omiee</li>
-          <li>E-commerce listing playbook (Shopee / TikTok Shop) — separate document</li>
+          <li>Brand content calendars: Shortcutx, Tradishot, Solulu Beauty, Omiee</li>
+          <li>E-commerce listing playbook (Shopee / TikTok Shop): separate document</li>
         </ul>
       </div>
 
@@ -550,12 +444,6 @@
     ═══════════════════════════════════════════ -->
     <div id="section2" class="tab-content">
 
-      <div class="card" id="s2-purpose">
-        <h2>Purpose</h2>
-        <p>This protocol applies to the whole team, any time someone goes on leave — planned or sick. It is separate from launch planning but applies equally during a launch window.</p>
-        <p>The root cause this addresses: a launch-week delay where a video asset sat with a creator until the CEO personally asked for it. Nothing in the team's workload should depend on chasing someone or waiting for them to be asked.</p>
-      </div>
-
       <div class="card" id="s2-steps">
         <h2>Handover Steps</h2>
         <button class="expand-all" onclick="toggleAll('s2step', this)">Expand all</button>
@@ -566,10 +454,10 @@
             <span class="chev">&#9654;</span>
           </div>
           <div class="step-body">
-            <div class="field"><span class="label">Who:</span> The team member going on leave, Responsible for logging their own handover where possible</div>
-            <div class="field"><span class="label">When:</span> Before leave starts. For sick leave — as soon as practicable. If the team member cannot log it, Hidayat covers the log with the team.</div>
-            <div class="field"><span class="label">How:</span> All in-progress tasks and their status are logged in the shared tracker with: current status, what the next action is, and who it's assigned to. Every task must be clear enough for someone else to pick up without asking the absent person.</div>
-            <div class="field"><span class="label">Output:</span> All in-progress work is visible and actionable by the rest of the team without needing to be chased</div>
+            <div class="field"><span class="label">Who:</span> The team member going on leave. They log their own handover where possible</div>
+            <div class="field"><span class="label">When:</span> Before leave starts. For sick leave, as soon as possible. If the team member can't log it, Hidayat does the log with the team.</div>
+            <div class="field"><span class="label">How:</span> Log all in-progress tasks in the shared tracker with: current status, the next action, and who owns it. Each task must be clear enough for someone else to pick up without asking the absent person.</div>
+            <div class="field"><span class="label">Output:</span> All in-progress work can be seen and picked up by the team without chasing</div>
           </div>
         </div>
 
@@ -580,68 +468,29 @@
           </div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Hidayat, with Nick consulted</div>
-            <div class="field"><span class="label">When:</span> At the point of leave, or as soon as the handover log is available</div>
-            <div class="field"><span class="label">How:</span> Hidayat reviews the tracker, confirms all tasks are covered, and reassigns any that are time-sensitive or at risk. Nick is briefed directly by Hidayat — not informed secondhand.</div>
-            <div class="field"><span class="label">Output:</span> No task has a single point of failure. Hidayat can account for all in-progress work to the CEO at any time.</div>
+            <div class="field"><span class="label">When:</span> When leave starts, or as soon as the handover log is ready</div>
+            <div class="field"><span class="label">How:</span> Hidayat reviews the tracker, confirms every task is covered, and reassigns any that are urgent or at risk. Hidayat briefs Nick directly, so Nick doesn't hear it second-hand.</div>
+            <div class="field"><span class="label">Output:</span> No task depends on one person. Hidayat can tell the CEO the status of all in-progress work at any time.</div>
           </div>
         </div>
 
-      </div>
-
-      <div class="card" id="s2-exceptions">
-        <h2>Exceptions</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr><th>Scenario</th><th>What to Do</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Team member on sick leave with no handover logged</td>
-                <td>Hidayat reviews their last known task status with the wider team and reassigns. This is treated as a process gap to close — not chased informally or escalated to the CEO before Hidayat has covered it.</td>
-              </tr>
-              <tr>
-                <td>Leave happens during a launch window</td>
-                <td>Apply both SOPs simultaneously. The handover log is filed first, then the launch content tracker is reviewed to confirm all assets have a clear owner.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="card" id="s1-metrics" style="border:none; padding: 0; margin-bottom: 0;">
-          <h3>Metrics</h3>
-          <div style="overflow-x:auto;">
-            <table class="data">
-              <thead>
-                <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Handovers logged before / at start of leave</td>
-                  <td>100% of leave instances</td>
-                  <td>Handover log entries vs. leave records</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
       </div>
 
       <div class="card" id="s2-comms">
         <h2>Communication Norms</h2>
-        <p class="note">These norms govern how Hidayat communicates about launch execution — upward to the CEO, and downward to direct reports.</p>
+        <p class="note">These are the rules for how Hidayat talks about launch work: upward to the CEO, and downward to direct reports.</p>
 
         <h3>To the CEO</h3>
         <ul class="plain">
-          <li>Own misses at the <strong>process level</strong>, not by naming individuals. Redirecting blame to a specific team member reads as weak ownership at Hidayat's level.</li>
-          <li>Keep replies <strong>concise and forward-looking</strong> — focus on what's being fixed, not on explaining what went wrong in detail.</li>
-          <li>When the CEO flags something directly to a report of Hidayat's (e.g. Nick), Hidayat still personally briefs that report himself — so ownership of the team's execution stays visibly his.</li>
+          <li>Own misses at the <strong>process level</strong>, not by naming people. Blaming a specific team member looks like weak ownership at Hidayat's level.</li>
+          <li>Keep replies <strong>short and forward-looking</strong>: focus on what's being fixed, not a long explanation of what went wrong.</li>
+          <li>When the CEO raises something directly with one of Hidayat's reports (e.g. Nick), Hidayat still briefs that person himself, so the team's work visibly stays his responsibility.</li>
         </ul>
 
         <h3>To Direct Reports (e.g. Nick)</h3>
         <ul class="plain">
-          <li>Nick is briefed <strong>directly by Hidayat</strong> about process changes or launch issues — not informed secondhand from the CEO.</li>
-          <li>Individual accountability conversations (e.g. with the specific creator or content lead involved) happen <strong>privately and separately</strong> from CEO correspondence.</li>
+          <li>Nick is briefed <strong>directly by Hidayat</strong> about process changes or launch issues, not second-hand from the CEO.</li>
+          <li>One-to-one accountability talks (e.g. with the creator or content lead involved) happen <strong>privately and separately</strong> from CEO emails.</li>
         </ul>
 
         <div class="quote">
@@ -686,5 +535,6 @@
   }
 </script>
 
+<script src="theme.js"></script>
 </body>
 </html>

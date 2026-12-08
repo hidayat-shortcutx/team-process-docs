@@ -216,11 +216,12 @@
     .confirm-box ul.plain li { font-size: 17px; }
   }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
 <header class="top">
-  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All roles</a>
+  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All documents</a>
   <h1>eCommerce Manager — Process Documentation</h1>
   <div class="meta">Owner: eCommerce Manager &nbsp;|&nbsp; Last Updated: 21 July 2026 &nbsp;|&nbsp; Review Cadence: Quarterly</div>
 </header>
@@ -229,53 +230,33 @@
   <nav class="side">
     <button class="section-tab active" data-tab="section1" onclick="showTab('section1', this)">Section 1: Campaign Calendar &amp; Platform Ops</button>
     <div class="jumplist visible" id="jump-section1">
-      <a href="#s1-purpose">Purpose</a>
       <a href="#s1-scope">Scope</a>
-      <a href="#s1-raci">RACI Matrix</a>
-      <a href="#s1-flow">Process Flow</a>
       <a href="#s1-diagram">Process Flow Diagram</a>
       <a href="#s1-steps">Detailed Steps</a>
-      <a href="#s1-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s1-metrics">Metrics</a>
       <a href="#s1-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section2" onclick="showTab('section2', this)">Section 2: Platform Monitoring &amp; Optimization</button>
     <div class="jumplist" id="jump-section2">
-      <a href="#s2-purpose">Purpose</a>
       <a href="#s2-scope">Scope</a>
-      <a href="#s2-raci">RACI Matrix</a>
-      <a href="#s2-flow">Process Flow</a>
       <a href="#s2-diagram">Process Flow Diagram</a>
       <a href="#s2-steps">Detailed Steps</a>
-      <a href="#s2-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s2-metrics">Metrics</a>
       <a href="#s2-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section3" onclick="showTab('section3', this)">Section 3: Price Accuracy &amp; Promo/Live Registrations</button>
     <div class="jumplist" id="jump-section3">
-      <a href="#s3-purpose">Purpose</a>
       <a href="#s3-scope">Scope</a>
-      <a href="#s3-raci">RACI Matrix</a>
-      <a href="#s3-flow">Process Flow</a>
       <a href="#s3-diagram">Process Flow Diagram</a>
       <a href="#s3-steps">Detailed Steps</a>
-      <a href="#s3-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s3-metrics">Metrics</a>
       <a href="#s3-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section4" onclick="showTab('section4', this)">Section 4: Performance Tracking &amp; Reporting</button>
     <div class="jumplist" id="jump-section4">
-      <a href="#s4-purpose">Purpose</a>
       <a href="#s4-scope">Scope</a>
-      <a href="#s4-raci">RACI Matrix</a>
-      <a href="#s4-flow">Process Flow</a>
       <a href="#s4-diagram">Process Flow Diagram</a>
       <a href="#s4-steps">Detailed Steps</a>
-      <a href="#s4-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s4-metrics">Metrics</a>
       <a href="#s4-related">Related Documents</a>
     </div>
   </nav>
@@ -285,60 +266,29 @@
     <!-- ================= SECTION 1: CAMPAIGN CALENDAR & PLATFORM OPS ================= -->
     <div class="tab-content active" id="section1">
 
-      <div class="card" id="s1-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to ensure eCommerce sales campaigns across Shopify, TikTok Shop, Shopee, and Lazada are pre-planned one quarter ahead — covering all 3 months of the upcoming quarter, so GWP (gift-with-purchase) sourcing has sufficient runway — and are registered, given accurate discount/bundle mechanics, and set up on each platform in close collaboration with the eCommerce Executive, with Head of Marketing approval on the calendar and mechanics before anything goes live.</p>
-      </div>
-
       <div class="card" id="s1-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Planning the eCommerce campaign calendar one quarter ahead — covering all 3 months of the upcoming quarter — across Shopify (own site), TikTok Shop, Shopee, and Lazada, to ensure sufficient runway for GWP (gift-with-purchase) sourcing</li>
-              <li>Selecting which platform-run campaigns to participate in (6.6, 9.9, 11.11, 12.12, and platform-specific events) and submitting registration directly via each platform's seller center</li>
-              <li>Setting campaign mechanics: discount percentages, bundle offers, and voucher structures</li>
-              <li>Submitting the campaign calendar and mechanics to the Head of Marketing for approval</li>
-              <li>Briefing the Digital Marketing Manager (creative) and the in-house Media Manager (paid media) on upcoming campaigns, including a call with the Media Manager to align on required assets</li>
-              <li>Setting up and launching campaigns on each platform, working hand-in-hand with the eCommerce Executive — the eCommerce Manager holds ultimate accountability for accurate, on-time setup</li>
+              <li>Planning the eCommerce campaign calendar one quarter ahead (all 3 months of the next quarter) across Shopify (own site), TikTok Shop, Shopee, and Lazada, so there is enough time to source GWP (gift-with-purchase)</li>
+              <li>Choosing which platform campaigns to join (6.6, 9.9, 11.11, 12.12, and platform-specific events) and registering in each platform's seller center</li>
+              <li>Setting campaign offers: discount %, bundles, and vouchers</li>
+              <li>Sending the campaign calendar and offers to the Head of Marketing for approval</li>
+              <li>Briefing the Digital Marketing Manager (creative) and the in-house Media Manager (paid media) on upcoming campaigns, including a call with the Media Manager to agree what assets are needed</li>
+              <li>Setting up and launching campaigns on each platform, working closely with the eCommerce Executive. The eCommerce Manager is accountable for accurate, on-time setup</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Producing campaign creative (ad video/static, on-platform banners and assets) — owned by the Digital Marketing Manager (Process Documentation, Section 4: eCommerce Campaigns)</li>
-              <li>The eCommerce Executive's own day-to-day platform execution outside campaigns (e.g. listing/catalog maintenance) — covered under the eCommerce Executive's own process documentation</li>
-              <li>Live streaming and KOL management — covered under the eCommerce Executive's own process documentation</li>
+              <li>Making campaign creative (ad video/static, on-platform banners and assets): owned by the Digital Marketing Manager (see Section 4: eCommerce Campaigns)</li>
+              <li>The eCommerce Executive's day-to-day platform work outside campaigns (e.g. listing and catalog upkeep): covered in the eCommerce Executive's document</li>
+              <li>Live streaming and KOL management: covered in the eCommerce Executive's document</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s1-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Plan Campaign Calendar</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>Digital Marketing Manager (creative needs)</td><td>—</td></tr>
-          <tr><td>2. Register for Platform Campaigns</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>3. Set Campaign Mechanics</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Brief DMM &amp; Media Manager</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>Digital Marketing Manager, Media Manager</td></tr>
-          <tr><td>5. Submit for Approval</td><td>eCommerce Manager</td><td>Head of Marketing</td><td>Media Manager, Warehouse &amp; Production, CEO</td><td>—</td></tr>
-          <tr><td>6. Set Up &amp; Launch on Platforms</td><td>eCommerce Manager, eCommerce Executive (on request)</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s1-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Plan the eCommerce campaign calendar one quarter ahead — covering all 3 months of the upcoming quarter — across Shopify, TikTok Shop, Shopee, and Lazada, factoring in platform-run campaign windows and flagging GWP sourcing needs early.</li>
-          <li>Decide which platform-run campaigns to participate in, and submit registration directly via each platform's seller center.</li>
-          <li>Set campaign mechanics — discount percentages, bundles, and vouchers — for each campaign.</li>
-          <li>Share the draft calendar and mechanics with the Digital Marketing Manager, so campaign creative production can begin against the required lead time, and brief the Media Manager on upcoming campaigns via a call to align on required paid media assets.</li>
-          <li>Submit the calendar and mechanics to the Head of Marketing for approval.</li>
-          <li>If not approved, revise and resubmit.</li>
-          <li>Once approved, and once creative is ready, set up and launch the campaign on each platform, working hand-in-hand with the eCommerce Executive.</li>
-        </ol>
       </div>
 
       <div class="card" id="s1-diagram">
@@ -416,15 +366,15 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 1: Plan Campaign Calendar</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Manager</div>
-            <div class="field"><span class="label">When:</span> One quarter ahead of the upcoming quarter — all 3 months of the upcoming quarter's calendar must be planned during the current quarter, to give GWP (gift-with-purchase) sourcing sufficient runway</div>
+            <div class="field"><span class="label">When:</span> One quarter ahead. Plan all 3 months of the next quarter during the current quarter, so there is enough time to source GWP (gift-with-purchase).</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Map out the campaign calendar across Shopify (own site), TikTok Shop, Shopee, and Lazada, covering all 3 months of the upcoming quarter.</li>
-                <li>Factor in major platform-run campaign windows (6.6, 9.9, 11.11, 12.12, and platform-specific events) alongside internally-driven promos.</li>
-                <li>Flag any campaigns requiring GWP (gift-with-purchase) early, so sourcing, design, production, and delivery have sufficient lead time.</li>
+                <li>Include big platform campaign dates (6.6, 9.9, 11.11, 12.12, and platform-specific events) alongside our own promos.</li>
+                <li>Flag campaigns that need GWP (gift-with-purchase) early, so there is time to source, design, make, and deliver.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A draft campaign calendar covering all 3 months of the upcoming quarter across all platforms, with GWP requirements flagged early.</div>
+            <div class="field"><span class="label">Output:</span> A draft campaign calendar for all 3 months of the next quarter across all platforms, with GWP needs flagged early.</div>
           </div>
         </div>
 
@@ -436,7 +386,7 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Decide which platform-run campaigns to participate in.</li>
-                <li>Submit registration directly via each platform's seller center (TikTok Shop, Shopee, Lazada).</li>
+                <li>Register in each platform's seller center (TikTok Shop, Shopee, Lazada).</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Confirmed campaign participation across platforms.</div>
@@ -451,10 +401,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Define discount percentages, bundle offers, and voucher structures for each campaign.</li>
-                <li>Ensure mechanics align with margin and inventory considerations.</li>
+                <li>Make sure the offers fit our margin and stock.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Defined campaign mechanics, ready for approval and creative briefing.</div>
+            <div class="field"><span class="label">Output:</span> Campaign offers set, ready for approval and the creative brief.</div>
           </div>
         </div>
 
@@ -462,15 +412,15 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 4: Brief Digital Marketing Manager &amp; Media Manager</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Manager</div>
-            <div class="field"><span class="label">When:</span> As soon as the calendar and mechanics are drafted, respecting the Digital Marketing Manager's required lead time (4-6 weeks for major campaigns) and giving the Media Manager enough runway to plan paid media</div>
+            <div class="field"><span class="label">When:</span> As soon as the calendar and offers are drafted. Allow the Digital Marketing Manager's lead time (4-6 weeks for major campaigns) and give the Media Manager enough time to plan paid media.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Share the campaign calendar, dates, and mechanics with the Digital Marketing Manager, so campaign creative can be produced to the required lead time.</li>
-                <li>Brief the Media Manager (in-house) on upcoming campaigns and set up a call to discuss required paid media assets and boosting/dark-ad needs.</li>
-                <li>Confirm both the Digital Marketing Manager and Media Manager have what's needed to proceed.</li>
+                <li>Brief the in-house Media Manager on upcoming campaigns and set up a call to cover the paid media assets needed and any boosting or dark-ad needs.</li>
+                <li>Check that both the Digital Marketing Manager and Media Manager have what they need.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> The Digital Marketing Manager and Media Manager briefed and able to begin creative and paid media planning.</div>
+            <div class="field"><span class="label">Output:</span> The Digital Marketing Manager and Media Manager are briefed and can start planning creative and paid media.</div>
           </div>
         </div>
 
@@ -478,66 +428,44 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 5: Submit for Approval</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Manager</div>
-            <div class="field"><span class="label">When:</span> Once the calendar and mechanics are finalized; approval targeted within 1 week of submission</div>
+            <div class="field"><span class="label">When:</span> Once the calendar and offers are final. Aim for approval within 1 week of submission.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Present the campaign calendar and mechanics to the Head of Marketing for approval, consulting with the Media Manager, Warehouse &amp; Production (for stock issues), and CEO.</li>
-                <li>Target turnaround is 1 week from submission to approval.</li>
+                <li>Aim for 1 week from submission to approval.</li>
                 <li>Revise and resubmit if not approved.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> An approved campaign calendar and mechanics, cleared within 1 week.</div>
+            <div class="field"><span class="label">Output:</span> An approved campaign calendar and offers, cleared within 1 week.</div>
           </div>
         </div>
 
         <div class="step">
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 6: Set Up &amp; Launch on Platforms</span><span class="chev">▶</span></div>
           <div class="step-body">
-            <div class="field"><span class="label">Who:</span> eCommerce Manager, working hand-in-hand with the eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Once mechanics are approved and creative is ready</div>
+            <div class="field"><span class="label">Who:</span> eCommerce Manager, working closely with the eCommerce Executive</div>
+            <div class="field"><span class="label">When:</span> Once the offers are approved and creative is ready.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Configure the campaign on each platform (Shopify, TikTok Shop, Shopee, Lazada) — pricing, discounts, bundles, and campaign pages/banners.</li>
-                <li>Instruct and request help from the eCommerce Executive as needed, providing a demonstration of what's required, including a call to walk through it.</li>
-                <li>All pricing setting, setup, and final output remain the eCommerce Manager's responsibility.</li>
-                <li>Verify the campaign is live and configured correctly on each platform before the campaign start time.</li>
+                <li>Ask the eCommerce Executive for help when needed. Show them what's required, including a call to walk through it.</li>
+                <li>The eCommerce Manager stays responsible for all pricing, setup, and the final result.</li>
+                <li>Check the campaign is live and set up correctly on each platform before the start time.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Campaigns live, accurately configured, and on time across all platforms.</div>
+            <div class="field"><span class="label">Output:</span> Campaigns live, set up correctly, and on time on all platforms.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s1-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>A platform registration deadline is missed</td><td>Reach out to the platform's Account Manager to request an extension; inform the Head of Marketing for mitigation, equipped with a proposed solution.</td></tr>
-          <tr><td>Campaign mechanics need to change after Head of Marketing approval (e.g. competitor move, stock issue)</td><td>Resubmit for approval before updating the planned or live mechanics.</td></tr>
-          <tr><td>Creative isn't ready in time for platform setup</td><td>Flag to the Digital Marketing Manager and Head of Marketing; consider a phased launch (mechanics live with placeholder assets, creative updated once ready).</td></tr>
-          <tr><td>A discrepancy is found between planned and live mechanics on a platform</td><td>Correct immediately and verify pricing/discount accuracy across all platforms.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s1-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Platform registrations submitted on time</td><td>100%, before each platform's deadline</td><td>Registration date vs. platform deadline</td></tr>
-          <tr><td>Campaign calendar approval turnaround</td><td>1 week from submission to approval</td><td>Time from submission to Head of Marketing approval</td></tr>
-          <tr><td>Campaign setup accuracy</td><td>100% — no pricing/mechanics errors at launch</td><td>Count of setup errors found post-launch</td></tr>
-          <tr><td>Campaigns launched on time</td><td>100%, live by scheduled campaign start time</td><td>Launch time vs. scheduled start</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s1-related">
         <h2>Related Documents</h2>
         <ul class="links-list">
           <li>eCommerce campaign calendar <span class="note" style="margin:0;">[link to be added]</span></li>
-          <li>Platform seller center access — TikTok Shop, Shopee, Lazada (stored in the Passwords Marketing list; not reproduced here)</li>
-          <li>Cross-reference: Digital Marketing Manager Process Documentation — Section 4: eCommerce Campaigns (creative production)</li>
-          <li>Cross-reference: eCommerce Executive Process Documentation — eCommerce Support</li>
-          <li>Cross-reference: Media Manager (in-house, paid media/boosting) — process documentation not yet scoped</li>
+          <li>Platform seller center access: TikTok Shop, Shopee, Lazada (kept in the Passwords Marketing list, not shown here)</li>
+          <li>See: Digital Marketing Manager document, Section 4: eCommerce Campaigns (creative)</li>
+          <li>See: eCommerce Executive document, eCommerce Support</li>
+          <li>See: Media Manager (in-house, paid media and boosting). Document not yet written</li>
         </ul>
       </div>
 
@@ -546,59 +474,29 @@
     <!-- ================= SECTION 2: PLATFORM MONITORING & OPTIMIZATION ================= -->
     <div class="tab-content" id="section2">
 
-      <div class="card" id="s2-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to continuously monitor storefront and listing performance across Shopify, TikTok Shop, Shopee, and Lazada — listing health, traffic/conversion signals, competitor and price positioning, and ad/placement performance and budget, including daily confirmation that both GMV Products and GMV Live ads have sufficient budget to keep running — so that content, pricing, placement, and budget can be optimized on an ongoing basis.</p>
-      </div>
-
       <div class="card" id="s2-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Monitoring listing health across all platforms (out-of-stock, broken, delisted, or flagged listings)</li>
-              <li>Monitoring traffic and conversion signals (CTR, conversion rate, add-to-cart drop-off) to identify underperforming listings</li>
-              <li>Monitoring competitor pricing and promos on the same platforms</li>
-              <li>Monitoring platform ad/sponsored-placement performance and ad budget pacing, including a daily check that sufficient budget is available to keep both GMV Products and GMV Live ads running</li>
-              <li>Revising listing content (titles, images, descriptions) and pricing/placement/bidding on an ongoing basis, based on performance data</li>
+              <li>Checking listing health on all platforms (out-of-stock, broken, delisted, or flagged listings)</li>
+              <li>Watching traffic and conversion signals (CTR, conversion rate, add-to-cart drop-off) to find weak listings</li>
+              <li>Watching competitor prices and promos on the same platforms</li>
+              <li>Watching platform ad performance and ad budget pacing, including a daily check that there's enough budget to keep both GMV Products and GMV Live ads running</li>
+              <li>Updating listing content (titles, images, descriptions) and pricing, placement, and bidding regularly, based on performance</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Campaign calendar planning, registration, and mechanics — covered under Section 1: Campaign Calendar &amp; Platform Ops</li>
-              <li>Price accuracy correction and promo/live-slot registrations — covered under Section 3: Price Accuracy &amp; Promo/Live Registrations</li>
-              <li>Producing new creative assets — owned by the Digital Marketing Manager</li>
-              <li>Paid social ad strategy and execution — owned by the Media Manager</li>
+              <li>Campaign calendar, registration, and offers: covered in Section 1: Campaign Calendar &amp; Platform Ops</li>
+              <li>Fixing prices and registering for promos and live slots: covered in Section 3: Price Accuracy &amp; Promo/Live Registrations</li>
+              <li>Making new creative: owned by the Digital Marketing Manager</li>
+              <li>Paid social ad plan and delivery: owned by the Media Manager</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s2-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Monitor Listing Health</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>eCommerce Executive (fixes)</td><td>—</td></tr>
-          <tr><td>2. Monitor Traffic &amp; Conversion</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>3. Monitor Competitor &amp; Price</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Monitor Ad/Placement &amp; Budget</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>Media Manager (paid media), Finance (budget shortfalls)</td><td>Head of Marketing (if issue)</td></tr>
-          <tr><td>5. Diagnose &amp; Decide</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>6. Revise &amp; Track Impact</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>eCommerce Executive (execution)</td><td>Head of Marketing (material changes)</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s2-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Monitor listing health, traffic/conversion signals, competitor/price positioning, and ad/placement performance and budget across all platforms.</li>
-          <li>Diagnose issues and opportunities from the combined signals.</li>
-          <li>Decide whether content, pricing, placement, or budget adjustments are warranted.</li>
-          <li>If yes, revise listing content and/or adjust pricing, placement, or bidding.</li>
-          <li>If no, continue monitoring.</li>
-          <li>Track the impact of any revisions made, and feed learnings back into the next monitoring cycle.</li>
-        </ol>
       </div>
 
       <div class="card" id="s2-diagram">
@@ -699,11 +597,11 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Check for out-of-stock, broken, delisted, or flagged listings across Shopify, TikTok Shop, Shopee, and Lazada.</li>
-                <li>Flag any listing content or image errors found.</li>
-                <li>Resolve text- or pricing-based issues within 4 hours of detection; resolve issues requiring image edits within 1 business day.</li>
+                <li>Flag any listing text or image errors you find.</li>
+                <li>Fix text or pricing problems within 4 hours of finding them. Fix problems that need image edits within 1 business day.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A current view of listing health issues across all platforms, resolved within target turnaround.</div>
+            <div class="field"><span class="label">Output:</span> A current view of listing health on all platforms, with problems fixed within the target time.</div>
           </div>
         </div>
 
@@ -715,10 +613,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Track click-through rate, conversion rate, and add-to-cart drop-off by listing.</li>
-                <li>Flag underperforming listings relative to their historical baseline or category peers.</li>
+                <li>Flag listings that are doing worse than their usual level or similar products.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A list of underperforming listings needing attention.</div>
+            <div class="field"><span class="label">Output:</span> A list of weak listings that need attention.</div>
           </div>
         </div>
 
@@ -730,7 +628,7 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Check competitor pricing and promos on the same platforms.</li>
-                <li>Note any moves that materially affect Shortcutx's competitiveness.</li>
+                <li>Note any moves that could affect Shortcutx's competitiveness.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> An up-to-date view of competitive positioning.</div>
@@ -741,16 +639,16 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 4: Monitor Ad/Placement Performance &amp; Budget</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Manager</div>
-            <div class="field"><span class="label">When:</span> Weekly for ad/placement performance review; daily for GMV Products &amp; GMV Live budget sufficiency checks</div>
+            <div class="field"><span class="label">When:</span> Weekly for ad and placement review. Daily for the GMV Products and GMV Live budget check.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Track platform ad and sponsored-placement performance (TikTok Shop ads, Shopee/Lazada sponsored listings), reviewed weekly.</li>
-                <li>Check daily that sufficient budget is available to keep both GMV Products and GMV Live ads running without interruption.</li>
-                <li>Track ad budget spend and pacing against allocation.</li>
-                <li>If budget is insufficient, understand why the shortfall occurred and resolve it with Finance; flag to the Head of Marketing immediately.</li>
+                <li>Check daily that there's enough budget to keep both GMV Products and GMV Live ads running without a break.</li>
+                <li>Track ad spend and pacing against the budget.</li>
+                <li>If budget isn't enough, find out why and fix it with Finance. Tell the Head of Marketing straight away.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A current view of ad/placement performance and budget pacing, with GMV Products and GMV Live ads confirmed to have sufficient running budget.</div>
+            <div class="field"><span class="label">Output:</span> A current view of ad performance and budget pacing, with GMV Products and GMV Live ads confirmed to have enough budget.</div>
           </div>
         </div>
 
@@ -762,10 +660,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Review findings from listing health, traffic/conversion, competitor, and ad/budget monitoring together.</li>
-                <li>Decide whether content, pricing, placement, or budget adjustments are warranted.</li>
+                <li>Decide if content, pricing, placement, or budget needs to change.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A clear decision on what, if anything, needs to be revised.</div>
+            <div class="field"><span class="label">Output:</span> A clear decision on what, if anything, needs to change.</div>
           </div>
         </div>
 
@@ -777,45 +675,22 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Revise listing content (titles, images, descriptions) where content is the driver.</li>
-                <li>Adjust pricing, placement, or bidding where that is the driver.</li>
-                <li>Track the impact of each revision against pre-change performance.</li>
+                <li>Change pricing, placement, or bidding where that's the cause.</li>
+                <li>Track the effect of each change against performance before the change.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Listings and campaigns continuously optimized based on performance data.</div>
+            <div class="field"><span class="label">Output:</span> Listings and campaigns keep improving based on performance data.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s2-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>A listing is delisted or flagged by a platform</td><td>Investigate the cause immediately and resolve or escalate to the platform's seller support; inform the Head of Marketing if sales-impacting.</td></tr>
-          <tr><td>Traffic or conversion drops more than 20% week-over-week for a listing (proposed threshold)</td><td>Check for listing errors, stockouts, or a competitor move before assuming a demand issue; escalate to the Head of Marketing if unresolved within 48 hours.</td></tr>
-          <tr><td>Ad budget is pacing more than 20% over or under the planned monthly budget by the mid-month point (proposed threshold)</td><td>Flag to the Media Manager and adjust pacing; escalate to the Head of Marketing if a budget reallocation is needed.</td></tr>
-          <tr><td>Insufficient budget to keep GMV Products or GMV Live ads running</td><td>Understand why the shortfall occurred, resolve with Finance, and flag to the Head of Marketing immediately.</td></tr>
-          <tr><td>A competitor price move requires a response</td><td>Assess margin impact before matching; escalate to the Head of Marketing if a mechanics change is required.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s2-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Listing health issues resolved</td><td>4 hours for text/pricing fixes; 1 business day for image edits</td><td>Time from detection to resolution, by issue type</td></tr>
-          <tr><td>Underperforming listings actioned</td><td>4 product listings per month across platforms (4 unique products, since the same PDP is used across platforms)</td><td>Count of unique products revised per month</td></tr>
-          <tr><td>Ad budget pacing accuracy</td><td>Within 80% of planned pacing</td><td>Actual vs. planned spend</td></tr>
-          <tr><td>GMV Products / GMV Live ads running without budget-related interruption</td><td>100% — no stoppages due to insufficient budget</td><td>Count of budget-related ad pauses/stops per month</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s2-related">
         <h2>Related Documents</h2>
         <ul class="links-list">
-          <li>Platform seller dashboards — Shopify, TikTok Shop, Shopee, Lazada <span class="note" style="margin:0;">[links to be added]</span></li>
+          <li>Platform seller dashboards: Shopify, TikTok Shop, Shopee, Lazada <span class="note" style="margin:0;">[links to be added]</span></li>
           <li><a class="ext-link" href="https://docs.google.com/spreadsheets/d/1qCH5PA7sWrVsFYZfITWflSmYvu5ZDgWEXKalhYtbcCQ/edit?gid=382562974#gid=382562974" target="_blank" rel="noopener">Consolidated Platform Monitoring Dashboard (Google Sheet)</a></li>
-          <li>Cross-reference: Section 1 — Campaign Calendar &amp; Platform Ops</li>
-          <li>Cross-reference: Section 3 — Price Accuracy &amp; Promo/Live Registrations</li>
+          <li>See Section 1: Campaign Calendar &amp; Platform Ops</li>
+          <li>See Section 3: Price Accuracy &amp; Promo/Live Registrations</li>
         </ul>
       </div>
 
@@ -824,58 +699,28 @@
     <!-- ================= SECTION 3: PRICE ACCURACY & PROMO/LIVE REGISTRATIONS ================= -->
     <div class="tab-content" id="section3">
 
-      <div class="card" id="s3-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to ensure pricing stays accurate across Shopify, TikTok Shop, Shopee, and Lazada at all times, and to capture platform promo and live-selling opportunities outside major campaigns — registering for available slots and coordinating execution with the eCommerce Executive.</p>
-      </div>
-
       <div class="card" id="s3-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Monitoring price accuracy across all platforms against approved pricing and campaign mechanics</li>
+              <li>Checking prices on all platforms against approved prices and campaign offers</li>
               <li>Correcting price discrepancies immediately when found</li>
               <li>Tracking and registering for platform promo slots (flash sales, voucher programs) outside major campaigns</li>
               <li>Tracking and registering for live-selling slots (TikTok LIVE, Shopee Live) outside major campaigns</li>
-              <li>Coordinating live-selling execution with the eCommerce Executive</li>
+              <li>Working with the eCommerce Executive on running live sales</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Major campaign registration and mechanics — covered under Section 1: Campaign Calendar &amp; Platform Ops</li>
-              <li>Live streaming execution itself — owned by the eCommerce Executive (Process Documentation, Live Streaming Management)</li>
-              <li>Broader listing/traffic/ad monitoring — covered under Section 2: Platform Monitoring &amp; Optimization</li>
+              <li>Major campaign registration and offers: covered in Section 1: Campaign Calendar &amp; Platform Ops</li>
+              <li>Running the live streams: owned by the eCommerce Executive (see Live Streaming Management)</li>
+              <li>Wider listing, traffic, and ad monitoring: covered in Section 2: Platform Monitoring &amp; Optimization</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s3-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Monitor Price Accuracy</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Correct Discrepancies</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>Head of Marketing (material errors)</td></tr>
-          <tr><td>3. Track Promo/Live Slots</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Register for Slots</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Coordinate Execution</td><td>eCommerce Manager, eCommerce Executive</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>6. Update Internal Calendar</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s3-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Monitor live pricing across all platforms against approved pricing and mechanics.</li>
-          <li>If a discrepancy is found, correct it immediately and verify.</li>
-          <li>Track upcoming promo slots and live-selling slots outside major campaigns, and assess fit against the calendar and stock.</li>
-          <li>If worth pursuing, register/apply for the slot via each platform's seller center.</li>
-          <li>Coordinate execution with the eCommerce Executive, who owns live-selling execution.</li>
-          <li>Update the internal calendar with confirmed slots and pricing status.</li>
-        </ol>
       </div>
 
       <div class="card" id="s3-diagram">
@@ -969,11 +814,11 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Check live pricing on Shopify, TikTok Shop, Shopee, and Lazada against the master price list and campaign mechanics.</li>
-                <li>Identify any discrepancies between the master price list and live pricing.</li>
-                <li>Before flagging as a discrepancy, check that the difference isn't explained by a voucher or discount made available by the platform itself.</li>
+                <li>Find any gaps between the master price list and live prices.</li>
+                <li>Before calling it a gap, check the difference isn't from a voucher or discount the platform itself offers.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Confirmed pricing accuracy, or a list of genuine discrepancies to correct.</div>
+            <div class="field"><span class="label">Output:</span> Prices confirmed correct, or a list of real gaps to fix.</div>
           </div>
         </div>
 
@@ -985,10 +830,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Correct the price on the affected platform(s) as soon as a discrepancy is found.</li>
-                <li>Verify the correction is live and accurate.</li>
+                <li>Check the fix is live and correct.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Accurate, corrected pricing live on all platforms.</div>
+            <div class="field"><span class="label">Output:</span> Correct prices live on all platforms.</div>
           </div>
         </div>
 
@@ -1000,10 +845,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Track upcoming platform promo slots (flash sales, voucher programs) and live-selling slots (TikTok LIVE, Shopee Live) outside major campaigns.</li>
-                <li>Assess fit against the campaign calendar and stock availability.</li>
+                <li>Check fit with the campaign calendar and stock.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A shortlist of promo/live slots worth pursuing.</div>
+            <div class="field"><span class="label">Output:</span> A shortlist of promo and live slots worth going for.</div>
           </div>
         </div>
 
@@ -1011,31 +856,31 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 4: Register for Promo &amp; Live-Selling Slots</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Manager</div>
-            <div class="field"><span class="label">When:</span> Within 48 hours of a platform opening registration for a slot, and no later than 24 hours before the registration window closes</div>
+            <div class="field"><span class="label">When:</span> Within 48 hours of a platform opening registration for a slot, and no later than 24 hours before registration closes.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Register/apply for selected promo or live-selling slots directly via each platform's seller center, targeting within 48 hours of the registration window opening.</li>
-                <li>If the 48-hour target is missed, ensure registration is still submitted no later than 24 hours before the window closes.</li>
-                <li>Confirm slot approval and note the details (date, time, mechanics/requirements).</li>
+                <li>If the 48-hour target is missed, still register no later than 24 hours before registration closes.</li>
+                <li>Confirm the slot is approved and note the details (date, time, requirements).</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Confirmed promo/live-selling slot registrations, submitted within the target window.</div>
+            <div class="field"><span class="label">Output:</span> Promo and live slot registrations confirmed and sent within the target time.</div>
           </div>
         </div>
 
         <div class="step">
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 5: Coordinate Execution with eCommerce Executive</span><span class="chev">▶</span></div>
           <div class="step-body">
-            <div class="field"><span class="label">Who:</span> eCommerce Manager, coordinating with the eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> The eCommerce Executive books streamers into the slot once it's confirmed; key streamer sessions are blocked on the calendar immediately upon confirmed availability</div>
+            <div class="field"><span class="label">Who:</span> eCommerce Manager, working with the eCommerce Executive</div>
+            <div class="field"><span class="label">When:</span> The eCommerce Executive books streamers into the slot once it's confirmed. Key streamer sessions are blocked on the calendar as soon as availability is confirmed.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Hand off live-selling slot details to the eCommerce Executive, who books streamers into the slot and owns live streaming execution.</li>
-                <li>For key streamers specifically, block the session on the calendar immediately upon confirmation — confirmation is only given after checking the streaming calendar for availability.</li>
-                <li>Confirm promo slot mechanics are reflected correctly on the platform ahead of the live window.</li>
+                <li>For key streamers, block the session on the calendar as soon as it's confirmed. Only confirm after checking the streaming calendar for availability.</li>
+                <li>Check the promo slot offers are set up correctly on the platform before it goes live.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Promo and live-selling slots executed as planned, with key streamer sessions locked in immediately upon confirmed availability.</div>
+            <div class="field"><span class="label">Output:</span> Promo and live slots run as planned, with key streamer sessions locked in as soon as availability is confirmed.</div>
           </div>
         </div>
 
@@ -1047,42 +892,21 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Log confirmed promo/live-selling slots and any price corrections made.</li>
-                <li>Keep the internal calendar current for visibility across the team.</li>
+                <li>Keep the internal calendar up to date so the team can see it.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> An internal calendar that reflects confirmed slots and pricing status.</div>
+            <div class="field"><span class="label">Output:</span> An internal calendar that shows confirmed slots and pricing status.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s3-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>A price discrepancy is found (live price differs from the master price list, and isn't explained by a platform voucher/discount)</td><td>Correct immediately and escalate to the Head of Marketing; assess if any orders were affected.</td></tr>
-          <tr><td>A promo or live-selling slot conflicts with the campaign calendar</td><td>Prioritize based on expected impact; consult the Head of Marketing if unclear.</td></tr>
-          <tr><td>A live-selling slot is confirmed but the eCommerce Executive is unavailable</td><td>Escalate to the Head of Marketing to find coverage or release the slot in time.</td></tr>
-          <tr><td>A platform changes promo/live slot terms after registration</td><td>Reassess fit and flag to the Head of Marketing if the change affects mechanics or stock commitments.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s3-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Price accuracy across platforms</td><td>100%, no live discrepancies (weekly check)</td><td>Count of discrepancies found per check</td></tr>
-          <tr><td>Time to correct a price discrepancy</td><td>Immediately upon discovery</td><td>Time from detection to correction</td></tr>
-          <tr><td>Promo/live slot registration turnaround</td><td>Within 48 hours of window opening (24 hours before closing at minimum)</td><td>Registration date vs. window open/close dates</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s3-related">
         <h2>Related Documents</h2>
         <ul class="links-list">
           <li><a class="ext-link" href="https://docs.google.com/spreadsheets/d/1qCH5PA7sWrVsFYZfITWflSmYvu5ZDgWEXKalhYtbcCQ/edit?gid=382562974#gid=382562974" target="_blank" rel="noopener">Master Price List &amp; Campaign Mechanics (Google Sheet)</a></li>
-          <li>Platform promo/live-selling program pages — TikTok Shop, Shopee, Lazada <span class="note" style="margin:0;">[to confirm]</span></li>
-          <li>Cross-reference: eCommerce Executive Process Documentation — Live Streaming Management</li>
-          <li>Cross-reference: Section 1 — Campaign Calendar &amp; Platform Ops</li>
+          <li>Platform promo and live-selling program pages: TikTok Shop, Shopee, Lazada <span class="note" style="margin:0;">[to confirm]</span></li>
+          <li>See: eCommerce Executive document, Live Streaming Management</li>
+          <li>See Section 1: Campaign Calendar &amp; Platform Ops</li>
         </ul>
       </div>
 
@@ -1091,59 +915,27 @@
     <!-- ================= SECTION 4: PERFORMANCE TRACKING & REPORTING ================= -->
     <div class="tab-content" id="section4">
 
-      <div class="card" id="s4-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to keep sales, traffic, and conversion performance across Shopify, TikTok Shop, Shopee, and Lazada visible on a regular cadence — a weekly summary to the Head of Marketing, and a fuller monthly report presented no later than the 10th of the month to the Head of Marketing, CEO, Brand Manager, and each brand's co-founder — so performance trends and issues are surfaced and acted on in time.</p>
-      </div>
-
       <div class="card" id="s4-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Tracking daily sales, traffic, and conversion performance across all platforms</li>
-              <li>Compiling and submitting a weekly performance summary to the Head of Marketing</li>
-              <li>Attending the weekly paid media performance sync with the Media Manager and Head of Marketing; agreeing on creative refresh timelines and briefing the Digital Marketing Manager on refresh needs within 24 hours of the sync</li>
-              <li>Compiling and presenting a fuller monthly performance report, no later than the 10th of the month, to the Head of Marketing, CEO, Brand Manager, and each brand's co-founder (or shared as a soft copy if attendance isn't possible)</li>
-              <li>Capturing follow-up actions from reporting discussions and routing them into calendar planning or optimization work</li>
+              <li>Tracking daily sales, traffic, and conversion on all platforms</li>
+              <li>Putting together and sending a weekly performance summary to the Head of Marketing</li>
+              <li>Joining the weekly paid media sync with the Media Manager and Head of Marketing, agreeing refresh timelines, and briefing the Digital Marketing Manager on refresh needs within 24 hours of the sync</li>
+              <li>Putting together and presenting a fuller monthly report by the 10th of the month to the Head of Marketing, CEO, Brand Manager, and each brand's co-founder (or sharing a soft copy if they can't attend)</li>
+              <li>Noting follow-up actions from reporting and feeding them into calendar planning or optimisation</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Acting on the findings (calendar changes, listing revisions, price corrections) — covered under Sections 1-3</li>
-              <li>Social media and KOL reporting — covered under the Digital Marketing Manager's process documentation</li>
+              <li>Acting on the findings (calendar changes, listing updates, price fixes): covered in Sections 1-3</li>
+              <li>Social media and KOL reporting: covered in the Digital Marketing Manager's document</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s4-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Track Daily Performance</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Weekly Summary to HoM</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>3. Weekly Paid Media Sync (MM + eComm Mgr + HoM)</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>Media Manager, Head of Marketing</td><td>Digital Marketing Manager (post-sync brief)</td></tr>
-          <tr><td>4. Brief DMM on creative refresh needs</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>Digital Marketing Manager</td></tr>
-          <tr><td>5. Compile Monthly Report</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>6. Present Monthly Report</td><td>eCommerce Manager</td><td>Head of Marketing</td><td>—</td><td>CEO (Miza), Brand Manager (Nick), brand co-founders (if available)</td></tr>
-          <tr><td>7. Capture Follow-Up Actions</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s4-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Track daily sales, traffic, and conversion performance across all platforms.</li>
-          <li>Compile a weekly performance summary and submit it to the Head of Marketing.</li>
-          <li>Attend the weekly paid media performance sync with the Media Manager and Head of Marketing. Review paid channel performance data (CTR, ROAS, frequency), align on optimisation priorities, and agree on creative refresh timelines for any fatigued creatives.</li>
-          <li>Within 24 hours of the sync, brief the Digital Marketing Manager on which creatives need refreshing, the fatigue signal, and the agreed delivery timeline. Log the refresh tasks in ClickUp.</li>
-          <li>Compile a fuller monthly performance report covering trends, campaigns, and platform breakdown.</li>
-          <li>Present the monthly report to the Head of Marketing.</li>
-          <li>Capture follow-up actions and route them into campaign calendar planning, platform monitoring/optimization, or price/promo work.</li>
-        </ol>
       </div>
 
       <div class="card" id="s4-diagram">
@@ -1215,7 +1007,7 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Track sales, traffic, and conversion metrics across Shopify, TikTok Shop, Shopee, and Lazada.</li>
-                <li>Note any notable spikes or drops for follow-up.</li>
+                <li>Note any big spikes or drops to follow up.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> An up-to-date view of platform performance.</div>
@@ -1230,10 +1022,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Compile a weekly summary of sales, traffic, and conversion performance vs. the prior week.</li>
-                <li>Submit the summary to the Head of Marketing.</li>
+                <li>Send the summary to the Head of Marketing.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A weekly performance summary delivered to the Head of Marketing.</div>
+            <div class="field"><span class="label">Output:</span> A weekly performance summary sent to the Head of Marketing.</div>
           </div>
         </div>
 
@@ -1241,14 +1033,14 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 3: Compile Monthly Performance Report</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Manager</div>
-            <div class="field"><span class="label">When:</span> Monthly, no later than the 10th of the month (week 2)</div>
+            <div class="field"><span class="label">When:</span> Monthly, by the 10th of the month (week 2).</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Compile a fuller monthly report covering trend performance, campaign results, and platform-by-platform breakdown, using the reporting template on Canva.</li>
-                <li>Include commentary on notable wins, misses, and drivers.</li>
+                <li>Add comments on big wins, misses, and what caused them.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A monthly performance report ready for review, completed no later than the 10th of the month.</div>
+            <div class="field"><span class="label">Output:</span> A monthly performance report ready for review, done by the 10th of the month.</div>
           </div>
         </div>
 
@@ -1256,16 +1048,16 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 4: Present Monthly Report</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Manager</div>
-            <div class="field"><span class="label">When:</span> Monthly, no later than the 10th of the month (week 2)</div>
+            <div class="field"><span class="label">When:</span> Monthly, by the 10th of the month (week 2).</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Send a calendar invite in advance to lock in the presentation session.</li>
                 <li>Present the monthly report to the Head of Marketing, CEO (Miza), Brand Manager (Nick), and each brand's co-founder if available.</li>
-                <li>If a co-founder or other invited stakeholder isn't available, send them the final soft copy for visibility instead of rescheduling.</li>
-                <li>Capture any follow-up questions or requested deep-dives.</li>
+                <li>If a co-founder or other invitee can't attend, send them the final soft copy instead of rescheduling.</li>
+                <li>Note any follow-up questions or deep-dive requests.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> The monthly report presented and discussed with the full audience, or shared as a soft copy with anyone unable to attend.</div>
+            <div class="field"><span class="label">Output:</span> The monthly report presented and discussed with everyone, or shared as a soft copy with anyone who couldn't attend.</div>
           </div>
         </div>
 
@@ -1277,41 +1069,20 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Capture any resulting follow-up actions from reporting discussions.</li>
-                <li>Feed relevant actions into campaign calendar planning (Section 1) and platform monitoring/optimization (Section 2) or price/promo actions (Section 3).</li>
+                <li>Feed relevant actions into campaign planning (Section 1), platform monitoring (Section 2), or price and promo actions (Section 3).</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Follow-up actions logged and routed to the relevant process.</div>
+            <div class="field"><span class="label">Output:</span> Follow-up actions logged and sent to the right process.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s4-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>The Head of Marketing is unavailable for the monthly report presentation</td><td>Reschedule promptly and share the report in writing in the meantime.</td></tr>
-          <tr><td>A co-founder or other invited stakeholder can't attend the monthly presentation</td><td>Send them the final soft copy for visibility; no need to reschedule solely for their attendance.</td></tr>
-          <tr><td>A significant performance drop is discovered mid-week</td><td>Flag to the Head of Marketing immediately rather than waiting for the weekly summary.</td></tr>
-          <tr><td>Data from a platform is unavailable or delayed</td><td>Note the gap in the report and follow up with the platform or update once available.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s4-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Weekly summary submitted on time</td><td>100%, per agreed weekly cadence</td><td>Submission date vs. agreed cadence</td></tr>
-          <tr><td>Monthly report presented on time</td><td>100%, no later than the 10th of the month</td><td>Presentation date vs. the 10th of the month</td></tr>
-          <tr><td>Follow-up actions captured and routed</td><td>100% of agreed actions logged</td><td>Count of actions logged vs. discussed</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s4-related">
         <h2>Related Documents</h2>
         <ul class="links-list">
           <li>Weekly/monthly reporting template — on Canva</li>
-          <li>Platform sales/analytics dashboards — Shopify, TikTok Shop, Shopee, Lazada <span class="note" style="margin:0;">[links to be added]</span></li>
-          <li>Cross-reference: Sections 1-3 (actions arising from reporting)</li>
+          <li>Platform sales and analytics dashboards: Shopify, TikTok Shop, Shopee, Lazada <span class="note" style="margin:0;">[links to be added]</span></li>
+          <li>See Sections 1-3 (actions from reporting)</li>
         </ul>
       </div>
 
@@ -1345,5 +1116,6 @@
   }
 </script>
 
+<script src="theme.js"></script>
 </body>
 </html>

@@ -215,11 +215,12 @@
     .confirm-box ul.plain li { font-size: 17px; }
   }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
 <header class="top">
-  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All roles</a>
+  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All documents</a>
   <h1>eCommerce Executive — Process Documentation</h1>
   <div class="meta">Owner: eCommerce Executive &nbsp;|&nbsp; Last Updated: 14 July 2026 &nbsp;|&nbsp; Review Cadence: Quarterly</div>
 </header>
@@ -228,68 +229,48 @@
   <nav class="side">
     <button class="section-tab active" data-tab="section1" onclick="showTab('section1', this)">Section 1: Live Streaming Management</button>
     <div class="jumplist visible" id="jump-section1">
-      <a href="#s1-purpose">Purpose</a>
       <a href="#s1-scope">Scope</a>
-      <a href="#s1-raci">RACI Matrix</a>
-      <a href="#s1-flow">Process Flow</a>
       <a href="#s1-diagram">Process Flow Diagram</a>
       <a href="#s1-steps">Detailed Steps</a>
-      <a href="#s1-exceptions">Exceptions & Edge Cases</a>
-      <a href="#s1-metrics">Metrics</a>
       <a href="#s1-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section2" onclick="showTab('section2', this)">Section 2: KOL Management</button>
     <div class="jumplist" id="jump-section2">
-      <a href="#s2-purpose">Purpose</a>
       <a href="#s2-scope">Scope</a>
       <a href="#s2-criteria">Brand Creator Criteria</a>
       <a href="#s2-budget">Budget & Collaboration Type</a>
-      <a href="#s2-raci">RACI Matrix</a>
-      <a href="#s2-flow">Process Flow</a>
       <a href="#s2-diagram">Process Flow Diagram</a>
       <a href="#s2-steps">Detailed Steps</a>
       <a href="#s2-templates">Outreach Message Templates</a>
       <a href="#s2-handoff">Handoff Boundary</a>
-      <a href="#s2-exceptions">Exceptions & Edge Cases</a>
-      <a href="#s2-metrics">Metrics</a>
       <a href="#s2-related">Related Documents</a>
       <a href="#s2-confirm">Items to Confirm</a>
     </div>
 
     <button class="section-tab" data-tab="section3" onclick="showTab('section3', this)">Section 3: eCommerce Support</button>
     <div class="jumplist" id="jump-section3">
-      <a href="#s3-purpose">Purpose</a>
       <a href="#s3-structure">Reporting File Structure</a>
       <a href="#s3-scope">Scope</a>
-      <a href="#s3-raci">RACI Matrix</a>
-      <a href="#s3-flow">Process Flow</a>
       <a href="#s3-diagram">Process Flow Diagram</a>
       <a href="#s3-steps">Detailed Steps</a>
-      <a href="#s3-exceptions">Exceptions & Edge Cases</a>
-      <a href="#s3-metrics">Metrics</a>
       <a href="#s3-related">Related Documents</a>
       <a href="#s3-confirm">Items to Confirm</a>
     </div>
 
     <button class="section-tab" data-tab="section4" onclick="showTab('section4', this)">Section 4: Community Management</button>
     <div class="jumplist" id="jump-section4">
-      <a href="#s4-purpose">Purpose</a>
       <a href="#s4-objectives">Objectives</a>
       <a href="#s4-engagement">Engagement Framework</a>
       <a href="#s4-scope">Scope</a>
       <a href="#s4-framework">Classification Framework</a>
       <a href="#s4-brands">Brand-Specific Examples</a>
-      <a href="#s4-raci">RACI Matrix</a>
-      <a href="#s4-flow">Process Flow</a>
       <a href="#s4-diagram">Process Flow Diagram</a>
       <a href="#s4-steps">Detailed Steps</a>
       <a href="#s4-tracker">Moderation Tracker</a>
       <a href="#s4-ban">Ban Policy</a>
       <a href="#s4-report">Monthly Report</a>
       <a href="#s4-tnc">Website T&amp;C</a>
-      <a href="#s4-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s4-metrics">Metrics</a>
       <a href="#s4-related">Related Documents</a>
     </div>
   </nav>
@@ -298,11 +279,6 @@
 
     <!-- ================= SECTION 1 ================= -->
     <div class="tab-content active" id="section1">
-
-      <div class="card" id="s1-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to ensure a consistent, well-managed pipeline of live streamers driving sales for the brand on Shopee and TikTok — from recruitment and onboarding through to performance tracking and payment. It defines how streamers are sourced, filtered, rated, onboarded, equipped, kept engaged, tracked, paid, and supported.</p>
-      </div>
 
       <div class="card" id="s1-scope">
         <h2>Scope</h2>
@@ -313,10 +289,10 @@
               <li>Streamer application intake and filtering</li>
               <li>Rate negotiation and agreement</li>
               <li>Onboarding via WhatsApp</li>
-              <li>Live stream kit distribution and Shopee/TikTok Seller account access</li>
+              <li>Giving out live stream kits and Shopee/TikTok Seller account access</li>
               <li>Bi-monthly promotional updates and session follow-up</li>
-              <li>Registering TikTok live sessions for platform voucher eligibility</li>
-              <li>Tracking of sales, commission, media spend, and MER</li>
+              <li>Registering TikTok live sessions so they qualify for platform vouchers</li>
+              <li>Tracking sales, commission, media spend, and MER</li>
               <li>Bi-monthly HR payment reporting</li>
               <li>Ongoing streamer support and query resolution</li>
             </ul>
@@ -326,41 +302,11 @@
             <ul class="plain">
               <li>KOL Management (Section 2)</li>
               <li>General eCommerce Support (Section 3)</li>
-              <li>Production/creative direction of the live show format itself</li>
-              <li>Platform-side technical configuration unrelated to streamer access</li>
+              <li>Directing the creative and format of the live show itself</li>
+              <li>Platform technical setup that isn't about streamer access</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s1-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Application Intake & Filtering</td><td>eComm Executive</td><td>eComm Executive</td><td>Referring agencies/streamers</td><td>eComm Manager</td></tr>
-          <tr><td>2. Rate Negotiation</td><td>eComm Executive</td><td>eComm Executive</td><td>eComm Manager (above-threshold rates)</td><td>Finance</td></tr>
-          <tr><td>3. Onboarding (WhatsApp)</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>eComm Manager</td></tr>
-          <tr><td>4. Kit & Platform Access</td><td>eComm Executive</td><td>eComm Executive</td><td>IT/Platform Admin</td><td>eComm Manager</td></tr>
-          <tr><td>5. Promo Updates & Follow-Up</td><td>eComm Executive</td><td>eComm Executive</td><td>Marketing (promo calendar)</td><td>eComm Manager</td></tr>
-          <tr><td>6. Performance Tracking (MER)</td><td>eComm Executive</td><td>eComm Executive</td><td>Finance (media spend)</td><td>eComm Manager</td></tr>
-          <tr><td>7. HR Payment Reporting</td><td>eComm Executive</td><td>eComm Manager</td><td>Finance</td><td>HR</td></tr>
-          <tr><td>8. Streamer Support</td><td>eComm Executive</td><td>eComm Executive</td><td>eComm Manager (escalations)</td><td>—</td></tr>
-        </table>
-        <div class="note">Note: "eComm Manager" refers to the eCommerce Executive's direct manager/Head of eCommerce — update the title as needed.</div>
-      </div>
-
-      <div class="card" id="s1-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Streamer applies (form, direct inbound, or referral) and is filtered against criteria, including past brands worked with and sample videos.</li>
-          <li>Rate is negotiated using the rate card as a baseline; manager sign-off is needed above 10% commission or $25–$50/hour.</li>
-          <li>Streamer is onboarded via WhatsApp and required details are collected.</li>
-          <li>Live stream kit and product samples are shared; Shopee and TikTok access is granted.</li>
-          <li>Promotional updates are sent in Week 1 and Week 3 (two weeks ahead of go-live); under-booked streamers are followed up, and TikTok sessions are registered for voucher eligibility.</li>
-          <li>Sales, commission, and media spend are logged in the Google Sheet tracker and MER is calculated.</li>
-          <li>A payment report is sent to HR every Monday evening of Week 2 and Week 4 (latest Tuesday morning).</li>
-          <li>Streamer questions are answered within 10 minutes during working hours/live sessions; escalations go to the eComm Manager.</li>
-        </ol>
       </div>
 
       <div class="card" id="s1-diagram">
@@ -487,13 +433,13 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Monitor all three application channels daily: the streamer application form, direct inbound requests (WhatsApp/social DM), and referrals from agencies or existing streamers.</li>
-                <li>Log every applicant in the streamer pipeline tracker: name, platform(s), follower count/engagement, niche, contact details, and source channel.</li>
-                <li>Screen each applicant against filtering criteria: platform reach and engagement rate, content/niche fit with the brand, and professionalism or track record (for referrals).</li>
-                <li>Check which other brands the applicant has previously gone live for, and request sample videos of past live sessions to assess presentation and fit.</li>
-                <li>Shortlist applicants who meet the criteria and move them to rate negotiation (Step 2). Send a polite decline to applicants who do not qualify.</li>
+                <li>Log every applicant in the streamer tracker: name, platform(s), followers and engagement, niche, contact details, and where they came from.</li>
+                <li>Check each applicant against the criteria: reach and engagement, fit with the brand, and professionalism or track record (for referrals).</li>
+                <li>Check which other brands they have gone live for, and ask for sample videos of past live sessions to see how they present.</li>
+                <li>Shortlist applicants who meet the criteria and move them to rate talks (Step 2). Send a polite decline to those who don't.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A shortlist of qualified streamer candidates, logged in the tracker and ready for rate discussion.</div>
+            <div class="field"><span class="label">Output:</span> A shortlist of qualified streamers, logged in the tracker and ready for rate talks.</div>
           </div>
         </div>
 
@@ -505,13 +451,13 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Reference the internal rate card to determine the baseline rate for the streamer's tier (e.g. follower/engagement band).</li>
-                <li>For high-demand or top-tier streamers, negotiate above the card rate where justified.</li>
-                <li>Manager sign-off is required if the proposed commission exceeds 10% of sales, or if the hourly rate exceeds $25–$50/hour.</li>
-                <li>Communicate the proposed rate to the streamer, typically via WhatsApp.</li>
-                <li>Confirm the final agreed rate in writing before proceeding to onboarding, and record it in the streamer tracker.</li>
+                <li>For in-demand or top streamers, you can offer above the card rate if it's worth it.</li>
+                <li>Manager sign-off is needed if the commission is above 10% of sales, or the hourly rate is above $25-$50 an hour.</li>
+                <li>Tell the streamer the proposed rate, usually on WhatsApp.</li>
+                <li>Confirm the final rate in writing before onboarding, and record it in the streamer tracker.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A documented, agreed rate for the streamer, ready for onboarding.</div>
+            <div class="field"><span class="label">Output:</span> A written, agreed rate for the streamer, ready for onboarding.</div>
           </div>
         </div>
 
@@ -523,12 +469,12 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Add the streamer to the onboarding WhatsApp thread.</li>
-                <li>Send a welcome message covering brand overview, points of contact, and next steps.</li>
-                <li>Collect required details for setup and payment (e.g. bank/payment information).</li>
-                <li>Confirm the streamer has the necessary app(s) installed and is ready to proceed to kit distribution and platform access (Step 4).</li>
+                <li>Send a welcome message with a brand overview, who to contact, and next steps.</li>
+                <li>Collect the details needed for setup and payment (e.g. bank details).</li>
+                <li>Check the streamer has the apps installed and is ready for the kit and platform access (Step 4).</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Streamer onboarded and ready to receive their kit and platform access.</div>
+            <div class="field"><span class="label">Output:</span> Streamer onboarded and ready to get their kit and platform access.</div>
           </div>
         </div>
 
@@ -536,16 +482,16 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 4: Live Stream Kit Distribution & Platform Access</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> After onboarding, before the streamer's first live session</div>
+            <div class="field"><span class="label">When:</span> After onboarding, before the streamer's first live session.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Share the Live Stream Kit via WhatsApp: brand guidelines and talking points, plus arrange delivery or pickup of product samples for the streamer to showcase live.</li>
-                <li>Grant Shopee Seller account access by collecting the streamer's registered email and mobile number and adding them as an authorized user.</li>
-                <li>Grant TikTok Shop access by sharing the shared TikTok Seller login credentials securely, reminding the streamer these credentials are confidential and must not be shared further.</li>
-                <li>Confirm the streamer can log in and access both platforms before their first scheduled session.</li>
+                <li>Give Shopee Seller access: collect the streamer's registered email and mobile number and add them as an authorised user.</li>
+                <li>Give TikTok Shop access: share the shared TikTok Seller login securely. Remind the streamer it is confidential and must not be shared.</li>
+                <li>Check the streamer can log in to both platforms before their first session.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Streamer fully equipped with brand materials, product samples, and working platform access.</div>
+            <div class="field"><span class="label">Output:</span> Streamer has brand materials, product samples, and working platform access.</div>
           </div>
         </div>
 
@@ -553,18 +499,18 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 5: Bi-Monthly Promotional Updates & Session Follow-Up</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Twice per month — Week 1 and Week 3, sent two weeks ahead of each promotion period</div>
+            <div class="field"><span class="label">When:</span> Twice a month: Week 1 and Week 3, sent two weeks before each promotion period.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Compile upcoming Shopee/TikTok promotions and campaigns relevant to live sessions.</li>
-                <li>Send the Week 1 update covering promotion mechanics going live in Week 3; send the Week 3 update covering promotion mechanics going live in the following month's Week 1.</li>
-                <li>Broadcast the update to all active streamers via WhatsApp, highlighting promotions and available session slots to register for.</li>
-                <li>Cross-check the session tracker for streamers who have registered for fewer than 4 live sessions in the month.</li>
-                <li>Send a personalized follow-up message to those streamers, encouraging them to register for their preferred session slots.</li>
-                <li>For sessions on TikTok, additionally register each live stream via TikTok's LIVE registration so it is recognised by TikTok and eligible for additional platform vouchers.</li>
+                <li>The Week 1 update covers promotions starting in Week 3. The Week 3 update covers promotions starting in Week 1 of next month.</li>
+                <li>Send the update to all active streamers on WhatsApp, highlighting promotions and open session slots to register for.</li>
+                <li>Check the session tracker for streamers who have registered for fewer than 4 live sessions this month.</li>
+                <li>Send those streamers a personal follow-up, encouraging them to register for the slots they prefer.</li>
+                <li>For TikTok sessions, also register each live stream through TikTok's LIVE registration so TikTok recognises it and it qualifies for extra platform vouchers.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Streamers kept informed of promotions; under-booked streamers re-engaged and prompted to register; TikTok sessions registered for voucher eligibility.</div>
+            <div class="field"><span class="label">Output:</span> Streamers know about promotions. Streamers with few bookings are nudged to register. TikTok sessions are registered for vouchers.</div>
           </div>
         </div>
 
@@ -572,13 +518,13 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 6: Performance Tracking — Sales, Commission, Media Spend & MER</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Ongoing; updated after each live session, at minimum weekly</div>
+            <div class="field"><span class="label">When:</span> Ongoing. Update after each live session, and at least weekly.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Open the existing Google Sheet tracker used for this purpose.</li>
-                <li>Record, per streamer per session: date, platform, recorded sales, commission earned, and media budget spent behind the session.</li>
-                <li>Ensure the Marketing Efficiency Ratio (MER = Total Sales Revenue ÷ Total Media Spend) is calculated correctly per streamer/session and rolled up to a brand-level MER.</li>
-                <li>Flag any discrepancies (missing sales data, unclear media spend) to Marketing or Finance for resolution before they feed into reporting.</li>
+                <li>For each streamer and session, record: date, platform, sales, commission earned, and media budget spent on the session.</li>
+                <li>Make sure the Marketing Efficiency Ratio (MER = Total Sales Revenue ÷ Total Media Spend) is worked out correctly for each streamer and session, and added up into one MER for the brand.</li>
+                <li>Flag any gaps (missing sales data, unclear media spend) to Marketing or Finance to fix before they go into reports.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> An accurate, up-to-date record of sales, commission, and MER for the brand.</div>
@@ -589,16 +535,16 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 7: HR Payment Reporting (Bi-Monthly)</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Twice per month — Week 2 and Week 4, sent every Monday evening (at the latest, Tuesday morning)</div>
+            <div class="field"><span class="label">When:</span> Twice a month: Week 2 and Week 4, sent every Monday evening (Tuesday morning at the latest).</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Pull the latest figures from the Google Sheet tracker for the relevant reporting period.</li>
-                <li>Compile the HR payment report, including: streamer name and bank/payment details, sessions completed and agreed rate, and sales and commission earned.</li>
-                <li>Review figures for accuracy against the tracker before submission.</li>
-                <li>Send the report to HR every Monday evening of Week 2 and Week 4, at the latest by Tuesday morning, so payment can be processed on schedule.</li>
+                <li>Put together the HR payment report: streamer name and payment details, sessions done and agreed rate, and sales and commission earned.</li>
+                <li>Check the figures against the tracker before sending.</li>
+                <li>Send the report to HR on the Monday evening of Week 2 and Week 4 (Tuesday morning at the latest) so payment is on time.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> HR receives accurate, timely data to process streamer payments twice a month.</div>
+            <div class="field"><span class="label">Output:</span> HR gets accurate data on time to pay streamers twice a month.</div>
           </div>
         </div>
 
@@ -610,39 +556,13 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Monitor WhatsApp for questions from live streamers regarding schedules, rates, platform access, or session logistics.</li>
-                <li>Respond to queries within 10 minutes during working hours and during live sessions.</li>
-                <li>Resolve straightforward issues directly; escalate rate disputes, contractual issues, or anything beyond the Executive's authority to the eCommerce Manager.</li>
+                <li>Reply to questions within 10 minutes during working hours and live sessions.</li>
+                <li>Fix simple issues yourself. Escalate rate disputes, contract issues, or anything beyond your authority to the eCommerce Manager.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Streamers feel supported; issues are resolved promptly or escalated appropriately.</div>
+            <div class="field"><span class="label">Output:</span> Streamers feel supported. Issues are fixed quickly or escalated.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s1-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>Applicant fails filtering criteria but has a strong social following</td><td>Escalate to eComm Manager for a discretionary review before declining.</td></tr>
-          <tr><td>Streamer requests a commission above 10% of sales, or an hourly rate above $25–$50/hour</td><td>Escalate to eComm Manager for approval before confirming the rate.</td></tr>
-          <tr><td>Streamer loses or forgets the shared TikTok login</td><td>Verify the streamer's identity before resending credentials; rotate the password if the streamer offboards.</td></tr>
-          <tr><td>Streamer registers 0 sessions for 2 consecutive months</td><td>Flag to eComm Manager for review — consider re-engagement or replacement.</td></tr>
-          <tr><td>Sheet figures don't match the platform dashboard</td><td>Reconcile the discrepancy before sending the HR report; delay the report if unresolved rather than submit unverified figures.</td></tr>
-          <tr><td>Streamer disputes their commission calculation</td><td>Review the tracker with the streamer directly; escalate to eComm Manager if unresolved.</td></tr>
-          <tr><td>A streamer is among the 10% who miss the follow-up response target</td><td>Document the specific reason for the miss (e.g. unresponsive, declined, on hiatus) in the tracker.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s1-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>New streamers onboarded per month</td><td>5</td><td>Count from the application tracker</td></tr>
-          <tr><td>Follow-up response rate</td><td>90% (the remaining 10% must have a documented reason for missing)</td><td>% of nudged streamers who register after follow-up</td></tr>
-          <tr><td>Marketing Efficiency Ratio (MER)</td><td>Shortcutx: 5.5 | Tradishot: 8.5 | Solulu: 11</td><td>Total Sales ÷ Total Media Spend, from the Google Sheet tracker, per brand</td></tr>
-          <tr><td>HR report on-time submission</td><td>100%, Monday evening of Week 2 & Week 4 (latest Tuesday morning)</td><td>Submission date/time vs. deadline</td></tr>
-          <tr><td>Streamer query response time</td><td>10 minutes (during working hours and live sessions)</td><td>Timestamp of query vs. timestamp of response</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s1-related">
@@ -659,32 +579,27 @@
     <!-- ================= SECTION 2 ================= -->
     <div class="tab-content" id="section2">
 
-      <div class="card" id="s2-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to identify, vet, and secure relevant social media creators (KOLs) across the brand portfolio — Shortcutx, Tradishot, Solulu Beauty, and Omiee — on TikTok and Instagram. It covers discovery, direct outreach, content and rate negotiation, and handoff to each brand's manager for execution.</p>
-      </div>
-
       <div class="card" id="s2-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Creator discovery and identification on TikTok and Instagram, per brand-specific criteria</li>
+              <li>Finding creators on TikTok and Instagram using each brand's criteria</li>
               <li>Duplicate/history checks before outreach</li>
-              <li>Direct outreach via each brand's own social media accounts</li>
+              <li>Reaching out directly from each brand's own social accounts</li>
               <li>Content format briefing and rate negotiation</li>
-              <li>Logging confirmed creators in ClickUp and assigning to the brand manager for review</li>
+              <li>Logging confirmed creators in ClickUp and assigning them to the brand manager to review</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Creative revisions once a creator is onboarded</li>
-              <li>Ongoing communication with the creator after ClickUp assignment</li>
+              <li>Creative changes once a creator is onboarded</li>
+              <li>Ongoing contact with the creator after the ClickUp assignment</li>
               <li>Invoicing and billing</li>
               <li>Content shooting, filming, or editing</li>
-              <li>Managing the ClickUp card after it has been assigned to the brand manager</li>
+              <li>Managing the ClickUp card after it is assigned to the brand manager</li>
             </ul>
           </div>
         </div>
@@ -698,7 +613,7 @@
           <tr><td>Shortcutx</td><td>Healthy-looking, not big-sized (weight loss brand); interested in health & wellness, exercise, sports, athletics; healthy lifestyle content</td><td>Both genders</td><td>10 creators/month</td></tr>
           <tr><td>Tradishot</td><td>Pleasant demeanour, healthy look, interested in health & wellness</td><td>Both genders</td><td>3-5 creators/month</td></tr>
           <tr><td>Solulu Beauty</td><td>Good, glowing skin; pretty/beautiful; simple, minimal makeup; interested in the beauty category</td><td>Both genders, mostly female</td><td>3-5 creators/month</td></tr>
-          <tr><td>Omiee</td><td>Parents/mums with kids under 12; content suited to showing enhanced immunity, brain development, and gut health benefits for kids</td><td>Primarily mums</td><td>3-5 creators/month</td></tr>
+          <tr><td>Omiee</td><td>Parents and mums with kids under 12; content that can show better immunity, brain development, and gut health for kids</td><td>Primarily mums</td><td>3-5 creators/month</td></tr>
         </table>
       </div>
 
@@ -706,39 +621,11 @@
         <h2>Budget & Collaboration Type by Brand</h2>
         <table class="data">
           <tr><th>Brand</th><th>Monthly Budget</th><th>Collaboration Type</th><th>Creator Mix</th></tr>
-          <tr><td>Shortcutx</td><td>$9,000/month (incl. content creation for collab post, ads, and platform loading fees)</td><td>Paid</td><td>Mix of macro & micro</td></tr>
+          <tr><td>Shortcutx</td><td>$9,000/month (includes content for the collab post, ads, and platform loading fees)</td><td>Paid</td><td>Mix of macro & micro</td></tr>
           <tr><td>Tradishot</td><td>$3,000/month</td><td>Paid</td><td>Mix of macro & micro</td></tr>
-          <tr><td>Solulu Beauty</td><td>$1,000/month</td><td>Paid (barter also welcomed, and often easier)</td><td>Mix of macro & micro</td></tr>
-          <tr><td>Omiee</td><td>No cash budget</td><td>Barter only — product sent in exchange for content</td><td>Mix of macro & micro</td></tr>
+          <tr><td>Solulu Beauty</td><td>$1,000/month</td><td>Paid (barter also welcome, and often easier)</td><td>Mix of macro & micro</td></tr>
+          <tr><td>Omiee</td><td>No cash budget</td><td>Barter only: product sent in exchange for content</td><td>Mix of macro & micro</td></tr>
         </table>
-      </div>
-
-      <div class="card" id="s2-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Creator Discovery</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Duplicate/History Check</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>—</td></tr>
-          <tr><td>3. Direct Outreach</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Content Briefing & Rate Request</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Rate Review & Negotiation</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>Brand Manager (via ClickUp)</td></tr>
-          <tr><td>6. Log in ClickUp & Assign</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>Brand Manager</td></tr>
-        </table>
-        <div class="note">Note: no manager check-in is required through discovery, outreach, and negotiation. The brand manager becomes involved once the creator is assigned in ClickUp, taking over creative revisions, communication, invoicing, and billing.</div>
-      </div>
-
-      <div class="card" id="s2-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Search TikTok & Instagram to identify creators matching brand-specific criteria and monthly volume targets, aiming for ~4x the volume of creators actually needed.</li>
-          <li>Check the creator's DM history on Instagram/TikTok to confirm there's no duplicate or ongoing outreach.</li>
-          <li>Reach out directly using the brand's official social media account and outreach template, customized to the creator's content where possible.</li>
-          <li>If there's no response after 3 days, send one follow-up message; if still no response, move on.</li>
-          <li>Once the creator responds with interest, brief them on the content format and ask for their rate for 1 IG Reel (Collab) + 1 month of loading.</li>
-          <li>If the quote exceeds the remaining budget, negotiate a lower rate, emphasizing the simple/authentic format required.</li>
-          <li>Create a new ClickUp card with the creator's details, rate, loading fee, and period, and move it through the pipeline stages.</li>
-          <li>Assign the card to the brand's manager for review once terms are confirmed — the Executive's involvement ends there.</li>
-        </ol>
       </div>
 
       <div class="card" id="s2-diagram">
@@ -860,17 +747,17 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 1: Creator Discovery & Identification</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Ongoing, to meet each brand's monthly onboarding target</div>
+            <div class="field"><span class="label">When:</span> Ongoing, to hit each brand's monthly onboarding target.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Search TikTok and Instagram for creators whose look, demeanour, and content match the brand's persona and interest criteria (see Brand Creator Criteria table).</li>
-                <li>Consider a mix of macro and micro creators — there is no strict follower threshold; the priority is meeting each brand's monthly volume target with relevant, on-brand creators.</li>
-                <li>Aim to reach out to at least 4x the number of creators needed, to account for response and conversion rates — e.g. Shortcutx should contact roughly 40 candidates/month to onboard 10; Solulu, Tradishot, and Omiee roughly 12-20/month to onboard 3-5.</li>
+                <li>Use a mix of big and small creators. There is no strict follower minimum. The goal is to hit each brand's monthly target with relevant, on-brand creators.</li>
+                <li>Reach out to at least 4x the number of creators you need, since not everyone replies or says yes. For example, Shortcutx should contact about 40 a month to onboard 10. Solulu, Tradishot, and Omiee should contact about 12-20 a month to onboard 3-5.</li>
                 <li>Track progress against each brand's monthly onboarding target: Shortcutx (10), Solulu (3-5), Tradishot (3-5), Omiee (3-5).</li>
-                <li>Note the creator's profile link and a few specific details from their feed to personalize the outreach message later.</li>
+                <li>Note the creator's profile link and a few specific details from their feed to personalise the message later.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A shortlist of on-brand creator candidates per brand, ready for a duplicate check.</div>
+            <div class="field"><span class="label">Output:</span> A shortlist of on-brand creators per brand, ready for a duplicate check.</div>
           </div>
         </div>
 
@@ -882,11 +769,11 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Check the creator's DM history on the brand's Instagram or TikTok account for any prior communication or engagement.</li>
-                <li>If there's a recent or ongoing conversation, continue in the existing thread rather than sending a fresh outreach message.</li>
-                <li>If a prior conversation was already declined or closed out, use judgement on whether to re-approach or move to the next candidate.</li>
+                <li>If there is a recent or ongoing chat, continue in that thread. Don't send a new message.</li>
+                <li>If an earlier conversation was declined or closed, use your judgement: try again or move to the next person.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Confirmation that outreach won't duplicate or contradict a prior conversation.</div>
+            <div class="field"><span class="label">Output:</span> Confirmed that outreach won't repeat or clash with an earlier chat.</div>
           </div>
         </div>
 
@@ -894,16 +781,16 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 3: Direct Outreach via Brand Social Accounts</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> After the duplicate check — no manager check-in required before proceeding</div>
+            <div class="field"><span class="label">When:</span> After the duplicate check. No manager check-in needed.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Log in to the relevant brand's Instagram/TikTok account (login details provided separately).</li>
-                <li>Send the brand-specific outreach message (see Outreach Message Templates below), customizing it with a reference to the creator's content or feed where possible.</li>
-                <li>If there is no response after 3 days, send one follow-up message.</li>
-                <li>If there is still no response after the follow-up, move on to the next candidate — no further follow-up is sent.</li>
+                <li>Send the brand's outreach message (see Outreach Message Templates below). Personalise it with a mention of the creator's content where you can.</li>
+                <li>If there's no reply after 3 days, send one follow-up message.</li>
+                <li>If there's still no reply, move on to the next person. Don't follow up again.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Creator has been contacted; their response (or lack of one) determines the next step.</div>
+            <div class="field"><span class="label">Output:</span> Creator contacted. Their reply (or no reply) decides the next step.</div>
           </div>
         </div>
 
@@ -916,10 +803,10 @@
               <ol class="plain">
                 <li>Explain the content requirement: a simple talking-head video, no heavy editing, subtitles and key points overlaid, 30 seconds to 1 minute long.</li>
                 <li>Ask the creator for their rate for 1 IG Reel (Collab) + 1 month of platform loading fee.</li>
-                <li>For Omiee specifically, clarify upfront that this is a barter collaboration — product is sent in exchange for one video, with no cash payment discussed.</li>
+                <li>For Omiee, say upfront that this is a barter collab: product is sent in exchange for one video, with no cash payment.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A rate quote from the creator (or a confirmed barter agreement for Omiee).</div>
+            <div class="field"><span class="label">Output:</span> A rate quote from the creator (or a barter agreement for Omiee).</div>
           </div>
         </div>
 
@@ -927,15 +814,15 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 5: Rate Review & Negotiation</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Once the creator's rate quote is received</div>
+            <div class="field"><span class="label">When:</span> Once the creator's rate quote is in.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Compare the quoted rate (content creation + loading fee) against the brand's remaining monthly KOL budget: Shortcutx $9,000/month, Solulu $1,000/month, Tradishot $3,000/month — all inclusive of content creation, ads, and platform loading fees. Omiee has no cash budget; it is barter-only.</li>
-                <li>If the quote exceeds what's available, negotiate directly with the creator for a lower rate, emphasizing that the brand wants a simple, authentic talking-head video rather than a highly stylised or heavily produced one.</li>
-                <li>Confirm the final agreed rate (or barter terms for Omiee) and the collaboration period with the creator.</li>
+                <li>If the quote is more than we can pay, negotiate directly. Explain we want a simple, genuine talking-head video, not a highly styled or heavily produced one.</li>
+                <li>Confirm the final rate (or barter terms for Omiee) and the collab period with the creator.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A finalized rate and collaboration period, ready to be logged in ClickUp.</div>
+            <div class="field"><span class="label">Output:</span> A final rate and collab period, ready to log in ClickUp.</div>
           </div>
         </div>
 
@@ -943,13 +830,13 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 6: Log Creator in ClickUp & Assign for Review</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Once terms are confirmed with the creator</div>
+            <div class="field"><span class="label">When:</span> Once terms are confirmed with the creator.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Open the relevant brand's ClickUp list (see Related Documents for links: Shortcutx, Tradishot, Solulu, Omiee).</li>
-                <li>Create a new card for the creator with: name, profile link, content creation rate, loading fee, and collaboration period.</li>
-                <li>Move the card through the pipeline stages as the conversation progresses (e.g. New → Outreach Sent → Rate Confirmed, plus any additional stages already set up in each brand's ClickUp list).</li>
-                <li>Once terms are confirmed, assign the card to the relevant brand's manager for their review.</li>
+                <li>Create a card for the creator with: name, profile link, content rate, loading fee, and collab period.</li>
+                <li>Move the card through the stages as the chat progresses (e.g. New → Outreach Sent → Rate Confirmed, plus any other stages already in each brand's ClickUp list).</li>
+                <li>Once terms are confirmed, assign the card to the brand's manager to review.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> A complete, assigned ClickUp card, ready for the brand manager to take over.</div>
@@ -959,7 +846,7 @@
 
       <div class="card" id="s2-templates">
         <h2>Outreach Message Templates</h2>
-        <p>Customize each message with details from the creator's feed where possible (e.g. referencing a recent post or their content niche).</p>
+        <p>Personalise each message with details from the creator's feed where you can (e.g. a recent post or their niche).</p>
 
         <h3>Shortcutx</h3>
         <div class="quote">Hello! We're currently partnering with creators who focus on long-term well-being and healthy everyday habits, and your content really stood out to us. Hope you've been doing well — I'm reaching out from Shortcutx as we'd love to explore a potential collaboration with you. We offer products like our Max+ Juice, designed to support energy boosting and hydration to be more mindful and sustainable lifestyle. Would you be open to discussing this further? Looking forward to hearing from you!</div>
@@ -978,32 +865,7 @@
 
       <div class="card" id="s2-handoff">
         <h2>Handoff Boundary</h2>
-        <p>Once a creator's card is assigned to the brand manager in ClickUp, the eCommerce Executive's role in that collaboration ends. Creative revisions, ongoing communication, invoicing, and billing with the creator are handled by the individual brand manager.</p>
-      </div>
-
-      <div class="card" id="s2-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>Creator's rate is still above budget even after negotiation</td><td>Log the card in ClickUp with a note flagging the gap; assign to the brand manager for a decision on whether to proceed, negotiate further, or pass.</td></tr>
-          <tr><td>Creator only wants to do TikTok, or only Instagram, not both</td><td>Note this in the ClickUp card; the brand manager decides if a single-platform collaboration is acceptable.</td></tr>
-          <tr><td>Creator has an ongoing/prior conversation from a previous month</td><td>Continue in the same DM thread rather than restarting outreach; treat as a fresh negotiation if the prior collaboration had lapsed.</td></tr>
-          <tr><td>Omiee creator asks for cash payment instead of barter</td><td>Politely reiterate the barter-only policy; if they decline, move on to the next candidate.</td></tr>
-          <tr><td>Monthly volume target isn't met by month-end</td><td>Flag to the brand manager for visibility, along with a brief reason why the target wasn't met (e.g. low response rate, budget constraints, insufficient on-brand candidates).</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s2-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Creators onboarded per month, per brand</td><td>Shortcutx: 10 | Solulu/Tradishot/Omiee: 3-5 each</td><td>Count of ClickUp cards assigned per brand per month</td></tr>
-          <tr><td>Outreach volume</td><td>At least 4x the monthly onboarding target per brand (e.g. Shortcutx ≥ ~40 contacted/month)</td><td>Count of outreach messages sent ÷ monthly onboarding target</td></tr>
-          <tr><td>Outreach response rate</td><td>50%</td><td>Responses received ÷ total outreach messages sent</td></tr>
-          <tr><td>Follow-up conversion rate</td><td>75%</td><td>Creators who respond after the 3-day follow-up ÷ total follow-ups sent</td></tr>
-          <tr><td>Budget adherence</td><td>100% within monthly cap (Shortcutx $9,000 | Tradishot $3,000 | Solulu $1,000)</td><td>Sum of confirmed rates vs. monthly budget, per brand</td></tr>
-          <tr><td>Time from first contact to ClickUp assignment</td><td>[To confirm]</td><td>Date of first outreach vs. date of ClickUp assignment</td></tr>
-        </table>
+        <p>Once a creator's card is assigned to the brand manager in ClickUp, the eCommerce Executive's part in that collab ends. The brand manager handles creative changes, ongoing contact, invoicing, and billing with the creator.</p>
       </div>
 
       <div class="card" id="s2-related">
@@ -1015,7 +877,7 @@
           <li><a class="ext-link" href="https://app.clickup.com/90182527480/v/l/li/901817763569?pr=901810344402" target="_blank" rel="noopener">ClickUp — Omiee KOL List ↗</a></li>
         </ul>
         <ul class="plain">
-          <li>Brand social media login credentials (provided separately — not stored in this document)</li>
+          <li>Brand social media logins (shared separately, not stored in this document)</li>
           <li>Section 1: Live Streaming Management</li>
           <li>Section 3: eCommerce Support</li>
         </ul>
@@ -1023,9 +885,9 @@
 
       <div class="card confirm-box" id="s2-confirm">
         <h2>Items to Confirm</h2>
-        <p>The following remains open and should be confirmed before this section is finalized:</p>
+        <p>This is still open and should be confirmed before this section is final:</p>
         <ul class="plain">
-          <li>Target for time-to-assignment (from first contact to ClickUp assignment)</li>
+          <li>Target for time from first contact to ClickUp assignment</li>
         </ul>
       </div>
     </div>
@@ -1033,19 +895,14 @@
     <!-- ================= SECTION 3 ================= -->
     <div class="tab-content" id="section3">
 
-      <div class="card" id="s3-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to give the business accurate, consistent, weekly visibility into sales performance across all eCommerce channels — Shopify, Shopee, TikTok, and Lazada — for every brand, and to keep stakeholders informed of upcoming platform campaigns. It supports clean month-to-month trend comparison via the shared Canva sales performance reporting file.</p>
-      </div>
-
       <div class="card" id="s3-structure">
         <h2>Reporting File Structure</h2>
-        <p>The Canva file contains one slide per brand (Shortcutx, Tradishot, Solulu Beauty, Omiee), plus a cover slide stating the current reporting period (e.g. "6/7–12/7"). Each brand's slide includes:</p>
+        <p>The Canva file has one slide per brand (Shortcutx, Tradishot, Solulu Beauty, Omiee), plus a cover slide showing the reporting period (e.g. "6/7-12/7"). Each brand's slide has:</p>
         <ul class="plain">
           <li>The brand logo and an "eCommerce Sales Report" title</li>
           <li>A "Campaign Calendar" listing upcoming campaigns per platform, with dates</li>
-          <li>A stacked bar chart with one bar per platform the brand is active on (not every brand sells on all four platforms) — each week adds a new stacked segment in a new colour, labelled with its date range</li>
-          <li>A footer note showing the previous month's final total per platform, for month-to-month comparison</li>
+          <li>A stacked bar chart with one bar per platform the brand sells on (not every brand sells on all four). Each week adds a new stacked segment in a new colour, labelled with its date range</li>
+          <li>A footer note with last month's final total per platform, for month-to-month comparison</li>
         </ul>
       </div>
 
@@ -1055,47 +912,22 @@
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Weekly (every Monday, from 10am) data pull from Shopify, Shopee, TikTok, and Lazada, per brand</li>
-              <li>Updating the Canva sales performance reporting file with revenue/GMV figures</li>
+              <li>Weekly (every Monday, from 10am) data pull from Shopify, Shopee, TikTok, and Lazada, for each brand</li>
+              <li>Updating the Canva sales report file with revenue/GMV figures</li>
               <li>Starting a new chart each calendar month and closing it on the last day of that month</li>
-              <li>Referencing the upcoming campaigns Canva file and reflecting relevant campaigns per platform in the report</li>
-              <li>Notifying the brand's eCommerce Manager and Head of Marketing via Slack/Teams once updated</li>
+              <li>Checking the upcoming campaigns Canva file and showing the relevant campaigns for each platform in the report</li>
+              <li>Telling the brand's eCommerce Manager and Head of Marketing on Slack/Teams once it's updated</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Building or redesigning the Canva file's chart templates (only updating data within existing charts)</li>
-              <li>Campaign planning or creation (only referencing the campaigns file maintained elsewhere)</li>
+              <li>Building or redesigning the Canva chart templates (only update the data in existing charts)</li>
+              <li>Planning or creating campaigns (only check the campaigns file kept elsewhere)</li>
             </ul>
           </div>
         </div>
         <div class="note">Note: monthly eCommerce reporting support has been confirmed as an additional upcoming responsibility for this section — its exact scope and steps are still to be defined and will be added once briefed.</div>
-      </div>
-
-      <div class="card" id="s3-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Weekly Data Extraction</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Canva Chart Update</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>—</td></tr>
-          <tr><td>3. Upcoming Campaigns Update</td><td>eComm Executive</td><td>eComm Executive</td><td>Marketing (campaigns file owner)</td><td>—</td></tr>
-          <tr><td>4. Data Quality Check</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>eComm Manager (if flagged)</td></tr>
-          <tr><td>5. Stakeholder Notification</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>eComm Manager, Head of Marketing</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s3-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Every Monday at 10am, log into Shopify, Shopee, TikTok, and Lazada for each brand.</li>
-          <li>Pull last week's (Monday–Sunday) revenue/GMV from each platform's reporting section.</li>
-          <li>Check whether the current month already has an active chart in the Canva file; start a new chart on the 1st if not.</li>
-          <li>Add the week's revenue/GMV data point(s) to the correct month's chart, per brand and platform.</li>
-          <li>Reference the upcoming campaigns Canva file and update the campaigns section per platform.</li>
-          <li>If any platform's data looks off or is inaccessible, flag it with a note and proceed with available data.</li>
-          <li>Message the brand's eCommerce Manager and Head of Marketing on Slack/Teams once the update is complete.</li>
-        </ol>
       </div>
 
       <div class="card" id="s3-diagram">
@@ -1188,17 +1020,17 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 1: Weekly Data Extraction</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Every Monday, from 10am (data may not be ready before this time)</div>
+            <div class="field"><span class="label">When:</span> Every Monday, from 10am (data may not be ready before then).</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Log into each brand's Shopify admin, Shopee Seller Center, TikTok Shop Seller Center, and Lazada Seller Center (login details provided separately).</li>
                 <li>Pull this week's revenue/GMV per brand, per platform: Shopify → Analytics → filter by time period; Shopee → Data → Business Insights → filter by date (adding each date individually for the period); TikTok → Data → Business Insights → filter by time period; Lazada → Data Insight → Business Advisor.</li>
-                <li>Only pull data for platforms the brand actually sells on — not every brand is active on all four platforms (e.g. Solulu has no Shopify presence; Omiee currently sells only via Shopee and TikTok).</li>
-                <li>Record net revenue/GMV — i.e. after returns and cancellations — not gross, for every platform.</li>
-                <li>Record the figures for each brand/platform combination before moving to the Canva file.</li>
+                <li>Only pull data for platforms the brand sells on. Not every brand is on all four (e.g. Solulu isn't on Shopify; Omiee currently sells only on Shopee and TikTok).</li>
+                <li>Record net revenue/GMV (after returns and cancellations), not gross, for every platform.</li>
+                <li>Record the figures for each brand and platform before moving to the Canva file.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A complete set of this week's revenue/GMV figures for every brand, across the platforms each brand is actually active on.</div>
+            <div class="field"><span class="label">Output:</span> This week's revenue/GMV for every brand, across the platforms each brand sells on.</div>
           </div>
         </div>
 
@@ -1212,11 +1044,11 @@
                 <li>Open the sales performance reporting file in Canva. Update the cover slide's period label to the current reporting window (e.g. "6/7–12/7").</li>
                 <li>Confirm whether a chart already exists for the current calendar month on each brand's slide; if not, start a new chart beginning on the 1st of the month — never on the 30th, 2nd, or any other mid-month date. The first weekly segment of a new month runs from the 1st through the end of that first partial week.</li>
                 <li>On each brand's slide, add this week's revenue/GMV as a new stacked segment (in a new legend colour) on top of the existing bar, per platform the brand is active on — each bar is one platform (Shopify, Shopee, TikTok, Lazada), stacked week by week through the month. Label the new segment with its exact date range (e.g. "6/7–12/7") in the legend.</li>
-                <li>Ensure the final segment of the month ends on the last calendar day of that month, even if it's a partial week; never let it stretch into the next month, so month-to-month comparison stays clean.</li>
+                <li>The last segment of the month must end on the last day of that month, even if it's a partial week. Never let it run into the next month, so month-to-month comparison stays clean.</li>
                 <li>When starting a new month's chart, update the footer note on each brand's slide with the previous month's final total per platform (e.g. "June 2026: Shopify $179,142 | Shopee $436,751 | TikTok $23,338 | Lazada $15,095") for month-to-month comparison.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> An up-to-date monthly chart per brand, with this week's data stacked on, ready for the next comparison point.</div>
+            <div class="field"><span class="label">Output:</span> An up-to-date monthly chart for each brand, with this week's data added.</div>
           </div>
         </div>
 
@@ -1224,16 +1056,16 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 3: Upcoming Campaigns Update</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Same Monday, after the chart is updated</div>
+            <div class="field"><span class="label">When:</span> The same Monday, after the chart is updated.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Open the upcoming campaigns Canva file.</li>
-                <li>Review campaigns planned per platform for the coming period, for each brand.</li>
-                <li>Update the "Campaign Calendar" section on each brand's slide in the sales performance reporting file, listing the campaign name and date range per platform.</li>
-                <li>Leave out platforms the brand isn't running campaigns on for that brand, consistent with the file's existing convention (e.g. marked "NA" or simply omitted).</li>
+                <li>Review the campaigns planned for each platform for the coming period, for each brand.</li>
+                <li>Update the "Campaign Calendar" on each brand's slide in the sales report file, listing the campaign name and dates per platform.</li>
+                <li>Leave out platforms with no campaigns for that brand, as the file already does (e.g. marked "NA" or left out).</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Each brand's slide reflects both past performance and upcoming campaign context, matching the platforms that brand is actually active on.</div>
+            <div class="field"><span class="label">Output:</span> Each brand's slide shows past performance and upcoming campaigns for the platforms that brand sells on.</div>
           </div>
         </div>
 
@@ -1245,12 +1077,12 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Cross-check pulled figures against each platform's dashboard totals for the period.</li>
-                <li>If a discrepancy is found, or a platform's Business Insights page is inaccessible, proceed with the data that is available rather than delaying the report.</li>
-                <li>Add a note in the reporting file flagging the specific gap or discrepancy.</li>
-                <li>Follow up to resolve and backfill the figure once the issue is fixed.</li>
+                <li>If you find a gap, or a platform's Business Insights page can't be opened, go ahead with the data you have instead of delaying the report.</li>
+                <li>Add a note in the report file about the specific gap.</li>
+                <li>Follow up and fill in the figure once the issue is fixed.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> The report is published on time even when data hiccups occur, with issues transparently flagged rather than silently omitted.</div>
+            <div class="field"><span class="label">Output:</span> The report goes out on time even when data problems happen, and any problems are clearly flagged, not quietly left out.</div>
           </div>
         </div>
 
@@ -1258,39 +1090,16 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 5: Stakeholder Notification</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> eCommerce Executive</div>
-            <div class="field"><span class="label">When:</span> Once the chart and campaigns section are both updated</div>
+            <div class="field"><span class="label">When:</span> Once the chart and campaigns section are both updated.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Send a Slack/Teams message to the brand's eCommerce Manager and the Head of Marketing.</li>
-                <li>Include a link to the updated Canva file and a one-line summary of the week (e.g. notable movement, flagged data gaps).</li>
+                <li>Add a link to the updated Canva file and a one-line summary of the week (e.g. notable changes, flagged data gaps).</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Stakeholders are promptly informed that the week's report is ready to review.</div>
+            <div class="field"><span class="label">Output:</span> Stakeholders know the week's report is ready to review.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s3-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>Data not yet available by 10am Monday (platform lag)</td><td>Proceed with the platforms that are ready, flag the missing ones, update the chart once available, then notify stakeholders.</td></tr>
-          <tr><td>New brand or platform added mid-month</td><td>Start that brand/platform's chart from its first full week, and note the mid-month start in the file.</td></tr>
-          <tr><td>A public holiday falls within the reporting week</td><td>Still record the actual data for the week; add a note if the holiday visibly affected sales.</td></tr>
-          <tr><td>Platform seller center login fails or access is revoked</td><td>Escalate to whoever manages the platform credentials to restore access before proceeding.</td></tr>
-          <tr><td>Campaigns file hasn't been updated by Marketing that week</td><td>Use the last known campaign info, note that it may be outdated, and prompt Marketing for the latest version.</td></tr>
-          <tr><td>A brand isn't active on a given platform (e.g. Solulu has no Shopify presence)</td><td>Omit that platform's bar and campaign entry entirely for that brand — don't show a zero or blank placeholder.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s3-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Weekly report timeliness</td><td>100% notified by end of day Monday</td><td>Notification timestamp vs. Monday 10am start</td></tr>
-          <tr><td>Chart data completeness</td><td>100% of applicable brand/platform combinations filled weekly</td><td>Count of data points entered vs. expected per week, per brand's active platforms</td></tr>
-          <tr><td>Data discrepancy flags</td><td>Flagged immediately on discovery; resolved/backfilled within 1 hour of a fix being available</td><td>Count of weeks with a flagged data issue, and time from fix to backfill</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s3-related">
@@ -1300,7 +1109,7 @@
           <li><a class="ext-link" href="https://canva.link/l3ty10cbgvka7or" target="_blank" rel="noopener">Canva — Upcoming Campaigns File ↗</a></li>
         </ul>
         <ul class="plain">
-          <li>Platform login credentials (provided separately — not stored in this document)</li>
+          <li>Platform logins (shared separately, not stored in this document)</li>
           <li>Section 1: Live Streaming Management</li>
           <li>Section 2: KOL Management</li>
         </ul>
@@ -1308,9 +1117,9 @@
 
       <div class="card confirm-box" id="s3-confirm">
         <h2>Items to Confirm</h2>
-        <p>The following remains open and should be confirmed before this section is finalized:</p>
+        <p>This is still open and should be confirmed before this section is final:</p>
         <ul class="plain">
-          <li>Scope and steps for the upcoming monthly eCommerce reporting responsibility (confirmed as needed, not yet defined)</li>
+          <li>Steps for the upcoming monthly eCommerce report (confirmed as needed, not yet defined)</li>
         </ul>
       </div>
     </div>
@@ -1318,14 +1127,9 @@
     <!-- ================= SECTION 4: COMMUNITY MANAGEMENT ================= -->
     <div class="tab-content" id="section4">
 
-      <div class="card" id="s4-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to protect the reputation of all four brands — Shortcutx, Solulu Beauty, Tradishot, and Omiee — by maintaining a safe, brand-consistent comment environment across Facebook, Instagram, and TikTok. The eCommerce Executive reviews comments daily, hides those that pose a reputational risk, and bans users who continue negative behaviour after repeated violations. The Digital Marketing Manager is consulted only when a comment's classification is unclear. A monthly report is submitted to track moderation activity and surface patterns.</p>
-      </div>
-
       <div class="card" id="s4-objectives">
         <h2>Objectives</h2>
-        <p>Community management across our four brands serves four core objectives. Every moderation decision should map back to one or more of these.</p>
+        <p>Community management across our four brands has four main goals. Every moderation decision should link back to one or more of them.</p>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem;">
           <div style="background:var(--blue-light);border-left:4px solid var(--blue);padding:1rem 1.2rem;border-radius:6px;">
             <strong style="display:block;margin-bottom:0.4rem;">Providing Information</strong>
@@ -1348,7 +1152,7 @@
 
       <div class="card" id="s4-engagement">
         <h2>Engagement Framework</h2>
-        <p>When responding to comments — whether acknowledging a complaint, answering a question, or routing someone to the right place — these four principles govern how we engage.</p>
+        <p>When replying to comments (whether it's a complaint, a question, or sending someone to the right place), follow these four rules.</p>
         <table class="data">
           <tr><th style="width:5%;">#</th><th style="width:22%;">Principle</th><th>What It Means for Our Brands</th></tr>
           <tr>
@@ -1380,23 +1184,23 @@
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Daily comment monitoring across Facebook, Instagram, and TikTok for all four brands</li>
-              <li>Classifying comments using the framework below and acting on them immediately where clear</li>
-              <li>Hiding comments that breach the classification guidelines (hide, not delete)</li>
-              <li>Banning users who repeatedly post violating content (3 or more hides within 30 days, or a single severe violation)</li>
-              <li>Escalating ambiguous comments to the Digital Marketing Manager before acting</li>
-              <li>Compiling and submitting a monthly moderation report to the Digital Marketing Manager and Head of Marketing</li>
-              <li>Flagging to HoM when a community T&amp;C page needs to be published on each brand's website</li>
+              <li>Checking comments daily on Facebook, Instagram, and TikTok for all four brands</li>
+              <li>Sorting comments using the guide below and acting straight away when it's clear</li>
+              <li>Hiding comments that break the guidelines (hide, don't delete)</li>
+              <li>Banning users who keep posting violating content (3 or more hides in 30 days, or one severe violation)</li>
+              <li>Checking with the Digital Marketing Manager before acting on unclear comments</li>
+              <li>Sending a monthly moderation report to the Digital Marketing Manager and Head of Marketing</li>
+              <li>Telling the Head of Marketing when a community T&amp;C page needs to go on a brand's website</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Permanently deleting comments — hide only, unless the platform forces a deletion</li>
-              <li>Responding to customer service complaints beyond acknowledging and routing to the relevant team</li>
-              <li>Legal escalation — route to Head of Marketing if a comment appears to be a legal threat or defamation campaign</li>
-              <li>Content creation, scheduling, or caption management — owned by Digital Marketing Manager</li>
-              <li>Crisis communications — owned by Head of Marketing</li>
+              <li>Permanently deleting comments: hide only, unless the platform forces a delete</li>
+              <li>Handling customer service complaints beyond acknowledging and sending them to the right team</li>
+              <li>Legal issues: send to the Head of Marketing if a comment looks like a legal threat or a smear campaign</li>
+              <li>Creating content, scheduling, or captions: owned by the Digital Marketing Manager</li>
+              <li>Crisis communications: owned by the Head of Marketing</li>
             </ul>
           </div>
         </div>
@@ -1404,40 +1208,40 @@
 
       <div class="card" id="s4-framework">
         <h2>Classification Framework</h2>
-        <p>Every comment falls into one of four categories. Act immediately on A, B, and C. Only check with the Digital Marketing Manager when genuinely unsure (Category D).</p>
+        <p>Every comment fits one of four categories. Act straight away on A, B, and C. Only check with the Digital Marketing Manager when you're really not sure (Category D).</p>
         <table class="data">
           <tr><th>Category</th><th>Description</th><th>Action</th><th>Examples</th></tr>
           <tr>
             <td><strong>A — Hide Immediately</strong></td>
-            <td>Comments that pose a clear reputational risk, are harmful, or violate basic standards of decency. No escalation needed — act and log.</td>
-            <td>Hide the comment. Log in the monthly tracker. If the same user has 3+ hides in 30 days, ban them.</td>
+            <td>Comments that are a clear risk to our reputation, harmful, or break basic standards of decency. No need to escalate. Act and log it.</td>
+            <td>Hide the comment. Log it in the monthly tracker. If the same user has 3+ hides in 30 days, ban them.</td>
             <td>Vulgarities or profanity; personal attacks on talent, models, or KOLs; false or alarmist claims about product safety; trolling with no constructive intent; hate speech; spam or competitor promotion; sexual comments about people in content; sharing personal information of anyone</td>
           </tr>
           <tr>
             <td><strong>B — Respond or Route</strong></td>
-            <td>Comments that are genuine, constructive, or positive and deserve a response. Do not hide these. Route complaints to the relevant team if needed.</td>
-            <td>Respond within 24 hours, or route to the relevant team (brand manager, customer service) with a brief acknowledgement posted publicly.</td>
+            <td>Comments that are genuine, helpful, or positive and deserve a reply. Don't hide these. Send complaints to the right team if needed.</td>
+            <td>Reply within 24 hours, or send it to the right team (brand manager, customer service) and post a short public acknowledgement.</td>
             <td>Product questions ("Is this suitable for oily skin?"); positive feedback; order or delivery complaints; questions about ingredients, certifications, or compatibility; price and promotion queries</td>
           </tr>
           <tr>
             <td><strong>C — Ignore</strong></td>
-            <td>Low-risk, off-topic, or neutral comments that don't require moderation or engagement. Leave them visible.</td>
+            <td>Low-risk, off-topic, or neutral comments that don't need moderation or a reply. Leave them visible.</td>
             <td>No action. Do not log.</td>
             <td>Friends tagging each other; off-topic banter between users; mild competitor mentions without defamatory intent ("I use X too but this looks nice"); general positive chit-chat</td>
           </tr>
           <tr>
             <td><strong>D — Check with DMM</strong></td>
-            <td>Comments that are ambiguous — could be genuine feedback or coordinated harm, and you are not confident about the right action.</td>
-            <td>Do not act yet. Screenshot and send to the Digital Marketing Manager with a brief note on why you're unsure. Wait for their advice before hiding or responding.</td>
+            <td>Comments that are unclear: could be real feedback or a coordinated attack, and you're not sure what to do.</td>
+            <td>Don't act yet. Screenshot it and send it to the Digital Marketing Manager with a short note on why you're unsure. Wait for their advice before hiding or replying.</td>
             <td>Vague negative comments about a product issue you have no context for; comments that seem coordinated (multiple accounts posting similar negative content); insider-sounding claims; anything that feels like the start of a PR issue</td>
           </tr>
         </table>
-        <div class="quote">Default rule: if in doubt, it's Category D. Do not hide a comment you're not sure about without checking first — hiding a legitimate complaint can make things worse.</div>
+        <div class="quote">Default rule: if in doubt, it's Category D. Don't hide a comment you're unsure about without checking first. Hiding a real complaint can make things worse.</div>
       </div>
 
       <div class="card" id="s4-brands">
         <h2>Brand-Specific Examples</h2>
-        <p>The same framework applies across all four brands, but the nature of comments that require action differs by brand. Use these as a reference guide — they are not exhaustive.</p>
+        <p>The same guide applies to all four brands, but the comments that need action differ by brand. Use these as a guide. They are not a full list.</p>
 
         <h3>Shortcutx — Weight Management Supplements</h3>
         <p class="note" style="margin-top:0;">Shortcutx sells fat burner juices, slimming drinks, meal replacement shakes, and night fat burners. The audience is people on a weight loss journey. Expect comments questioning efficacy, asking about safety during medical conditions, and occasional bad-faith attacks on results or models.</p>
@@ -1516,41 +1320,6 @@
           <tr><td>D — Check DMM</td><td>"I saw on a parenting group that someone's child had a bad experience with this brand"</td><td>Screenshot + alert DMM immediately; treat as urgent given Omiee's audience</td></tr>
           <tr><td>D — Check DMM</td><td>"Aren't probiotics for kids not recommended below a certain age? Why is this marketed to 3-year-olds?"</td><td>Screenshot + check with DMM on the right factual response before replying publicly</td></tr>
         </table>
-      </div>
-
-      <div class="card" id="s4-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Daily comment monitoring</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Classify comment (A/B/C/D)</td><td>eComm Executive</td><td>eComm Executive</td><td>Digital Marketing Manager (Category D only)</td><td>—</td></tr>
-          <tr><td>3. Hide Category A comments</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Respond to / route Category B comments</td><td>eComm Executive</td><td>eComm Executive</td><td>Brand team / customer service (for routing)</td><td>—</td></tr>
-          <tr><td>5. Escalate Category D to DMM</td><td>eComm Executive</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>6. Ban repeat offenders</td><td>eComm Executive</td><td>eComm Executive</td><td>Digital Marketing Manager (if unsure)</td><td>eComm Manager</td></tr>
-          <tr><td>7. Monthly moderation report</td><td>eComm Executive</td><td>eComm Executive</td><td>—</td><td>Digital Marketing Manager, Head of Marketing</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s4-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Check comments on each brand at the scheduled frequency below — no more than 30 minutes per brand per session. Log each action-worthy comment in the Daily Moderation Log immediately after each session.
-            <ul class="plain" style="margin-top:0.5rem;">
-              <li>Shortcutx — 3× per week</li>
-              <li>Tradishot — 3× per week</li>
-              <li>Solulu Beauty — 2× per week</li>
-              <li>Omiee — 2× per week</li>
-            </ul>
-          </li>
-          <li>For each comment, apply the classification framework: is it Category A (hide), B (respond/route), C (ignore), or D (check with DMM)?</li>
-          <li>Category A: hide the comment immediately on the platform. Do not delete. Log it in the monthly tracker with the brand, platform, date, username, comment snippet, and category.</li>
-          <li>Category B: respond within 24 hours with the appropriate reply. If it is a complaint or a product safety concern, acknowledge publicly and route to the relevant team via DM or internal message. Do not make commitments you cannot fulfil.</li>
-          <li>Category C: no action required. Move on.</li>
-          <li>Category D: do not act yet. Screenshot the comment and send it to the Digital Marketing Manager with a brief note explaining why you are unsure. Wait for their advice before hiding or responding.</li>
-          <li>After each Category A hide, check the user's comment history on that account. If they have had 3 or more comments hidden within the past 30 days, ban them from the account.</li>
-          <li>At the end of each month, compile the monthly moderation report and submit it to the Digital Marketing Manager and Head of Marketing by the 5th of the following month.</li>
-        </ol>
       </div>
 
       <div class="card" id="s4-diagram">
@@ -1682,8 +1451,8 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> eCommerce Executive</div>
-              <div class="field"><span class="label">When:</span> Per brand frequency — Shortcutx 3× per week, Tradishot 3× per week, Solulu Beauty 2× per week, Omiee 2× per week. No more than 30 minutes per brand per session.</div>
-              <p>Log in to each brand account across Facebook, Instagram, and TikTok. Check for new comments on all active posts — pinned posts, recent posts, and any posts currently being boosted as ads attract the highest volume. Work through each comment one by one and classify it before moving to the next. Log every action-worthy comment in the Daily Moderation Log immediately after each session — do not batch it for later.</p>
+              <div class="field"><span class="label">When:</span> How often, per brand: Shortcutx 3× a week, Tradishot 3× a week, Solulu Beauty 2× a week, Omiee 2× a week. No more than 30 minutes per brand per session.</div>
+              <p>Log in to each brand account on Facebook, Instagram, and TikTok. Check for new comments on all active posts. Pinned posts, recent posts, and boosted posts get the most comments. Go through each comment one by one and sort it before moving to the next.</p>
               <ul class="plain">
                 <li>Shortcutx — Facebook Page, Instagram, TikTok</li>
                 <li>Solulu Beauty — Facebook Page, Instagram, TikTok</li>
@@ -1700,13 +1469,13 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> eCommerce Executive</div>
-              <p>Use the hide function on each platform — not delete. Hiding removes the comment from public view while keeping it visible to the commenter, which avoids provoking an escalation from the user.</p>
+              <p>Use the hide function on each platform, not delete. Hiding takes the comment off public view but keeps it visible to the commenter, so it doesn't provoke them.</p>
               <ul class="plain">
                 <li><strong>Facebook:</strong> click the three dots on the comment → Hide comment</li>
                 <li><strong>Instagram:</strong> swipe left on the comment → Hide</li>
                 <li><strong>TikTok:</strong> long-press the comment → Report or Delete — use Delete only if Hide is unavailable; if forced to delete, note this in the log</li>
               </ul>
-              <p>After hiding, log the comment in the monthly moderation tracker: brand, platform, date, username, a brief description of the comment, and the category (A).</p>
+              <p>After hiding, log the comment in the monthly moderation tracker: brand, platform, date, username, a short description of the comment, and the category (A).</p>
             </div>
           </div>
 
@@ -1717,14 +1486,14 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> eCommerce Executive</div>
-              <div class="field"><span class="label">Deadline:</span> Respond within 24 hours of the comment appearing</div>
-              <p>For product questions or general enquiries, reply with accurate information in a friendly, on-brand tone. Do not make commitments about refunds, replacements, or product claims you are not authorised to make.</p>
+              <div class="field"><span class="label">Deadline:</span> Reply within 24 hours of the comment appearing</div>
+              <p>For product questions or general questions, reply with accurate info in a friendly, on-brand tone. Don't promise refunds, replacements, or product claims you aren't allowed to make.</p>
               <p>For complaints or product safety concerns:</p>
               <ul class="plain">
-                <li>Post a brief public acknowledgement ("Thanks for reaching out — please check your DMs so we can help you directly.")</li>
-                <li>Send a DM to the commenter to gather full details</li>
-                <li>Route to the relevant brand team or customer service contact</li>
-                <li>For Omiee: any product safety concern involving a child should be routed urgently — flag to the eCommerce Manager and Digital Marketing Manager the same day</li>
+                <li>Post a short public reply ("Thanks for reaching out. Please check your DMs so we can help you directly.")</li>
+                <li>Send a DM to the commenter to get the full details</li>
+                <li>Send it to the right brand team or customer service contact</li>
+                <li>For Omiee: any product safety concern involving a child must be raised urgently. Tell the eCommerce Manager and Digital Marketing Manager the same day</li>
               </ul>
             </div>
           </div>
@@ -1738,7 +1507,7 @@
               <div class="field"><span class="label">Owner:</span> eCommerce Executive</div>
               <div class="field"><span class="label">Consult:</span> Digital Marketing Manager</div>
               <p>Do not act on a Category D comment before getting advice. Screenshot the comment and send it to the Digital Marketing Manager via Slack/WhatsApp/the agreed channel, with a brief note: brand, platform, your read on the comment, and why you're unsure. Wait for their instruction before hiding, responding, or ignoring.</p>
-              <div class="quote">When in doubt, do nothing and ask. Acting on an ambiguous comment without advice can make a situation worse — especially if it's a genuine complaint being hidden, or a coordinated issue that needs a coordinated response.</div>
+              <div class="quote">When in doubt, do nothing and ask. Acting on an unclear comment without advice can make things worse, especially if you hide a real complaint or miss an attack that needs a team response.</div>
             </div>
           </div>
 
@@ -1756,7 +1525,7 @@
                 <li><strong>Instagram:</strong> Go to the user's profile → Block → also Block from Accounts They May Create</li>
                 <li><strong>TikTok:</strong> Go to the user's profile → Block user</li>
               </ul>
-              <p>Log the ban in the monthly tracker: date, username, platform, brand, number of violations, and reason for ban. Inform the eCommerce Manager that a ban has been applied.</p>
+              <p>Log the ban in the monthly tracker: date, username, platform, brand, number of violations, and reason. Tell the eCommerce Manager a ban was applied.</p>
             </div>
           </div>
 
@@ -1765,10 +1534,10 @@
 
       <div class="card" id="s4-tracker">
         <h2>Moderation Tracker</h2>
-        <p>The tracker has two parts: a <strong>Daily Log</strong> filled in after each brand's check, and a <strong>Weekly Summary</strong> compiled every Friday — the summary goes directly into the Canva weekly report.</p>
+        <p>The tracker has two parts: a <strong>Daily Log</strong> filled in after each brand's check, and a <strong>Weekly Summary</strong> put together every Friday. The summary goes straight into the Canva weekly report.</p>
 
         <h3>Part 1 — Daily Log <span style="font-weight:400;font-size:0.9rem;color:var(--muted)">(fill in after each brand's 30-minute check)</span></h3>
-        <p class="note">One row per action taken. Category C (ignore) comments do not need to be logged — only A, B, and D entries go here.</p>
+        <p class="note">One row per action. Category C (ignore) comments don't need to be logged. Only A, B, and D go here.</p>
         <table class="data">
           <tr>
             <th>Date</th>
@@ -1866,7 +1635,7 @@
         </table>
 
         <h3 style="margin-top:1.8rem;">Part 2 — Weekly Summary <span style="font-weight:400;font-size:0.9rem;color:var(--muted)">(compiled every Friday → paste into Canva weekly report)</span></h3>
-        <p class="note">Total up the week's daily log entries by brand. This table is what goes into the Canva weekly report as a screenshot or copied table.</p>
+        <p class="note">Add up the week's daily log entries by brand. This table goes into the Canva weekly report as a screenshot or copied table.</p>
         <table class="data">
           <tr>
             <th>Brand</th>
@@ -1932,32 +1701,32 @@
             <td>—</td>
           </tr>
         </table>
-        <div class="quote">Every Friday: copy the weekly summary table, paste it as an image or table into the Canva weekly report under the Community Management section. Add one sentence of commentary if anything notable happened — a ban, an escalation, or a spike in a particular type of comment.</div>
+        <div class="quote">Every Friday: copy the weekly summary table and paste it as an image or table into the Canva weekly report under Community Management. Add one sentence if something notable happened, like a ban, an escalation, or a spike in one type of comment.</div>
       </div>
 
       <div class="card" id="s4-ban">
         <h2>Ban Policy</h2>
         <table class="data">
           <tr><th>Trigger</th><th>Action</th></tr>
-          <tr><td>3 or more comments hidden from the same user within any rolling 30-day window on the same brand account</td><td>Ban the user from that brand's account on that platform. Log in the monthly tracker.</td></tr>
-          <tr><td>Single severe violation — doxxing, extreme hate speech, direct threats, sexually explicit content targeting individuals</td><td>Ban immediately, without waiting for the 3-hide threshold. Log and flag to Digital Marketing Manager.</td></tr>
-          <tr><td>Suspected coordinated attack — multiple accounts posting near-identical negative content in a short window</td><td>Do not ban unilaterally. Screenshot and escalate to Digital Marketing Manager and Head of Marketing immediately. Follow their instruction.</td></tr>
+          <tr><td>3 or more comments hidden from the same user in any 30-day period on the same brand account</td><td>Ban the user from that brand's account on that platform. Log it in the monthly tracker.</td></tr>
+          <tr><td>One severe violation: doxxing, extreme hate speech, direct threats, or sexual content aimed at individuals</td><td>Ban straight away without waiting for 3 hides. Log it and flag it to the Digital Marketing Manager.</td></tr>
+          <tr><td>Suspected coordinated attack: several accounts posting almost the same negative comment in a short time</td><td>Don't ban on your own. Screenshot and escalate to the Digital Marketing Manager and Head of Marketing straight away. Follow their instructions.</td></tr>
         </table>
-        <div class="quote">Banning is permanent and visible to the banned user. Apply it confidently for clear repeat offenders, but escalate to DMM for anything that looks coordinated or ambiguous.</div>
+        <div class="quote">A ban is permanent and the banned user can see it. Use it confidently for clear repeat offenders, but check with the Digital Marketing Manager for anything that looks coordinated or unclear.</div>
       </div>
 
       <div class="card" id="s4-report">
         <h2>Monthly Moderation Report</h2>
-        <p>Submitted by the 5th of each month to the Digital Marketing Manager and Head of Marketing, covering the previous month's activity across all four brands and all three platforms.</p>
+        <p>Sent by the 5th of each month to the Digital Marketing Manager and Head of Marketing, covering last month across all four brands and all three platforms.</p>
         <table class="data">
           <tr><th>Report Field</th><th>What to Include</th></tr>
           <tr><td>Total comments reviewed</td><td>Count per brand, per platform (Facebook / Instagram / TikTok)</td></tr>
-          <tr><td>Comments hidden (Category A)</td><td>Count per brand, per platform. Break down by type: vulgarities, talent/model attacks, false product claims, spam, other</td></tr>
-          <tr><td>Comments responded to (Category B)</td><td>Count per brand, per platform. Note any complaints routed to other teams</td></tr>
-          <tr><td>Users banned</td><td>Count per brand, per platform, with reason (repeat offender / single severe violation)</td></tr>
-          <tr><td>Cases escalated to DMM</td><td>Count and brief summary of each — what the comment was and what action was taken</td></tr>
-          <tr><td>Notable patterns or themes</td><td>Any recurring complaint type, a product that's drawing negative attention, signs of coordinated activity, or a topic that came up across multiple posts</td></tr>
-          <tr><td>Recommendation</td><td>One or two sentences — is anything in this month's data worth the team acting on? (e.g. a product complaint trend that needs investigating, a content style attracting unwanted comments)</td></tr>
+          <tr><td>Comments hidden (Category A)</td><td>Count per brand, per platform. Split by type: vulgarities, attacks on talent/models, false product claims, spam, other</td></tr>
+          <tr><td>Comments responded to (Category B)</td><td>Count per brand, per platform. Note any complaints sent to other teams</td></tr>
+          <tr><td>Users banned</td><td>Count per brand, per platform, with the reason (repeat offender / single severe violation)</td></tr>
+          <tr><td>Cases escalated to DMM</td><td>Count and short summary of each: what the comment was and what was done</td></tr>
+          <tr><td>Notable patterns or themes</td><td>Any repeated complaint, a product getting negative attention, signs of coordinated activity, or a topic that came up on several posts</td></tr>
+          <tr><td>Recommendation</td><td>One or two sentences: is anything in this month's data worth acting on? (e.g. a product complaint trend to look into, or a content style attracting unwanted comments)</td></tr>
         </table>
       </div>
 
@@ -1966,39 +1735,13 @@
         <p>To legally protect the brand's right to hide comments and ban users, a Community Guidelines page must be published on each brand's website before moderation begins at scale. This is a one-time task to initiate and hand off to the Digital Marketing Manager and Head of Marketing for drafting and approval.</p>
         <p>The T&amp;C page should cover:</p>
         <ul class="plain">
-          <li>The types of comments that will be hidden or removed (profanity, false claims, harassment, spam, etc.)</li>
-          <li>The brand's right to ban users who repeatedly violate the guidelines</li>
-          <li>That the brand reserves the right to report content to the platform where it violates platform terms</li>
-          <li>A note that hiding a comment does not imply the brand agrees or disagrees with the content — it is a moderation action to maintain a safe community</li>
-          <li>How users can raise a concern if they believe their comment was hidden in error</li>
+          <li>The kinds of comments that will be hidden or removed (profanity, false claims, harassment, spam, etc.)</li>
+          <li>The brand's right to ban users who keep breaking the guidelines</li>
+          <li>That the brand may report content to the platform when it breaks platform rules</li>
+          <li>A note that hiding a comment doesn't mean the brand agrees or disagrees with it. It's a step to keep the community safe</li>
+          <li>How users can raise a concern if they think their comment was hidden by mistake</li>
         </ul>
-        <div class="quote">This page needs to be live before community moderation is formally communicated to the team. Flag its absence to the Digital Marketing Manager and Head of Marketing and request a publication date.</div>
-      </div>
-
-      <div class="card" id="s4-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Situation</th><th>Action</th></tr>
-          <tr><td>A comment appears to be from a journalist, blogger, or public figure</td><td>Do not hide or respond independently. Screenshot and escalate to Digital Marketing Manager and Head of Marketing immediately.</td></tr>
-          <tr><td>A comment references a legal matter or threatens legal action</td><td>Do not engage. Screenshot and escalate to Head of Marketing the same day.</td></tr>
-          <tr><td>Multiple accounts are posting the same negative content in a short time window (coordinated attack)</td><td>Do not ban unilaterally. Screenshot all instances and escalate to Digital Marketing Manager and Head of Marketing as a potential crisis. Follow their instruction.</td></tr>
-          <tr><td>A comment raises a genuine product safety concern for Omiee (child health)</td><td>Route to eCommerce Manager and Digital Marketing Manager the same day. Do not dismiss or hide without first flagging — it may require investigation.</td></tr>
-          <tr><td>A user contacts the brand via DM after their comment is hidden</td><td>If it is a complaint seeking resolution, treat as a Category B and respond helpfully. If it is continued aggression, ignore or block at your discretion.</td></tr>
-          <tr><td>TikTok does not have a native "hide" function for a specific comment type</td><td>Use the closest available moderation action (filter, delete, or report). Note in the monthly log that deletion was platform-forced, not a choice.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s4-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Scheduled checks completed</td><td>Shortcutx 3× per week, Tradishot 3× per week, Solulu Beauty 2× per week, Omiee 2× per week — all within 30 minutes per session</td><td>Weekly Summary "Sessions completed" column in the Moderation Tracker</td></tr>
-          <tr><td>Category A comments hidden within same session</td><td>100% — no Category A comment left visible past the next check</td><td>Count of comments hidden vs. spotted per check</td></tr>
-          <tr><td>Category B responses sent within 24 hours</td><td>100%</td><td>Timestamp of response vs. comment timestamp</td></tr>
-          <tr><td>Category D escalations actioned by DMM</td><td>Decision received within 1 business day of escalation</td><td>Timestamp of escalation vs. timestamp of DMM advice</td></tr>
-          <tr><td>Monthly moderation report submitted</td><td>By the 5th of each month</td><td>Submission date vs. deadline</td></tr>
-          <tr><td>Bans applied to repeat offenders</td><td>100% of users meeting the 3-hide threshold are banned within the same week</td><td>Cross-check ban log vs. hide log monthly</td></tr>
-        </table>
+        <div class="quote">This page needs to be live before community moderation is shared with the team. If it's missing, tell the Digital Marketing Manager and Head of Marketing and ask for a publish date.</div>
       </div>
 
       <div class="card" id="s4-related">
@@ -2040,5 +1783,6 @@
   }
 </script>
 
+<script src="theme.js"></script>
 </body>
 </html>

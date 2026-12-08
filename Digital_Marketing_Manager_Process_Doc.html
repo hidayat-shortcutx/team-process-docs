@@ -216,11 +216,12 @@
     .confirm-box ul.plain li { font-size: 17px; }
   }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
 <header class="top">
-  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All roles</a>
+  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All documents</a>
   <h1>Digital Marketing Manager — Process Documentation</h1>
   <div class="meta">Owner: Digital Marketing Manager &nbsp;|&nbsp; Last Updated: 15 July 2026 &nbsp;|&nbsp; Review Cadence: Quarterly</div>
 </header>
@@ -229,92 +230,57 @@
   <nav class="side">
     <button class="section-tab active" data-tab="section1" onclick="showTab('section1', this)">Section 1: Website (Shopify)</button>
     <div class="jumplist visible" id="jump-section1">
-      <a href="#s1-purpose">Purpose</a>
       <a href="#s1-scope">Scope</a>
-      <a href="#s1-raci">RACI Matrix</a>
-      <a href="#s1-flow">Process Flow</a>
       <a href="#s1-diagram">Process Flow Diagram</a>
       <a href="#s1-steps">Detailed Steps</a>
-      <a href="#s1-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s1-metrics">Metrics</a>
       <a href="#s1-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section2" onclick="showTab('section2', this)">Section 2: EDMs</button>
     <div class="jumplist" id="jump-section2">
-      <a href="#s2-purpose">Purpose</a>
       <a href="#s2-scope">Scope</a>
       <a href="#s2-tiers">EDM Tier System</a>
-      <a href="#s2-raci">RACI Matrix</a>
-      <a href="#s2-flow">Process Flow</a>
       <a href="#s2-diagram">Process Flow Diagram</a>
       <a href="#s2-steps">Detailed Steps</a>
-      <a href="#s2-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s2-metrics">Metrics</a>
       <a href="#s2-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section3" onclick="showTab('section3', this)">Section 3: Ads (Always-On)</button>
     <div class="jumplist" id="jump-section3">
-      <a href="#s3-purpose">Purpose</a>
       <a href="#s3-scope">Scope</a>
-      <a href="#s3-raci">RACI Matrix</a>
-      <a href="#s3-flow">Process Flow</a>
       <a href="#s3-diagram">Process Flow Diagram</a>
       <a href="#s3-steps">Detailed Steps</a>
-      <a href="#s3-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s3-metrics">Metrics</a>
       <a href="#s3-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section4" onclick="showTab('section4', this)">Section 4: eCommerce Campaigns</button>
     <div class="jumplist" id="jump-section4">
-      <a href="#s4-purpose">Purpose</a>
       <a href="#s4-scope">Scope</a>
-      <a href="#s4-raci">RACI Matrix</a>
-      <a href="#s4-flow">Process Flow</a>
       <a href="#s4-diagram">Process Flow Diagram</a>
       <a href="#s4-steps">Detailed Steps</a>
-      <a href="#s4-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s4-metrics">Metrics</a>
       <a href="#s4-related">Related Documents</a>
     </div>
     <button class="section-tab" data-tab="section5" onclick="showTab('section5', this)">Section 5: Social Media</button>
     <div class="jumplist" id="jump-section5">
-      <a href="#s5-purpose">Purpose</a>
       <a href="#s5-scope">Scope</a>
-      <a href="#s5-raci">RACI Matrix</a>
-      <a href="#s5-flow">Process Flow</a>
       <a href="#s5-diagram">Process Flow Diagram</a>
       <a href="#s5-steps">Detailed Steps</a>
-      <a href="#s5-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s5-metrics">Metrics</a>
       <a href="#s5-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="sectionKOL" onclick="showTab('sectionKOL', this)">Section 6: KOL Management</button>
     <div class="jumplist" id="jump-sectionKOL">
-      <a href="#skol-purpose">Purpose</a>
       <a href="#skol-scope">Scope</a>
-      <a href="#skol-raci">RACI Matrix</a>
-      <a href="#skol-flow">Process Flow</a>
       <a href="#skol-diagram">Process Flow Diagram</a>
       <a href="#skol-steps">Detailed Steps</a>
-      <a href="#skol-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#skol-metrics">Metrics</a>
       <a href="#skol-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section6" onclick="showTab('section6', this)">Section 7: Retailers</button>
     <div class="jumplist" id="jump-section6">
-      <a href="#s6-purpose">Purpose</a>
       <a href="#s6-scope">Scope</a>
-      <a href="#s6-raci">RACI Matrix</a>
-      <a href="#s6-flow">Process Flow</a>
       <a href="#s6-diagram">Process Flow Diagram</a>
       <a href="#s6-steps">Detailed Steps</a>
-      <a href="#s6-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s6-metrics">Metrics</a>
       <a href="#s6-related">Related Documents</a>
     </div>
   </nav>
@@ -324,21 +290,16 @@
     <!-- ================= SECTION 1: WEBSITE (SHOPIFY) ================= -->
     <div class="tab-content active" id="section1">
 
-      <div class="card" id="s1-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to keep the Shopify storefront's homepage and banners refreshed and aligned with current campaigns and promotions, with proper design clearance from the Head of Marketing and quality assurance before and after each update goes live.</p>
-      </div>
-
       <div class="card" id="s1-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Homepage banner design and creation, for both planned campaigns and ad-hoc always-on promos</li>
-              <li>Requesting and tracking approval from the Head of Marketing via ClickUp before publishing</li>
-              <li>Publishing approved banner updates live on Shopify</li>
-              <li>Post-publish QA of the live banner (rendering, links, load time)</li>
+              <li>Designing and making the homepage banner, for planned campaigns and ad-hoc always-on promos</li>
+              <li>Asking for and tracking Head of Marketing approval in ClickUp before publishing</li>
+              <li>Publishing approved banners live on Shopify</li>
+              <li>Checking the live banner after publishing (display, links, load time)</li>
             </ul>
           </div>
           <div>
@@ -346,36 +307,11 @@
             <ul class="plain">
               <li>Landing page builds</li>
               <li>Product and collection page updates</li>
-              <li>Site health, speed, and performance monitoring — owned outside this role (e.g. developer/agency), not part of the Digital Marketing Manager's responsibilities</li>
+              <li>Site health, speed, and performance: owned outside this role (e.g. developer or agency)</li>
               <li>App or plugin management</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s1-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Identify Update Requirement</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>Brand/eComm Managers (ad-hoc requests)</td><td>—</td></tr>
-          <tr><td>2. Design Banner Asset</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>3. Submit for Approval (ClickUp)</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Publish to Shopify</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>5. Post-Publish QA</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s1-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Reference the campaign calendar or an ad-hoc promo request to determine the homepage banner update needed.</li>
-          <li>Design the banner asset (desktop and mobile versions) to match the campaign or promo.</li>
-          <li>Create a ClickUp card with the draft asset and submit it to the Head of Marketing for review.</li>
-          <li>If not approved at least 3 days before the live date, follow up and escalate — never publish without clearance.</li>
-          <li>Once approved, publish the banner update live on the Shopify storefront.</li>
-          <li>Run the QA checklist (desktop/mobile rendering, links, images, load time) to confirm everything displays correctly.</li>
-          <li>Repeat at least twice a month based on the campaign calendar, plus any ad-hoc always-on promos as they arise.</li>
-        </ol>
       </div>
 
       <div class="card" id="s1-diagram">
@@ -457,15 +393,15 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 1: Identify Update Requirement</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Ongoing — driven by the campaign calendar (minimum twice per month) and ad-hoc requests</div>
+            <div class="field"><span class="label">When:</span> Ongoing. Follows the campaign calendar (at least twice a month) and ad-hoc requests.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Reference the marketing/campaign calendar to identify upcoming promotions that require a homepage banner update.</li>
-                <li>Monitor for ad-hoc requests from brand or eCommerce managers for always-on promos outside the planned calendar.</li>
-                <li>Confirm the messaging, dates, and offer details for the banner with the requesting stakeholder where needed.</li>
+                <li>Watch for ad-hoc requests from brand or eCommerce managers for always-on promos outside the planned calendar.</li>
+                <li>Confirm the message, dates, and offer details for the banner with the requester if needed.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A clear brief of what the banner needs to communicate and by when.</div>
+            <div class="field"><span class="label">Output:</span> A clear brief of what the banner must say and by when.</div>
           </div>
         </div>
 
@@ -477,10 +413,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Design the homepage banner/promotional asset, including both desktop and mobile versions, reflecting the campaign or promo messaging.</li>
-                <li>Ensure the asset matches brand guidelines and Shopify's homepage banner specifications.</li>
+                <li>Make sure the banner follows the brand guidelines and Shopify's banner specs.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A draft banner asset ready for review.</div>
+            <div class="field"><span class="label">Output:</span> A draft banner ready for review.</div>
           </div>
         </div>
 
@@ -492,11 +428,11 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Create a ClickUp card with the draft banner asset attached, tagging the Head of Marketing for review.</li>
-                <li>Include the intended live date and relevant campaign details in the card.</li>
-                <li>If the Head of Marketing hasn't approved by 3 days before the intended live date, send a follow-up/escalation — do not publish without clearance.</li>
+                <li>Add the planned live date and campaign details to the card.</li>
+                <li>If the Head of Marketing hasn't approved 3 days before the live date, follow up and escalate. Don't publish without approval.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> An approved banner asset, tracked in ClickUp, ready to publish.</div>
+            <div class="field"><span class="label">Output:</span> An approved banner, tracked in ClickUp, ready to publish.</div>
           </div>
         </div>
 
@@ -508,10 +444,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Upload and publish the approved banner asset live on the Shopify homepage.</li>
-                <li>Confirm the correct desktop and mobile versions are set and scheduled for the right dates.</li>
+                <li>Check that the desktop and mobile versions are set and scheduled for the right dates.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> The updated banner is live on the storefront.</div>
+            <div class="field"><span class="label">Output:</span> The new banner is live on the store.</div>
           </div>
         </div>
 
@@ -523,37 +459,16 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Check the banner renders correctly on both desktop and mobile, matching the approved design (no layout shift, cropping, or distortion).</li>
-                <li>Test that any linked buttons/CTAs go to the correct destination.</li>
-                <li>Confirm the copy matches the approved draft exactly (dates, pricing, promo codes, spelling).</li>
-                <li>Confirm the previous banner is fully replaced, with no overlap or flash of old content.</li>
-                <li>Confirm the page loads without noticeable slowdown and all images display (no broken image icons).</li>
-                <li>Spot-check on at least two browsers (e.g. Chrome and Safari) for consistent rendering.</li>
+                <li>Check that every button or link goes to the right place.</li>
+                <li>Check the text matches the approved draft exactly (dates, prices, promo codes, spelling).</li>
+                <li>Check the old banner is fully gone, with no overlap or flash of old content.</li>
+                <li>Check the page loads without slowing down and all images show (no broken images).</li>
+                <li>Check on at least two browsers (e.g. Chrome and Safari) to make sure it looks the same.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Confirmation that the live banner displays and functions correctly.</div>
+            <div class="field"><span class="label">Output:</span> Confirmation that the live banner looks right and works.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s1-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>Head of Marketing hasn't approved even after a follow-up</td><td>Escalate further and delay the live date rather than publish an unapproved banner.</td></tr>
-          <tr><td>An urgent, always-on promo needs a fast turnaround</td><td>Still route through ClickUp for approval, but flag the card as urgent for expedited review.</td></tr>
-          <tr><td>QA check finds an issue after the banner is already live</td><td>Fix the issue immediately, or revert to the previous banner while the fix is made.</td></tr>
-          <tr><td>Campaign dates change after the banner is already approved/live</td><td>Update the banner and re-submit for a quick approval check before republishing.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s1-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Homepage updates per month</td><td>At least 2, plus ad-hoc always-on promos as needed</td><td>Count of banner updates published</td></tr>
-          <tr><td>Approval turnaround time</td><td>1 business day, from ClickUp submission to Head of Marketing approval</td><td>Time from ClickUp submission to Head of Marketing approval</td></tr>
-          <tr><td>QA issues caught post-publish</td><td>0 unresolved — any issue found must be fixed the same day</td><td>Count of QA issues found per update, and time to resolution</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s1-related">
@@ -571,34 +486,29 @@
     <!-- ================= SECTION 2: EDMs ================= -->
     <div class="tab-content" id="section2">
 
-      <div class="card" id="s2-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to ensure consistent, effective email marketing through Klaviyo — planning and executing monthly campaign EDMs across brands, and keeping automated flows (welcome, abandoned cart, post-purchase, win-back) accurate and performing well, with Head of Marketing approval before any campaign send.</p>
-      </div>
-
       <div class="card" id="s2-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Planning the monthly campaign/promo EDM lineup per brand, tied to the campaign calendar</li>
-              <li>Defining segmentation rules for each planned EDM</li>
+              <li>Planning the monthly campaign and promo EDM lineup for each brand, based on the campaign calendar</li>
+              <li>Setting the audience rules (segmentation) for each planned EDM</li>
               <li>Drafting individual EDM content in Klaviyo</li>
-              <li>Submitting the monthly lineup, segmentation rules, and drafts to the Head of Marketing for approval via Google Docs</li>
+              <li>Sending the monthly lineup, audience rules, and drafts to the Head of Marketing for approval in Google Docs</li>
               <li>Scheduling and sending approved campaign EDMs</li>
-              <li>Maintaining automated flows: adding new products, removing discontinued products, refreshing stale content</li>
-              <li>Identifying gaps in the customer journey and briefing in missing flows (proposed copy + trigger logic)</li>
-              <li>Ongoing monitoring of open rate, click rate, revenue attribution, and flow conversion, with proposed fixes for notable changes</li>
+              <li>Keeping automated flows up to date: adding new products, removing discontinued ones, refreshing old content</li>
+              <li>Finding gaps in the customer journey and proposing new flows (with copy and triggers)</li>
+              <li>Ongoing tracking of open rate, click rate, revenue, and flow conversion, with proposed fixes when numbers change</li>
               <li>Quarterly review of automated flow performance, with suggested edits</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Graphic/creative asset design beyond what's built directly in Klaviyo (if applicable)</li>
-              <li>SMS marketing — not currently run for any brand</li>
-              <li>List/subscriber acquisition tactics (e.g. website signup forms) — covered under other sections</li>
+              <li>Graphic design beyond what's built directly in Klaviyo (if needed)</li>
+              <li>SMS marketing: not run for any brand right now</li>
+              <li>Getting new subscribers (e.g. website signup forms): covered in other sections</li>
             </ul>
           </div>
         </div>
@@ -607,47 +517,15 @@
 
       <div class="card" id="s2-tiers">
         <h2>Reference: EDM Tier System</h2>
-        <p>EDMs are run on a 4-tier system, defined in the Shortcutx EDM Playbook 2026 and adopted brand-wide (Shortcutx, Tradishot, Solulu, Omiee), which governs tone, discounting, and CTA style for every campaign email. The full playbook also covers copy standards, brand voice rules, the standard trust footer, and the ClickUp brief format — see Related Documents for the link.</p>
+        <p>EDMs run on a 4-tier system from the Shortcutx EDM Playbook 2026, used by all brands (Shortcutx, Tradishot, Solulu, Omiee). It sets tone, discounts, and button style for every campaign email. The playbook also covers copy rules, brand voice, the standard trust footer, and the ClickUp brief format. See Related Documents for the link.</p>
         <table class="data">
           <tr><th>Tier</th><th>Purpose</th><th>Target/Month</th><th>Discount</th><th>CTA Style</th></tr>
-          <tr><td>A — Relationship &amp; Trust</td><td>Build brand affinity, humanise the brand (founder notes, testimonials, FAQs)</td><td>2-3 emails</td><td>None (store credit at most)</td><td>Soft — "Read more," "Shop our range"</td></tr>
-          <tr><td>B — Education &amp; Product Depth</td><td>Inform, differentiate, build product confidence (ingredient spotlights, routines)</td><td>1-2 emails</td><td>None</td><td>Medium — "Shop [Product]," "Learn about [ingredient]"</td></tr>
-          <tr><td>C — Collection &amp; Social Proof</td><td>Showcase range, build desire, drive browsing (collections, bestsellers)</td><td>1-2 emails</td><td>None</td><td>Medium — "Explore the collection"</td></tr>
-          <tr><td>D — Promotional</td><td>Drive direct purchases with urgency (campaign launches, flash sales)</td><td>2-3 emails</td><td>Always present (anchor pricing)</td><td>Strong — "Shop Now," "Get X% Off"</td></tr>
+          <tr><td>A — Relationship &amp; Trust</td><td>Build a bond with customers and show the human side of the brand (founder notes, testimonials, FAQs)</td><td>2-3 emails</td><td>None (store credit at most)</td><td>Soft — "Read more," "Shop our range"</td></tr>
+          <tr><td>B — Education &amp; Product Depth</td><td>Inform, set us apart, and build trust in the product (ingredient spotlights, routines)</td><td>1-2 emails</td><td>None</td><td>Medium — "Shop [Product]," "Learn about [ingredient]"</td></tr>
+          <tr><td>C — Collection &amp; Social Proof</td><td>Show the range, build desire, and get people browsing (collections, bestsellers)</td><td>1-2 emails</td><td>None</td><td>Medium — "Explore the collection"</td></tr>
+          <tr><td>D — Promotional</td><td>Drive direct sales with urgency (campaign launches, flash sales)</td><td>2-3 emails</td><td>Always present (anchor pricing)</td><td>Strong — "Shop Now," "Get X% Off"</td></tr>
         </table>
-        <p class="note" style="margin-top:0;">Frequency rules: minimum 8 emails/month, maximum 2/week outside promo periods, minimum 2-3 days between sends, and no more than 2 consecutive Tier D emails without an A or B tier in between.</p>
-      </div>
-
-      <div class="card" id="s2-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Plan Monthly Lineup</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Define Segmentation</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>3. Draft Individual EDMs</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Submit for Approval</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Schedule &amp; Send</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>6. Maintain Automated Flows</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>7. Identify &amp; Brief In Missing Flows</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>8. Monitor Performance &amp; Propose Fixes</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>9. Quarterly Flow Review</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>Head of Marketing</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s2-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Reference the campaign calendar to plan the month's EDM lineup, per brand (Solulu and Omiee once each brand's website launches, targeting 6 EDMs/month).</li>
-          <li>Define segmentation rules for each planned EDM.</li>
-          <li>Draft each EDM's content in Klaviyo.</li>
-          <li>Compile the lineup, segmentation rules, and drafts into a Google Doc and submit to the Head of Marketing for approval by the 3rd week of the prior month.</li>
-          <li>If not approved by that deadline, follow up and escalate — never send unapproved EDMs.</li>
-          <li>Once approved, schedule and send each EDM in Klaviyo to the correct segment.</li>
-          <li>Maintain automated flows on an ongoing basis — add new products, remove discontinued ones, refresh stale content.</li>
-          <li>Identify gaps in the customer journey and brief in missing flows (with proposed copy and triggers) for approval and build.</li>
-          <li>Monitor open rate, click rate, revenue attribution, and flow conversion on an ongoing basis; investigate causes of notable changes and propose fixes.</li>
-          <li>Every quarter, consolidate flow performance findings into a formal summary for the Head of Marketing.</li>
-        </ol>
+        <p class="note" style="margin-top:0;">Frequency rules: at least 8 emails a month, at most 2 a week outside promo periods, at least 2-3 days between sends, and no more than 2 Tier D emails in a row without an A or B in between.</p>
       </div>
 
       <div class="card" id="s2-diagram">
@@ -745,16 +623,16 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 1: Plan the Monthly EDM Lineup (Campaigns)</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Ahead of each month, driven by the campaign calendar</div>
+            <div class="field"><span class="label">When:</span> Before each month, based on the campaign calendar.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Reference the campaign calendar to identify promos, launches, and always-on themes needing email support that month, per brand.</li>
-                <li>Draft a proposed lineup of EDM sends for the month — roughly 8-10 for Shortcutx and 6-8 for Tradishot. Solulu and Omiee don't yet have a live website, so no EDM volume currently applies; once each brand's website launches, target 6 EDMs/month.</li>
-                <li>Assign each planned EDM a tier (A/B/C/D) per the EDM Playbook, which applies brand-wide, targeting the monthly tier mix (A: 2-3, B: 1-2, C: 1-2, D: 2-3) — see Reference: EDM Tier System above.</li>
-                <li>Note the intended send date and purpose (promo, launch, etc.) for each planned EDM.</li>
+                <li>Draft the month's EDM lineup: about 8-10 for Shortcutx and 6-8 for Tradishot. Solulu and Omiee don't have a live website yet, so no EDM volume applies for now. Once each website launches, aim for 6 EDMs a month.</li>
+                <li>Give each EDM a tier (A/B/C/D) using the EDM Playbook, aiming for the monthly mix (A: 2-3, B: 1-2, C: 1-2, D: 2-3). See the EDM Tier System above.</li>
+                <li>Note the planned send date and purpose (promo, launch, etc.) for each EDM.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A draft monthly EDM lineup ready for segmentation planning.</div>
+            <div class="field"><span class="label">Output:</span> A draft monthly EDM lineup ready for audience planning.</div>
           </div>
         </div>
 
@@ -766,10 +644,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>For each planned EDM, define the audience segment (e.g. purchase history, engagement level, brand/product interest).</li>
-                <li>Document the segmentation logic clearly enough for the Head of Marketing to review alongside the drafts.</li>
+                <li>Write down the audience rules clearly so the Head of Marketing can review them with the drafts.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Segmentation rules attached to each planned EDM in the lineup.</div>
+            <div class="field"><span class="label">Output:</span> Audience rules attached to each planned EDM.</div>
           </div>
         </div>
 
@@ -777,11 +655,11 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 3: Draft Individual EDMs</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> After the lineup and segmentation are set</div>
+            <div class="field"><span class="label">When:</span> After the lineup and audience rules are set.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Build each EDM in Klaviyo, covering subject line, copy, and visuals.</li>
-                <li>Ensure content matches brand voice and the relevant campaign/promo messaging.</li>
+                <li>Make sure the content fits the brand voice and the campaign or promo message.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Draft EDMs ready for review.</div>
@@ -792,12 +670,12 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 4: Submit for Head of Marketing Approval</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> By the 3rd week of the prior month — approval must be secured before the new month begins</div>
+            <div class="field"><span class="label">When:</span> By the 3rd week of the month before. Approval must be done before the new month starts.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Compile the Proposed EDM Lineup, Segmentation Rules, and Individual Drafts into a Google Doc.</li>
-                <li>Place the document in the shared Google Drive folder for Head of Marketing review.</li>
-                <li>Follow up if not approved by the 3rd week of the prior month — do not send unapproved EDMs.</li>
+                <li>Put the document in the shared Google Drive folder for the Head of Marketing to review.</li>
+                <li>If it isn't approved by the 3rd week of the month before, follow up. Never send an unapproved EDM.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> An approved monthly EDM lineup, ready to schedule.</div>
@@ -812,10 +690,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Schedule each approved EDM in Klaviyo per its segmentation rule and planned send date.</li>
-                <li>Confirm test sends look correct (rendering, links, personalization) before the live send.</li>
+                <li>Check the test sends look right (display, links, personalisation) before the live send.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> EDMs sent on schedule to the correct segments.</div>
+            <div class="field"><span class="label">Output:</span> EDMs sent on schedule to the right audiences.</div>
           </div>
         </div>
 
@@ -827,12 +705,12 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Flows are always-on and triggered by customer activity (welcome series, abandoned cart, post-purchase, win-back/re-engagement) — distinct from the monthly campaign cadence in Steps 1-5.</li>
-                <li>Add new products to relevant flows as they become available.</li>
-                <li>Remove discontinued products from flow content promptly so flows never reference items no longer in production.</li>
-                <li>Review each flow for stale or outdated content (expired promos, sold-out products, outdated pricing) and refresh as needed.</li>
+                <li>Add new products to the right flows when they become available.</li>
+                <li>Remove discontinued products from flows quickly so flows never mention items we no longer make.</li>
+                <li>Check each flow for old content (expired promos, sold-out products, old prices) and refresh it.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Automated flows stay accurate, current, and free of stale content.</div>
+            <div class="field"><span class="label">Output:</span> Automated flows stay accurate and up to date.</div>
           </div>
         </div>
 
@@ -844,12 +722,12 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Identify gaps in the customer journey not yet covered by an existing automated flow (e.g. browse abandonment, replenishment reminder, review request).</li>
-                <li>Draft proposed copy and trigger logic for each missing flow.</li>
-                <li>Submit the proposal to the Head of Marketing for approval, following the same approval process as campaign EDMs.</li>
-                <li>Once approved, build the new flow live in Klaviyo.</li>
+                <li>Draft the copy and triggers for each missing flow.</li>
+                <li>Send the proposal to the Head of Marketing for approval, the same way as campaign EDMs.</li>
+                <li>Once approved, build the new flow in Klaviyo.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Journey gaps identified and new flows proposed, approved, and built.</div>
+            <div class="field"><span class="label">Output:</span> Journey gaps found, and new flows proposed, approved, and built.</div>
           </div>
         </div>
 
@@ -857,15 +735,15 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 8: Monitor Performance &amp; Propose Fixes</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Ongoing — after each campaign send, and periodically for flows</div>
+            <div class="field"><span class="label">When:</span> Ongoing. After each campaign send, and regularly for flows.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Monitor open rate, click rate, and revenue attribution for each campaign EDM, and conversion rate for each flow, in Klaviyo.</li>
-                <li>Identify likely causes for notable increases or drops (e.g. subject line, send time, segmentation, content fatigue, deliverability).</li>
-                <li>Propose fixes or tests to the Head of Marketing (e.g. new subject line formula, resend to non-openers, adjusted segmentation, refreshed flow content).</li>
+                <li>Work out likely causes of big rises or drops (e.g. subject line, send time, audience, tired content, delivery problems).</li>
+                <li>Suggest fixes or tests to the Head of Marketing (e.g. new subject line style, resend to people who didn't open, changed audience, refreshed flow content).</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Ongoing performance insight, with proposed fixes actioned as agreed.</div>
+            <div class="field"><span class="label">Output:</span> Ongoing performance insight, with agreed fixes carried out.</div>
           </div>
         </div>
 
@@ -880,32 +758,9 @@
                 <li>Share the summary and recommendations with the Head of Marketing.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A quarterly flow performance summary with suggested edits, actioned as agreed.</div>
+            <div class="field"><span class="label">Output:</span> A quarterly flow performance summary with suggested edits, carried out as agreed.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s2-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>Head of Marketing hasn't approved the monthly lineup by the 3rd week of the prior month</td><td>Follow up and escalate immediately — never send unapproved EDMs; delay affected sends if needed.</td></tr>
-          <tr><td>An urgent EDM is needed outside the planned monthly lineup</td><td>Still submit it for approval via the same Google Doc process, flagged as urgent.</td></tr>
-          <tr><td>A product referenced in an automated flow goes out of stock or is discontinued</td><td>Remove or update the flow content immediately — don't wait for the quarterly review.</td></tr>
-          <tr><td>A segmentation error is discovered after a send</td><td>Flag it to the Head of Marketing, and correct the segmentation before the next send in that flow or campaign.</td></tr>
-          <tr><td>A notable drop or spike in open rate, click rate, or revenue is observed</td><td>Investigate likely causes and propose a fix or test to the Head of Marketing without waiting for the quarterly review.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s2-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Open rate / click rate</td><td>No fixed target — monitor trend per send; investigate and propose fixes for notable increases or drops</td><td>Per-EDM performance in Klaviyo</td></tr>
-          <tr><td>Revenue attributed to email</td><td>No fixed target — monitor trend; investigate and propose fixes for notable changes</td><td>Klaviyo email-attributed revenue</td></tr>
-          <tr><td>Flow performance</td><td>No fixed target — monitor conversion trend and content recency; propose fixes/refreshes as needed</td><td>Conversion rate per automated flow in Klaviyo</td></tr>
-          <tr><td>Monthly lineup approved on time</td><td>100%, approved by the 3rd week of the month prior</td><td>Approval date vs. start of the new month</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s2-related">
@@ -924,61 +779,30 @@
     <!-- ================= SECTION 3: ADS (ALWAYS-ON) ================= -->
     <div class="tab-content" id="section3">
 
-      <div class="card" id="s3-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to ensure a consistent pipeline of high-performing video ad creative (EGC/UGC) — with static ad creative produced separately by the Brand Manager — across Meta, Google, and TikTok always-on ads, spanning the full funnel (TOFU, MOFU, BOFU), refreshed regularly to avoid fatigue and continuously improved in partnership with the Media Manager.</p>
-      </div>
-
       <div class="card" id="s3-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Creating video ad creative (EGC, UGC) for Meta, Google, and TikTok always-on ads, covering TOFU, MOFU, and BOFU</li>
-              <li>Using AI tools (e.g. Claude, TryBloom, and other relevant tools) to support and optimize creative production</li>
-              <li>Soft, light-touch approval from the Head of Marketing before creative is handed off — testing is expected to happen in-platform, not gated beforehand</li>
-              <li>Monthly refresh of always-on creative to avoid ad fatigue, or sooner if flagged</li>
-              <li>Receiving creative performance briefings from the eCommerce Manager following the weekly MM / eCommerce Manager / Head of Marketing performance sync, and actioning any creative refresh requests raised</li>
+              <li>Making video ads (EGC, UGC) for Meta, Google, and TikTok always-on ads, covering TOFU, MOFU, and BOFU</li>
+              <li>Using AI tools (e.g. Claude, TryBloom, and others) to help make and improve creative</li>
+              <li>A quick, light check from the Head of Marketing before creative is handed off. Testing happens in the ad platform, not before</li>
+              <li>Refreshing always-on creative every month to avoid ad fatigue, or sooner if flagged</li>
+              <li>Getting creative performance updates from the eCommerce Manager after the weekly Media Manager / eCommerce Manager / Head of Marketing sync, and acting on refresh requests</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Media buying and budget allocation — owned by the Media Manager</li>
-              <li>Budget changes — require Head of Marketing approval, executed by the Media Manager</li>
-              <li>Performance reporting — owned by the Media Manager via Google Data Studio</li>
-              <li>MOFU/BOFU creative built specifically for eCommerce Campaigns (Part 4) — covered separately from always-on</li>
-              <li>Static ad creative production — owned by the Brand Manager, as part of Shortcutx's hyper-personalized ad strategy</li>
+              <li>Media buying and budgets: owned by the Media Manager</li>
+              <li>Budget changes: need Head of Marketing approval and are done by the Media Manager</li>
+              <li>Performance reports: owned by the Media Manager in Google Data Studio</li>
+              <li>MOFU/BOFU creative made for eCommerce Campaigns (Part 4): covered separately</li>
+              <li>Static ad creative: owned by the Brand Manager, as part of Shortcutx's hyper-personalised ad strategy</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s3-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Identify Creative Needs</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>Media Manager (performance gaps)</td><td>—</td></tr>
-          <tr><td>2. Produce Ad Creative</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>Brand Manager &amp; Content Creator (EGC), eCommerce Executive (UGC/KOL), Videographer (motion graphics)</td><td>—</td></tr>
-          <tr><td>3. Soft Approval</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Hand Off to Media Manager</td><td>Digital Marketing Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Receive Creative Performance Brief</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>eCommerce Manager</td><td>—</td></tr>
-          <tr><td>6. Monthly Creative Refresh</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>Media Manager (priorities)</td><td>Head of Marketing</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s3-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Identify creative needs across Meta, Google, and TikTok always-on ads, spanning TOFU, MOFU, and BOFU funnel stages.</li>
-          <li>Produce the monthly video creative batch (9 EGC videos, 3 UGC videos) — EGC with the Brand Manager and Content Creator, UGC with the eCommerce Executive and shortlisted KOLs, and motion graphics with the videographer. Static ad creative is produced separately by the Brand Manager.</li>
-          <li>Share new creative with the Head of Marketing for soft, light-touch approval — a quick check, not a formal gate, since testing happens in-platform.</li>
-          <li>Upload approved creative to the Google Shared Drive and hand off to the Media Manager, who owns media buying, budget execution, and platform upload.</li>
-          <li>Receive a creative performance briefing from the eCommerce Manager following the weekly MM / eCommerce Manager / Head of Marketing sync. The eCommerce Manager communicates which creatives are flagged for refresh and the agreed timeline.</li>
-          <li>Confirm the timeline is achievable and add the refresh tasks to the production queue in ClickUp.</li>
-          <li>Refresh always-on creative at least monthly to avoid fatigue, or sooner if a creative refresh request is received from the eCommerce Manager.</li>
-        </ol>
       </div>
 
       <div class="card" id="s3-diagram">
@@ -1055,15 +879,15 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 1: Identify Creative Needs</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Ongoing, ahead of each monthly refresh or when flagged in the weekly sync</div>
+            <div class="field"><span class="label">When:</span> Ongoing. Before each monthly refresh, or when flagged in the weekly sync.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Reference the always-on funnel structure (TOFU, MOFU, BOFU) across Meta, Google, and TikTok to identify which stages and platforms need new or refreshed creative.</li>
-                <li>Note the format needed for each: video (EGC) or video (UGC) — static creative needs are flagged to the Brand Manager separately.</li>
-                <li>Factor in any performance gaps flagged by the Media Manager in the weekly sync.</li>
+                <li>Note the format needed for each: video (EGC) or video (UGC). Static creative needs go to the Brand Manager separately.</li>
+                <li>Take into account any performance gaps the Media Manager raised in the weekly sync.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A clear creative brief list for the upcoming production cycle.</div>
+            <div class="field"><span class="label">Output:</span> A clear list of creative briefs for the next production round.</div>
           </div>
         </div>
 
@@ -1071,18 +895,18 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 2: Produce Ad Creative</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Following the monthly refresh cycle, or sooner if flagged</div>
+            <div class="field"><span class="label">When:</span> After the monthly refresh, or sooner if flagged.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>For EGC videos, discuss execution with the Brand Manager and the Content Creator — target 9 EGC videos per monthly refresh.</li>
-                <li>For UGC videos, work with the eCommerce Executive to approve shortlisted KOLs, brief them on the content needed, and review the work they submit — target 3 UGC videos per monthly refresh.</li>
-                <li>For motion graphics videos, discuss execution with the videographer.</li>
-                <li>Static ad creative (10 assets per funnel stage, 30 total across TOFU, MOFU, and BOFU) is produced by the Brand Manager, as part of Shortcutx's hyper-personalized ad strategy — outside the Digital Marketing Manager's production scope.</li>
-                <li>Use AI tools such as Claude, TryBloom, and other relevant tools to support and optimize output (e.g. copy generation, image editing, asset variation), and identify and propose additional AI tools that could improve production efficiency.</li>
-                <li>Ensure all creative aligns with brand voice and the appropriate funnel stage (TOFU: awareness-led; MOFU: consideration; BOFU: conversion-led).</li>
+                <li>For UGC videos, work with the eCommerce Executive to approve shortlisted KOLs, brief them, and review their work. Aim for 3 UGC videos per monthly refresh.</li>
+                <li>For motion graphics, talk through how to make it with the videographer.</li>
+                <li>The Brand Manager makes the static ad creative (10 assets per funnel stage, 30 in total across TOFU, MOFU, and BOFU) as part of Shortcutx's hyper-personalised ad strategy. It is not part of the Digital Marketing Manager's work.</li>
+                <li>Use AI tools such as Claude and TryBloom to help with copy, image editing, and asset variations. Look for and suggest other AI tools that could speed up production.</li>
+                <li>Make sure all creative fits the brand voice and the right funnel stage (TOFU: awareness; MOFU: consideration; BOFU: conversion).</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A complete monthly video creative batch (9 EGC + 3 UGC) ready for review.</div>
+            <div class="field"><span class="label">Output:</span> A full monthly video batch (9 EGC + 3 UGC) ready for review.</div>
           </div>
         </div>
 
@@ -1094,7 +918,7 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Share the new creative with the Head of Marketing for a soft, light-touch review.</li>
-                <li>Since creative is meant to be tested in-platform, this is a quick sanity check rather than a formal, blocking approval gate.</li>
+                <li>Creative is tested in the platform, so this is a quick check, not a formal approval that blocks work.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Creative cleared to hand off for media buying and testing.</div>
@@ -1109,27 +933,27 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Upload approved creative assets to the shared Google Shared Drive folder for the Media Manager.</li>
-                <li>The Media Manager owns media buying, budget allocation, and uploading/launching the creative in-platform — this sits outside the Digital Marketing Manager's scope.</li>
-                <li>The Digital Marketing Manager retains check/verification access to the Meta, Google, and TikTok ad accounts, to confirm creative is live and set up correctly — but does not perform media buying or platform setup.</li>
+                <li>The Media Manager owns media buying, budgets, and uploading and launching creative in the platform. This is outside the Digital Marketing Manager's work.</li>
+                <li>The Digital Marketing Manager keeps view access to the Meta, Google, and TikTok ad accounts to check that creative is live and set up right, but does not do media buying or platform setup.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Creative live in the Google Shared Drive and handed off, with the Digital Marketing Manager able to verify setup via ad account access.</div>
+            <div class="field"><span class="label">Output:</span> Creative is in the Google Shared Drive and handed off. The Digital Marketing Manager can check the setup through ad account access.</div>
           </div>
         </div>
 
         <div class="step">
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 5: Receive Creative Performance Briefing from eCommerce Manager</span><span class="chev">▶</span></div>
           <div class="step-body">
-            <div class="field"><span class="label">Who:</span> Digital Marketing Manager, briefed by eCommerce Manager</div>
-            <div class="field"><span class="label">When:</span> Weekly, within 24 hours of the MM / eCommerce Manager / HoM performance sync</div>
+            <div class="field"><span class="label">Who:</span> Digital Marketing Manager, briefed by the eCommerce Manager</div>
+            <div class="field"><span class="label">When:</span> Weekly, within 24 hours of the Media Manager / eCommerce Manager / Head of Marketing sync.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>The eCommerce Manager shares the creative performance summary from the weekly sync — which creatives are flagged for refresh and the agreed delivery timeline.</li>
-                <li>Review the flagged creatives, confirm the timeline is achievable, and raise any production constraints immediately.</li>
-                <li>Add the creative refresh tasks to the production queue in ClickUp with the agreed delivery dates.</li>
+                <li>Review the flagged creative, confirm the timeline works, and raise any problems straight away.</li>
+                <li>Add the refresh tasks to the production queue in ClickUp with the agreed due dates.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Clear creative refresh action list with agreed delivery dates, logged in ClickUp.</div>
+            <div class="field"><span class="label">Output:</span> A clear list of refresh actions with due dates, logged in ClickUp.</div>
           </div>
         </div>
 
@@ -1137,46 +961,25 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 6: Monthly Creative Refresh</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Monthly, or sooner if a creative refresh request is received from the eCommerce Manager</div>
+            <div class="field"><span class="label">When:</span> Monthly, or sooner if the eCommerce Manager asks for a refresh.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Produce a new batch of always-on creative across TOFU, MOFU, and BOFU to avoid ad fatigue.</li>
-                <li>Prioritize formats/platforms flagged as underperforming or fatigued in the latest creative performance briefing from the eCommerce Manager.</li>
+                <li>Put first the formats and platforms that are flagged as underperforming or tired in the latest creative performance update from the eCommerce Manager.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Fresh creative delivered on a monthly cadence, keeping always-on ads performing.</div>
+            <div class="field"><span class="label">Output:</span> Fresh creative every month, keeping always-on ads performing.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s3-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>Media Manager flags a performance drop before the monthly refresh is due</td><td>Produce new creative sooner, outside the regular monthly cadence.</td></tr>
-          <tr><td>Head of Marketing raises a concern during soft approval</td><td>Revise the creative before handoff to the Media Manager, even though approval is normally light-touch.</td></tr>
-          <tr><td>A creative format underperforms consistently across a funnel stage</td><td>Flag to the eCommerce Manager, who will raise it at the next weekly MM / eCommerce Manager / HoM sync. The outcome — retire, refresh, or further test — will be communicated back to the DMM via the eCommerce Manager.</td></tr>
-          <tr><td>A new product or campaign needs always-on creative outside the regular cycle</td><td>Treat it as an ad-hoc creative need — same production and soft-approval process, just off-cycle.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s3-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Creative refresh cadence</td><td>9 EGC videos and 3 UGC videos per monthly refresh, or sooner if flagged (static ad creative — 30 assets, 10 per funnel stage — is produced separately by the Brand Manager)</td><td>Count of new video creative delivered per month, by type and funnel stage</td></tr>
-          <tr><td>Creative performance briefing received from eCommerce Manager</td><td>Weekly, within 24 hours of the MM/eComm/HoM sync</td><td>ClickUp task creation date vs. sync date</td></tr>
-          <tr><td>Detailed ad performance (CTR, CPA, ROAS, etc.)</td><td>Owned and reported by the Media Manager</td><td>Google Data Studio dashboard — outside this section's scope</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s3-related">
         <h2>Related Documents</h2>
         <ul class="plain">
-          <li>Google Shared Drive — Always-On Creative Assets folder (handoff to Media Manager)</li>
-          <li>Meta, Google, and TikTok ad accounts — Digital Marketing Manager has check/verification access; Media Manager handles buying and platform setup</li>
-          <li>Google Data Studio — always-on ad performance dashboard (Media Manager-owned)</li>
-          <li>AI tools: Claude, TryBloom, and additional tools proposed by the Digital Marketing Manager as identified</li>
+          <li>Google Shared Drive: Always-On Creative Assets folder (handoff to Media Manager)</li>
+          <li>Meta, Google, and TikTok ad accounts: the Digital Marketing Manager has view access. The Media Manager handles buying and platform setup</li>
+          <li>Google Data Studio: always-on ad performance dashboard (owned by the Media Manager)</li>
+          <li>AI tools: Claude, TryBloom, and other tools the Digital Marketing Manager suggests</li>
         </ul>
       </div>
     </div>
@@ -1184,60 +987,30 @@
     <!-- ================= SECTION 4: ECOMMERCE CAMPAIGNS ================= -->
     <div class="tab-content" id="section4">
 
-      <div class="card" id="s4-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to ensure eCommerce sales campaigns (6.6, 9.9, 11.11, 12.12, and similar Shopify, Shopee, and Lazada campaign events) are supported with MOFU/BOFU creative — both paid ad creative for the campaign push and on-platform assets (banners, campaign pages, voucher visuals) — built to the calendar and mechanics set by the eCommerce Manager, and approved by the Head of Marketing.</p>
-      </div>
-
       <div class="card" id="s4-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Producing MOFU/BOFU paid ad video creative specifically for eCommerce campaigns, across Shopify, Shopee, and Lazada (static ad creative for campaigns is produced by the Brand Manager)</li>
-              <li>Producing on-platform campaign assets: Shopify campaign banners/pages, Shopee/Lazada campaign graphics, and voucher/discount visuals</li>
-              <li>Building creative to the campaign calendar, dates, discount mechanics, and bundle offers set by the eCommerce Manager</li>
-              <li>Submitting creative to the Head of Marketing for approval before handoff</li>
-              <li>Handing off approved creative to the eCommerce Manager for platform setup and launch</li>
+              <li>Making MOFU/BOFU paid ad videos for eCommerce campaigns on Shopify, Shopee, and Lazada (the Brand Manager makes static ads for campaigns)</li>
+              <li>Making on-platform campaign assets: Shopify campaign banners and pages, Shopee/Lazada campaign graphics, and voucher and discount visuals</li>
+              <li>Building creative to the campaign calendar, dates, discounts, and bundle offers set by the eCommerce Manager</li>
+              <li>Sending creative to the Head of Marketing for approval before handoff</li>
+              <li>Handing approved creative to the eCommerce Manager for platform setup and launch</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Setting the campaign calendar, discount mechanics, or bundle offers — owned by the eCommerce Manager</li>
-              <li>Uploading/configuring campaigns on Shopify, Shopee, or Lazada — owned by the eCommerce Manager</li>
-              <li>TOFU always-on creative — covered under Ads (Always-On), Part 3</li>
-              <li>Weekly sales reporting — covered under the eCommerce Manager's own process documentation</li>
-              <li>Static ad creative for eCommerce campaigns — owned by the Brand Manager, as part of Shortcutx's hyper-personalized ad strategy</li>
+              <li>Setting the campaign calendar, discounts, or bundle offers: owned by the eCommerce Manager</li>
+              <li>Uploading and setting up campaigns on Shopify, Shopee, or Lazada: owned by the eCommerce Manager</li>
+              <li>TOFU always-on creative: covered under Ads (Always-On), Part 3</li>
+              <li>Weekly sales reports: covered in the eCommerce Manager's process document</li>
+              <li>Static ad creative for eCommerce campaigns: owned by the Brand Manager, as part of Shortcutx's hyper-personalised ad strategy</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s4-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Receive Campaign Calendar</td><td>Digital Marketing Manager</td><td>eCommerce Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Identify Creative Needs</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>eCommerce Manager</td><td>—</td></tr>
-          <tr><td>3. Produce Campaign Creative</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Submit for Approval</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Hand Off to eCommerce Manager</td><td>Digital Marketing Manager</td><td>eCommerce Manager</td><td>—</td><td>Head of Marketing</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s4-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>The eCommerce Manager shares the campaign calendar and mechanics (dates, discount %, bundles) for upcoming Shopify, Shopee, and Lazada campaigns.</li>
-          <li>Identify the creative needed: paid ad creative (MOFU/BOFU) plus on-platform assets (banners, campaign pages, voucher visuals).</li>
-          <li>Produce the creative, aligned to the campaign's dates, mechanics, and offers.</li>
-          <li>Submit creative to the Head of Marketing for approval.</li>
-          <li>If not approved, revise and resubmit.</li>
-          <li>Once approved, hand off creative to the eCommerce Manager for platform setup and launch.</li>
-          <li>Major campaigns — new product launches, or GWP promotions where the gift itself needs to be designed, produced, manufactured, delivered, and photographed/filmed — begin this process 4-6 weeks ahead. Smaller/regular promos align with the standard EDM planning cadence (by the 3rd week of the prior month), with creative delivered within 3 days of brief and approved within 1-2 days.</li>
-        </ol>
       </div>
 
       <div class="card" id="s4-diagram">
@@ -1314,7 +1087,7 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 1: Receive Campaign Calendar &amp; Mechanics</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Ongoing, as the eCommerce Manager shares upcoming campaigns</div>
+            <div class="field"><span class="label">When:</span> Ongoing, as the eCommerce Manager shares upcoming campaigns.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Receive the campaign calendar from the eCommerce Manager, covering dates, discount mechanics, and bundle offers for Shopify, Shopee, and Lazada campaigns. The calendar is maintained on Canva.</li>
@@ -1333,7 +1106,7 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Identify the paid ad creative needed for the campaign push (MOFU/BOFU only — TOFU is covered separately under Ads Always-On).</li>
-                <li>Identify the on-platform assets needed: Shopify campaign banners/pages, Shopee/Lazada campaign graphics, and voucher/discount visuals.</li>
+                <li>List the on-platform assets needed: Shopify campaign banners and pages, Shopee/Lazada campaign graphics, and voucher and discount visuals.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> A creative brief covering both paid ad and on-platform assets for the campaign.</div>
@@ -1348,12 +1121,12 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Produce MOFU/BOFU paid ad video creative for the campaign, including a standard allocation of 3 EGC videos and 3 founder-led videos per campaign. Static ad creative for the campaign is produced separately by the Brand Manager.</li>
-                <li>Produce on-platform assets: Shopify campaign banners/pages, Shopee/Lazada campaign graphics, and voucher/discount visuals.</li>
-                <li>Ensure all creative reflects the correct campaign dates, discount mechanics, and bundle offers from the eCommerce Manager.</li>
-                <li>Use AI tools (Claude, TryBloom, etc.) to support production, consistent with the Ads Always-On process.</li>
+                <li>Make the on-platform assets: Shopify campaign banners and pages, Shopee/Lazada campaign graphics, and voucher and discount visuals.</li>
+                <li>Make sure all creative shows the right campaign dates, discounts, and bundle offers from the eCommerce Manager.</li>
+                <li>Use AI tools (Claude, TryBloom, etc.) to help, as in the Ads Always-On process.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A complete set of campaign creative, ready for approval, delivered within 3 days of the eCommerce Manager's brief.</div>
+            <div class="field"><span class="label">Output:</span> A full set of campaign creative, ready for approval, delivered within 3 days of the eCommerce Manager's brief.</div>
           </div>
         </div>
 
@@ -1365,7 +1138,7 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Share all campaign creative with the Head of Marketing for approval. Target turnaround is 1-2 days.</li>
-                <li>Revise based on feedback before handing off.</li>
+                <li>Make changes based on feedback before handing off.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Approved campaign creative, ready for platform setup.</div>
@@ -1380,32 +1153,12 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Hand off approved creative to the eCommerce Manager, who owns uploading and configuring the campaign on Shopify, Shopee, and Lazada.</li>
-                <li>Confirm the eCommerce Manager has everything needed (assets, copy, mechanics) to set up the campaign correctly.</li>
+                <li>Check the eCommerce Manager has everything needed (assets, copy, mechanics) to set up the campaign correctly.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Campaign creative delivered and ready for platform setup.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s4-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>Campaign dates or mechanics change after creative is already produced</td><td>Update the creative and resubmit for approval before handoff.</td></tr>
-          <tr><td>Major campaign creative (new product launch or GWP) isn't ready within the 4-6 week lead time</td><td>Flag to the Head of Marketing and eCommerce Manager early, and prioritize the highest-impact assets first.</td></tr>
-          <tr><td>Head of Marketing requests changes close to the campaign launch date</td><td>Expedite revisions and flag the urgency, to keep the eCommerce Manager's platform setup on schedule.</td></tr>
-          <tr><td>A campaign is added to the calendar with short notice</td><td>Treat it under the smaller/regular promo lead time, but flag the reduced quality-control time to the Head of Marketing.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s4-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Campaign creative delivered on time</td><td>Within 3 days of brief from the eCommerce Manager (4-6 weeks ahead for major campaigns)</td><td>Delivery date vs. required lead time</td></tr>
-          <tr><td>Approval turnaround time</td><td>1-2 days</td><td>Time from submission to Head of Marketing approval</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s4-related">
@@ -1421,64 +1174,32 @@
     <!-- ================= SECTION 5: SOCIAL MEDIA ================= -->
     <div class="tab-content" id="section5">
 
-      <div class="card" id="s5-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to keep Shortcutx's social media presence (TikTok, Instagram, Facebook) active, on-brand, and consistently published — planning the monthly content calendar at least two weeks in advance, producing content Instagram-first (then adapting and cross-posting to TikTok and Facebook) against the brand's defined content pillars, securing Head of Marketing approval at both the calendar and individual-asset level, scheduling and publishing approved content, flagging UGC/EGC videos to the Media Manager for potential paid boosting, and reporting on performance by the 10th of each month.</p>
-      </div>
-
       <div class="card" id="s5-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Managing social media content across TikTok, Instagram, and Facebook — planned and produced Instagram-first, then adapted and cross-posted to TikTok and Facebook</li>
-              <li>Planning the monthly content calendar at least 2 weeks before the new month starts, following the established calendar template (content pillars, platforms, monthly specials)</li>
-              <li>Presenting the monthly calendar to the Head of Marketing for topline approval</li>
-              <li>Producing content — concept, visuals, video, captions — through to final output, working with the videographer for photography/videography where required</li>
-              <li>Setting up and tracking ClickUp tasks through the content status workflow (Concept WIP, Concept Approved, Visuals WIP, Visuals Approved, Video WIP, Video Approved, Caption WIP, All Approved, To Schedule, Scheduled, Cancelled, KIV), managing Head of Marketing approval and revisions at each stage</li>
+              <li>Managing social content on TikTok, Instagram, and Facebook. Content is planned and made for Instagram first, then adapted and cross-posted to TikTok and Facebook</li>
+              <li>Planning the monthly content calendar at least 2 weeks before the month starts, using the calendar template (content themes, platforms, monthly specials)</li>
+              <li>Showing the monthly calendar to the Head of Marketing for a high-level approval</li>
+              <li>Making the content (idea, visuals, video, captions) through to the final output, working with the videographer for photos and videos where needed</li>
+              <li>Setting up and tracking ClickUp tasks through the content status steps (Concept WIP, Concept Approved, Visuals WIP, Visuals Approved, Video WIP, Video Approved, Caption WIP, All Approved, To Schedule, Scheduled, Cancelled, KIV), and getting Head of Marketing approval and changes at each stage</li>
               <li>Scheduling and publishing approved content</li>
-              <li>Flagging UGC/EGC videos to the Media Manager for boosting/dark ad consideration</li>
-              <li>Producing and presenting an end-of-month performance report, no later than the 10th of the month (or the next Monday if the 10th falls on a weekend), including scheduling the presentation</li>
+              <li>Telling the Media Manager about UGC/EGC videos that could be boosted or used as dark ads</li>
+              <li>Making and presenting a monthly performance report by the 10th of the month (or the next Monday if the 10th is a weekend), and booking the presentation</li>
               <li>Minimum monthly volume: 1 Instagram Story (IGS) per day (higher during events), plus at least 16 content pieces (4/week) across Behind Shortcutx (2x), Innovation (4x), Testimonials (4x), TA Use In-Situ/Collab (4x), Trending (2x), and Events as they arise</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Paid media boosting/dark ad execution — owned by the Media Manager</li>
-              <li>Static ad creative production — owned by the Brand Manager, as part of Shortcutx's hyper-personalized ad strategy</li>
-              <li>Organic KOL/influencer content and relationships — covered under Section 6 (KOL Management)</li>
+              <li>Boosting and dark ads: owned by the Media Manager</li>
+              <li>Static ad creative: owned by the Brand Manager, as part of Shortcutx's hyper-personalised ad strategy</li>
+              <li>Organic KOL/influencer content and relationships: covered in Section 6 (KOL Management)</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s5-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Plan Monthly Content Calendar</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>2. Present Calendar for Topline Approval</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>3. Produce Content</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>Videographer</td><td>—</td></tr>
-          <tr><td>4. Track & Secure Asset Approval</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Schedule & Publish</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>6. Flag UGC/EGC for Boosting</td><td>Digital Marketing Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>7. Prepare & Present End-of-Month Report</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>Head of Marketing</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s5-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>At least 2 weeks before the new month, plan the content calendar following the established template (content pillars, platforms, monthly specials).</li>
-          <li>Present the calendar to the Head of Marketing for topline approval.</li>
-          <li>Produce each content piece — concept, visuals/video, captions — working with the videographer for photography/videography as needed.</li>
-          <li>Track each piece through the ClickUp status workflow, securing Head of Marketing approval at each relevant stage, and revise as needed.</li>
-          <li>Once approved, schedule and publish content across TikTok, Instagram, and Facebook.</li>
-          <li>Flag any UGC/EGC videos to the Media Manager for potential boosting/dark ads.</li>
-          <li>By the 10th of the month (or the next Monday if the 10th falls on a weekend), prepare and present an end-of-month performance report; scheduling the presentation is the Digital Marketing Manager's own responsibility.</li>
-        </ol>
       </div>
 
       <div class="card" id="s5-diagram">
@@ -1557,12 +1278,12 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 1: Plan Monthly Content Calendar</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> At least 2 weeks before the new month starts</div>
+            <div class="field"><span class="label">When:</span> At least 2 weeks before the month starts.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Build the monthly content calendar following the established template — content pillars, platforms, and any monthly specials (e.g. new product launches).</li>
-                <li>Plan a minimum of 1 Instagram Story (IGS) per day for the month, made up of always-on content: BTS, re-shares, testimonials, product reviews, product content, and event coverage — increasing volume when there's a live event.</li>
-                <li>Plan a minimum of 16 content pieces for the month (4 per week), allocated across the content pillars: Behind Shortcutx (2x), Innovation (4x), Testimonials (4x), TA Use In-Situ/Collab (4x), Trending (2x), plus Events as they arise.</li>
+                <li>Plan at least 1 Instagram Story (IGS) a day for the month, using always-on content: behind-the-scenes, re-shares, testimonials, product reviews, product content, and event coverage. Post more when there's a live event.</li>
+                <li>Plan at least 16 content pieces for the month (4 a week), spread across the content themes: Behind Shortcutx (2x), Innovation (4x), Testimonials (4x), TA Use In-Situ/Collab (4x), Trending (2x), plus Events as they come up.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> A complete draft monthly content calendar.</div>
@@ -1577,7 +1298,7 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Present the monthly calendar to the Head of Marketing for topline approval.</li>
-                <li>Revise based on feedback before moving into production.</li>
+                <li>Make changes based on feedback before moving into production.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> An approved monthly content calendar.</div>
@@ -1592,7 +1313,7 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Develop each content piece from concept through to final output — concept, static/carousel visuals or video storyboards, video editing, and captions.</li>
-                <li>Work with the videographer for photography/videography where required.</li>
+                <li>Work with the videographer for photos and videos where needed.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Completed content assets, ready for approval.</div>
@@ -1603,11 +1324,11 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 4: Track & Secure Asset Approval</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> As each content piece moves through production</div>
+            <div class="field"><span class="label">When:</span> As each piece of content moves through production.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Set up and track each content piece in ClickUp through its status stages: Concept WIP, Concept Approved, Visuals WIP, Visuals Approved, Video WIP, Video Approved, Caption WIP, All Approved.</li>
-                <li>Secure Head of Marketing approval at each relevant stage, and manage revisions.</li>
+                <li>Get Head of Marketing approval at each stage and handle changes.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Fully approved content, ready to schedule.</div>
@@ -1622,10 +1343,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Move approved content to "To Schedule," then schedule and publish it across TikTok, Instagram, and Facebook as planned.</li>
-                <li>Mark content as "Scheduled" once queued, or "Cancelled"/"KIV" as needed.</li>
+                <li>Mark content "Scheduled" once queued, or "Cancelled" / "KIV" when needed.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Content live across platforms, per the calendar.</div>
+            <div class="field"><span class="label">Output:</span> Content live on all platforms, as per the calendar.</div>
           </div>
         </div>
 
@@ -1633,13 +1354,13 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 6: Flag UGC/EGC for Boosting</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> As UGC/EGC videos are produced or published</div>
+            <div class="field"><span class="label">When:</span> As UGC/EGC videos are made or published.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Communicate any UGC/EGC videos to the Media Manager for consideration for boosting or dark ads.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> The Media Manager informed and equipped to act on high-potential content.</div>
+            <div class="field"><span class="label">Output:</span> The Media Manager is informed and can act on high-potential content.</div>
           </div>
         </div>
 
@@ -1647,11 +1368,11 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 7: Prepare & Present End-of-Month Report</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> No later than the 10th of the month (or the next Monday if the 10th falls on a weekend)</div>
+            <div class="field"><span class="label">When:</span> By the 10th of the month (or the next Monday if the 10th is a weekend).</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Prepare the end-of-month social media performance report.</li>
-                <li>Schedule a calendar invite to present the report — scheduling the session is the Digital Marketing Manager's own responsibility.</li>
+                <li>Send a calendar invite to present the report. Booking the session is the Digital Marketing Manager's job.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> A presented end-of-month report, on time.</div>
@@ -1659,36 +1380,14 @@
         </div>
       </div>
 
-      <div class="card" id="s5-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>The 10th of the month falls on a weekend</td><td>Present the end-of-month report on the immediate following Monday instead.</td></tr>
-          <tr><td>A live event significantly increases content/coverage needs</td><td>Increase daily IGS volume and adjust the calendar to match live event coverage.</td></tr>
-          <tr><td>A content piece is deprioritized mid-production</td><td>Mark it "Cancelled" or "KIV" in ClickUp rather than leaving its status stale.</td></tr>
-          <tr><td>UGC/EGC content needs boosting urgently (e.g. tied to a live campaign)</td><td>Flag to the Media Manager immediately, rather than waiting for standard cadence.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s5-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Monthly content volume</td><td>At least 16 content pieces + 1 IGS per day</td><td>Count of published content against the monthly calendar</td></tr>
-          <tr><td>Calendar submission lead time</td><td>At least 2 weeks before the new month starts</td><td>Date calendar presented vs. month start</td></tr>
-          <tr><td>End-of-month report timing</td><td>By the 10th of the month (or the next Monday)</td><td>Date report is presented</td></tr>
-          <tr><td>Organic engagement performance</td><td>Tracked — no fixed benchmark set</td><td>Reach and engagement rate (ER%) per platform</td></tr>
-        </table>
-      </div>
-
       <div class="card" id="s5-related">
         <h2>Related Documents</h2>
         <ul class="plain">
-          <li>Monthly content calendar template — maintained on Canva; the Digital Marketing Manager has access, and a new calendar sheet is created each month</li>
-          <li>Content pillar reference: Community Engagement, Founder-Led, Product Lifestyle, Brand Collaborations, Product Education &amp; Tips, Reviews, Retail Activations &amp; Events, Employee-led/BTS, PR</li>
-          <li>ClickUp status indicator legend (Concept WIP through Scheduled/Cancelled/KIV)</li>
-          <li>Cross-reference: Section 3 (Ads Always-On) — UGC/EGC boosting handoff to the Media Manager</li>
-          <li>Cross-reference: Section 6 (KOL Management) — organic KOL content follows the same boosting handoff principle</li>
+          <li>Monthly content calendar template: kept on Canva. The Digital Marketing Manager has access, and a new calendar sheet is made each month</li>
+          <li>Content themes: Community Engagement, Founder-Led, Product Lifestyle, Brand Collaborations, Product Education &amp; Tips, Reviews, Retail Activations &amp; Events, Employee-led/BTS, PR</li>
+          <li>ClickUp status guide (Concept WIP to Scheduled/Cancelled/KIV)</li>
+          <li>See Section 3 (Ads Always-On): UGC/EGC boosting handoff to the Media Manager</li>
+          <li>See Section 6 (KOL Management): organic KOL content follows the same boosting handoff</li>
         </ul>
       </div>
     </div>
@@ -1696,63 +1395,31 @@
     <!-- ================= SECTION 6: KOL MANAGEMENT ================= -->
     <div class="tab-content" id="sectionKOL">
 
-      <div class="card" id="skol-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to manage organic KOL/influencer relationships across Shortcutx, Solulu, and Tradishot — approving KOL selection from candidates shortlisted by the eCommerce Executive, briefing KOLs directly, reviewing their content, managing product seeding, and tracking both organic performance and deliverable fulfillment. This is distinct from Section 3 (Ads Always-On): the same KOL pool may be used, but paid ad UGC creative sits with the eCommerce Executive, while organic KOL relationship management sits with the Digital Marketing Manager.</p>
-      </div>
-
       <div class="card" id="skol-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Reviewing and approving KOL candidates shortlisted by the eCommerce Executive via ClickUp</li>
-              <li>Clearing the approved KOL roster with the Head of Marketing and CEO before briefing</li>
-              <li>Briefing approved, cleared KOLs directly on deliverables, key messages, and posting timeline</li>
+              <li>Reviewing and approving KOL candidates shortlisted by the eCommerce Executive in ClickUp</li>
+              <li>Getting the approved KOL list cleared by the Head of Marketing and CEO before briefing</li>
+              <li>Briefing approved and cleared KOLs on what to make, key messages, and when to post</li>
               <li>Reviewing and approving KOL content before or as it goes live</li>
               <li>Managing product seeding/gifting to KOLs</li>
-              <li>Tracking organic reach/engagement performance of KOL content</li>
-              <li>Tracking deliverable fulfillment — whether KOLs post on time and per the brief</li>
-              <li>Monthly KOL engagement targets: 10 KOLs for Shortcutx, 4-6 for Solulu, 4-6 for Tradishot</li>
+              <li>Tracking organic reach and engagement of KOL content</li>
+              <li>Tracking whether KOLs deliver: do they post on time and follow the brief?</li>
+              <li>Monthly KOL targets: 10 KOLs for Shortcutx, 4-6 for Solulu, 4-6 for Tradishot</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Initial KOL sourcing/shortlisting — owned by the eCommerce Executive</li>
-              <li>Paid ad UGC creative sourcing and briefing — covered under Ads (Always-On), Part 3, and owned by the eCommerce Executive</li>
-              <li>Paid media performance reporting — owned by the Media Manager</li>
+              <li>Finding and shortlisting KOLs: owned by the eCommerce Executive</li>
+              <li>Finding and briefing UGC creators for paid ads: covered under Ads (Always-On), Part 3, and owned by the eCommerce Executive</li>
+              <li>Paid media performance reports: owned by the Media Manager</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="skol-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Shortlist Candidate KOLs</td><td>eCommerce Executive</td><td>eCommerce Executive</td><td>Digital Marketing Manager</td><td>—</td></tr>
-          <tr><td>2. Approve KOL Selection</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>eCommerce Executive</td></tr>
-          <tr><td>3. Clear with HoM & CEO</td><td>Digital Marketing Manager</td><td>Head of Marketing, CEO</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Brief the KOL</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Manage Seeding & Gifting</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>eCommerce Executive</td><td>—</td></tr>
-          <tr><td>6. Review Content</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>7. Track Performance & Deliverables</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>Head of Marketing</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="skol-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>The eCommerce Executive shortlists candidate KOLs and places them in ClickUp for review.</li>
-          <li>The Digital Marketing Manager reviews and approves (or rejects) each KOL selection.</li>
-          <li>The Digital Marketing Manager clears the approved roster with the Head of Marketing and CEO before proceeding.</li>
-          <li>The Digital Marketing Manager briefs the cleared KOL directly on deliverables, key messages, and timeline.</li>
-          <li>The Digital Marketing Manager coordinates product seeding/gifting to the KOL.</li>
-          <li>The KOL produces and posts content; the Digital Marketing Manager reviews it against the brief.</li>
-          <li>The Digital Marketing Manager tracks organic reach/engagement and deliverable fulfillment monthly, against target: 10 KOLs for Shortcutx, 4-6 for Solulu, 4-6 for Tradishot.</li>
-        </ol>
       </div>
 
       <div class="card" id="skol-diagram">
@@ -1836,14 +1503,14 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 1: Receive &amp; Review Shortlisted KOLs</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Ongoing, as the eCommerce Executive places candidates in ClickUp</div>
+            <div class="field"><span class="label">When:</span> Ongoing, as the eCommerce Executive adds candidates in ClickUp.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Receive candidate KOL profiles shortlisted by the eCommerce Executive via ClickUp.</li>
-                <li>Review each candidate against brand fit, audience, and past performance for Shortcutx, Solulu, or Tradishot as relevant.</li>
+                <li>Check each candidate for brand fit, audience, and past results for Shortcutx, Solulu, or Tradishot.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A reviewed shortlist, ready for an approval decision.</div>
+            <div class="field"><span class="label">Output:</span> A reviewed shortlist, ready for a decision.</div>
           </div>
         </div>
 
@@ -1855,10 +1522,10 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Approve or reject each shortlisted KOL directly in ClickUp.</li>
-                <li>If rejected, note the reasoning so the eCommerce Executive can refine future shortlisting.</li>
+                <li>If rejected, note why so the eCommerce Executive can improve future shortlists.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A confirmed KOL roster for the period.</div>
+            <div class="field"><span class="label">Output:</span> A confirmed KOL list for the period.</div>
           </div>
         </div>
 
@@ -1866,14 +1533,14 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 3: Clear KOL Selection with Head of Marketing &amp; CEO</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> After internal KOL selection approval, before briefing the KOL</div>
+            <div class="field"><span class="label">When:</span> After internal KOL approval, before briefing the KOL.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Present the approved KOL roster to the Head of Marketing and CEO for clearance.</li>
-                <li>Hold the roster until clearance is received from both; revise the selection if either raises concerns.</li>
+                <li>Hold the list until both approve. If either has concerns, change the selection.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A KOL roster cleared by both the Head of Marketing and CEO, ready to brief.</div>
+            <div class="field"><span class="label">Output:</span> A KOL list cleared by both the Head of Marketing and CEO, ready to brief.</div>
           </div>
         </div>
 
@@ -1881,14 +1548,14 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 4: Brief the KOL</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Once a KOL is cleared by the Head of Marketing and CEO</div>
+            <div class="field"><span class="label">When:</span> Once a KOL is cleared by the Head of Marketing and CEO.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Draft and send the content brief directly to the KOL, covering deliverables, key messages, and posting timeline.</li>
-                <li>Confirm the KOL's agreement to the brief and schedule. Target is full deliverable completion within 2 weeks of brief.</li>
+                <li>Confirm the KOL agrees to the brief and schedule. Aim for all deliverables done within 2 weeks of the brief.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A confirmed brief and posting timeline with the KOL, targeting completion within 2 weeks of brief.</div>
+            <div class="field"><span class="label">Output:</span> A confirmed brief and posting timeline with the KOL, aiming to finish within 2 weeks of the brief.</div>
           </div>
         </div>
 
@@ -1900,11 +1567,11 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Arrange product seeding/gifting to the KOL, prioritized by current campaigns and/or product focus per the eCommerce plan (there is no separate seeding budget/allocation process).</li>
-                <li>Coordinate with the eCommerce Executive on stock and fulfillment as needed.</li>
-                <li>Track seeding status to ensure the KOL receives product in time to meet the posting timeline.</li>
+                <li>Work with the eCommerce Executive on stock and delivery if needed.</li>
+                <li>Track product seeding so the KOL gets the product in time to post on schedule.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Product delivered to the KOL, ready for content creation.</div>
+            <div class="field"><span class="label">Output:</span> Product delivered to the KOL, ready for content.</div>
           </div>
         </div>
 
@@ -1912,11 +1579,11 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 6: Review KOL Content</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> As KOL content is submitted or posted</div>
+            <div class="field"><span class="label">When:</span> As KOL content is submitted or posted.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Review KOL content against the brief before or as it goes live.</li>
-                <li>Flag and request revisions if content doesn't meet brand guidelines or brief requirements.</li>
+                <li>Flag it and ask for changes if content doesn't follow the brand guidelines or the brief.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Approved, on-brief KOL content live.</div>
@@ -1931,35 +1598,13 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Track organic reach and engagement (views, likes, comments, saves) on KOL content.</li>
-                <li>Track deliverable fulfillment — whether each KOL posted on time and per the brief.</li>
-                <li>Monitor monthly engagement volume against target: 10 KOLs for Shortcutx, 4-6 for Solulu, 4-6 for Tradishot.</li>
+                <li>Track whether each KOL posted on time and followed the brief.</li>
+                <li>Check monthly KOL numbers against the target: 10 for Shortcutx, 4-6 for Solulu, 4-6 for Tradishot.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A monthly performance and fulfillment summary of KOL activity.</div>
+            <div class="field"><span class="label">Output:</span> A monthly summary of KOL activity and delivery.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="skol-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>The Head of Marketing or CEO does not clear a roster member</td><td>Remove the KOL from the roster and, if needed, revisit shortlisting criteria with the eCommerce Executive before recirculating.</td></tr>
-          <tr><td>A KOL doesn't fulfill agreed deliverables (no post, late post, off-brief)</td><td>Flag to the Head of Marketing, and consider excluding the KOL from future seeding rounds.</td></tr>
-          <tr><td>A shortlisted KOL doesn't fit brand/organic-content standards</td><td>Reject in ClickUp and inform the eCommerce Executive with reasoning, so shortlisting criteria can be refined.</td></tr>
-          <tr><td>Seeded product doesn't arrive in time for the agreed posting timeline</td><td>Escalate to the eCommerce Executive on fulfillment status, and adjust the posting timeline with the KOL.</td></tr>
-          <tr><td>The same KOL is being considered for both paid UGC ads (Section 3) and organic seeding (this section)</td><td>Coordinate with the eCommerce Executive to avoid duplicate or conflicting outreach to the same KOL.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="skol-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Monthly KOL engagement volume</td><td>10 KOLs (Shortcutx), 4-6 (Solulu), 4-6 (Tradishot)</td><td>Count of KOLs briefed and seeded per brand per month</td></tr>
-          <tr><td>Deliverable fulfillment rate</td><td>100% completed within 2 weeks of brief</td><td>% of briefed KOLs who complete their deliverable (post live), on time and per the brief, within 2 weeks of brief</td></tr>
-          <tr><td>Organic engagement performance</td><td>Tracked — no fixed benchmark set</td><td>Reach and engagement rate (ER%) per KOL post</td></tr>
-        </table>
       </div>
 
       <div class="card" id="skol-related">
@@ -1967,7 +1612,7 @@
         <ul class="plain">
           <li><a href="https://app.clickup.com/90182527480/inbox?tab=primary" target="_blank" rel="noopener">ClickUp — KOL shortlist/review board (general link; each brand has its own)</a></li>
           <li>Brand guidelines</li>
-          <li>Cross-reference: Section 3 (Ads Always-On) — UGC creator collaboration, same KOL pool used for paid ad content</li>
+          <li>See Section 3 (Ads Always-On): UGC creator collaboration. The same KOL pool is used for paid ad content</li>
         </ul>
       </div>
     </div>
@@ -1975,62 +1620,30 @@
     <!-- ================= SECTION 7: RETAILERS ================= -->
     <div class="tab-content" id="section6">
 
-      <div class="card" id="s6-purpose">
-        <h2>Purpose</h2>
-        <p>This process exists to ensure physical retail partners have accurate, up-to-date product listing content, plus the point-of-sale, co-op, and sampling materials needed to support in-store sell-through — with all retailer-facing content approved by the Head of Marketing before it goes out.</p>
-      </div>
-
       <div class="card" id="s6-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Maintaining product info/spec sheets for physical retail partners</li>
-              <li>Managing product content on retailers' own online catalogs/websites (Watsons, BHG, Tangs, Al Barakah)</li>
+              <li>Keeping product info and spec sheets for physical retail partners</li>
+              <li>Managing product content on retailers' own online catalogs and websites (Watsons, BHG, Tangs, Al Barakah)</li>
               <li>Providing in-store planogram/shelf display artwork specs</li>
-              <li>Producing point-of-sale (POS) / in-store materials (posters, shelf-talkers, standees)</li>
-              <li>Sending approved print artwork to the printer — artwork must be received by the printer at least 2 days before the installation date</li>
+              <li>Making point-of-sale (POS) and in-store materials (posters, shelf-talkers, standees)</li>
+              <li>Sending approved print artwork to the printer. The printer must have it at least 2 days before installation</li>
               <li>Supporting co-op advertising campaigns with retail partners</li>
-              <li>Producing sampling/promo event materials for in-store demos and activations</li>
+              <li>Making materials for in-store sampling and promo events</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Online marketplaces (Shopee, Lazada, etc.) — covered separately under eCommerce responsibilities</li>
-              <li>Retailer relationship/account management and commercial negotiations — owned by the Head of Marketing</li>
-              <li>Retailer sales performance tracking/reporting — owned by the Head of Marketing</li>
+              <li>Online marketplaces (Shopee, Lazada, etc.): covered under eCommerce responsibilities</li>
+              <li>Managing retailer relationships and commercial deals: owned by the Head of Marketing</li>
+              <li>Tracking and reporting retailer sales: owned by the Head of Marketing</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s6-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Receive &amp; Triage Request</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Maintain Product Info &amp; Listings</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>Retailer merchandising team</td><td>—</td></tr>
-          <tr><td>3. Produce POS &amp; In-Store Materials</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Support Co-op &amp; Sampling</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Submit for Approval</td><td>Digital Marketing Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>6. Send Artwork to Printer</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>7. Deliver &amp; Track</td><td>Digital Marketing Manager</td><td>Digital Marketing Manager</td><td>—</td><td>Head of Marketing</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s6-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Receive and triage a retailer request from the Head of Marketing (listing, content update, POS materials, co-op campaign, or sampling event).</li>
-          <li>Produce the required content or materials — product info/listings, POS materials, co-op assets, or sampling/event materials.</li>
-          <li>Submit to the Head of Marketing for approval before anything is sent to the retailer.</li>
-          <li>If not approved, revise based on feedback and resubmit.</li>
-          <li>For print materials (POS, posters, standees): once approved, send final artwork to the printer. Artwork must be received by the printer at least 2 days before the installation date.</li>
-          <li>Once approved, deliver the content/materials to the retailer, or upload directly to their platform.</li>
-          <li>Track outstanding retailer requests and follow up to ensure nothing is missed.</li>
-        </ol>
       </div>
 
       <div class="card" id="s6-diagram">
@@ -2114,7 +1727,7 @@
                 <li>Confirm the request type, retailer, and deadline with the Head of Marketing.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> A clear, triaged request ready for production.</div>
+            <div class="field"><span class="label">Output:</span> A clear request, sorted and ready for production.</div>
           </div>
         </div>
 
@@ -2122,12 +1735,12 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 2: Maintain Product Info &amp; Listing Content</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> When a new product launches or product details change</div>
+            <div class="field"><span class="label">When:</span> When a new product launches or product details change.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Prepare or update product info and spec sheets for the retailer.</li>
-                <li>Update product content on the retailer's own online catalog/website where applicable (Watsons, BHG, Tangs, Al Barakah).</li>
-                <li>Prepare planogram/shelf display artwork specs as required by the retailer's merchandising team.</li>
+                <li>Update product content on the retailer's own online catalog or website where needed (Watsons, BHG, Tangs, Al Barakah).</li>
+                <li>Prepare planogram and shelf display artwork specs as the retailer's merchandising team requires.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Accurate, current product listings and shelf-ready artwork.</div>
@@ -2138,17 +1751,17 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 3: Produce POS &amp; In-Store Materials</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> Ahead of a retail activation or as requested</div>
+            <div class="field"><span class="label">When:</span> Before a retail activation, or when requested.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Design point-of-sale materials (posters, shelf-talkers, standees) for in-store placement, with design ready at least 2 weeks before the due date.</li>
-                <li>Ensure materials match brand guidelines and the retailer's in-store specs.</li>
-                <li>Once the Head of Marketing approves the artwork, send the final print-ready file to the printer. Artwork must be received by the printer at least 2 days before the installation date.</li>
-                <li>Coordinate so printed materials are ready to ship at least 1 week before the due date.</li>
+                <li>Make sure materials follow the brand guidelines and the retailer's in-store specs.</li>
+                <li>Once the Head of Marketing approves the artwork, send the final print-ready file to the printer. The printer must have it at least 2 days before installation.</li>
+                <li>Plan so printed materials are ready to ship at least 1 week before the due date.</li>
                 <li>Confirm in-store installation happens on the due date, with a 3-day grace period.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Ready-to-print POS materials, delivered and installed to the target timeline.</div>
+            <div class="field"><span class="label">Output:</span> Print-ready POS materials, delivered and installed on time.</div>
           </div>
         </div>
 
@@ -2156,7 +1769,7 @@
           <div class="step-header" onclick="toggleStep(this)"><span class="title">Step 4: Support Co-op Advertising &amp; Sampling Events</span><span class="chev">▶</span></div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Digital Marketing Manager</div>
-            <div class="field"><span class="label">When:</span> As co-op campaigns or sampling events are planned</div>
+            <div class="field"><span class="label">When:</span> As co-op campaigns or sampling events are planned.</div>
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Produce assets for joint co-op advertising campaigns with the retailer.</li>
@@ -2175,7 +1788,7 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Share all retailer-facing content and materials with the Head of Marketing for approval before delivery. Target turnaround is 2 days.</li>
-                <li>Revise based on feedback before sending anything to the retailer.</li>
+                <li>Make changes based on feedback before sending anything to the retailer.</li>
               </ol>
             </div>
             <div class="field"><span class="label">Output:</span> Approved materials ready to send to the retailer.</div>
@@ -2190,36 +1803,12 @@
             <div class="field"><span class="label">How:</span>
               <ol class="plain">
                 <li>Deliver approved content/materials to the retailer, or upload directly to their platform.</li>
-                <li>Track outstanding retailer requests and follow up to ensure nothing is missed.</li>
+                <li>Track open retailer requests and follow up so nothing is missed.</li>
               </ol>
             </div>
-            <div class="field"><span class="label">Output:</span> Retailer requests fulfilled on time, with a clear record of what's been delivered.</div>
+            <div class="field"><span class="label">Output:</span> Retailer requests done on time, with a clear record of what was delivered.</div>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s6-exceptions">
-        <h2>Exceptions and Edge Cases</h2>
-        <table class="data">
-          <tr><th>Scenario</th><th>What to Do</th></tr>
-          <tr><td>A retailer requests something outside brand guidelines</td><td>Flag to the Head of Marketing before producing the content.</td></tr>
-          <tr><td>An urgent in-store activation has a tight deadline</td><td>Expedite production and flag the urgency clearly in the approval request.</td></tr>
-          <tr><td>Approval is delayed and artwork won't reach the printer 2 days before installation</td><td>Flag immediately to the Head of Marketing — either expedite the approval or push the installation date. Never send unapproved artwork to the printer.</td></tr>
-          <tr><td>The retailer's online catalog requires access the Digital Marketing Manager doesn't have</td><td>Escalate to the Head of Marketing or the retailer contact to secure the correct access.</td></tr>
-          <tr><td>A retailer request conflicts with an active campaign or promo</td><td>Check with the Head of Marketing before proceeding, to avoid conflicting messaging in-store.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s6-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Design ready</td><td>At least 2 weeks before the due date</td><td>Design completion date vs. due date</td></tr>
-          <tr><td>Artwork sent to printer</td><td>At least 2 days before the installation date (printer must receive it)</td><td>Artwork send date vs. installation date</td></tr>
-          <tr><td>POSM printed &amp; ready to ship</td><td>At least 1 week before the due date</td><td>Print/ship-ready date vs. due date</td></tr>
-          <tr><td>POSM installed in-store</td><td>On the due date, with a 3-day grace period</td><td>Installation date vs. due date (+3 days grace)</td></tr>
-          <tr><td>Approval turnaround time</td><td>2 days</td><td>Time from submission to Head of Marketing approval</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s6-related">
@@ -2261,5 +1850,6 @@
   }
 </script>
 
+<script src="theme.js"></script>
 </body>
 </html>

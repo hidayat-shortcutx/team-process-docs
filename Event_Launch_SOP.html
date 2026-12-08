@@ -250,6 +250,7 @@
     .tl-content { font-size: 15px; }
   }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
@@ -264,26 +265,18 @@
 
     <button class="section-tab active" data-tab="section1" onclick="showTab('section1', this)">Section 1: Registration Events</button>
     <div class="jumplist visible" id="jump-section1">
-      <a href="#s1-purpose">Purpose</a>
       <a href="#s1-scope">Scope &amp; Examples</a>
-      <a href="#s1-raci">RACI Matrix</a>
       <a href="#s1-programme">Content Programme</a>
       <a href="#s1-diagram">Programme Diagram</a>
       <a href="#s1-steps">Detailed Steps</a>
-      <a href="#s1-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s1-metrics">Metrics</a>
     </div>
 
     <button class="section-tab" data-tab="section2" onclick="showTab('section2', this)">Section 2: Walk-in / No Registration</button>
     <div class="jumplist" id="jump-section2">
-      <a href="#s2-purpose">Purpose</a>
       <a href="#s2-scope">Scope &amp; Examples</a>
-      <a href="#s2-raci">RACI Matrix</a>
       <a href="#s2-calendar">7-Day Content Calendar</a>
       <a href="#s2-diagram">Flow Diagram</a>
       <a href="#s2-steps">Detailed Steps</a>
-      <a href="#s2-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s2-metrics">Metrics</a>
     </div>
 
   </nav>
@@ -295,20 +288,13 @@
     ═══════════════════════════════════════════ -->
     <div id="section1" class="tab-content active">
 
-      <div class="card" id="s1-purpose">
-        <span class="track-badge reg-track">Registration Required</span>
-        <h2>Purpose</h2>
-        <p>For events where the audience must register — IRL meetups, brand activations, ticketed sessions — content must begin at least <strong>1.5 to 2 months before the event date</strong>. This lead time exists to drive registrations, build anticipation progressively, and give the team enough runway to produce quality assets without scrambling.</p>
-        <p>The content programme runs in four phases: <strong>Announce → Registration Push → Final Urgency → Event &amp; Post</strong>. Missing the announcement window compresses all four phases and typically results in low registration numbers.</p>
-      </div>
-
       <div class="card" id="s1-scope">
         <h2>Scope &amp; Examples</h2>
         <div class="scope-cols">
           <div>
             <h4>This track applies to</h4>
             <ul class="plain">
-              <li>Events with a defined registration link or sign-up flow</li>
+              <li>Events with a registration link or sign-up form</li>
               <li>IRL brand meetups (e.g. Shortcutx IRL)</li>
               <li>Ticketed brand experiences or activations</li>
               <li>Exclusive community events with limited capacity</li>
@@ -317,77 +303,16 @@
           <div>
             <h4>Not this track</h4>
             <ul class="plain">
-              <li>Walk-in events where anyone can attend without signing up (use Section 2)</li>
-              <li>Trade shows or fairs where the brand has a booth but the event is third-party organised</li>
+              <li>Walk-in events where anyone can come without signing up (use Section 2)</li>
+              <li>Trade shows or fairs where the brand has a booth but someone else runs the event</li>
             </ul>
           </div>
         </div>
       </div>
 
-      <div class="card" id="s1-raci">
-        <h2>RACI Matrix</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr>
-                <th>Step</th>
-                <th>Responsible</th>
-                <th>Accountable</th>
-                <th>Consulted</th>
-                <th>Informed</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Content programme planned</td>
-                <td>Content lead (e.g. Dhora)</td>
-                <td>Hidayat</td>
-                <td>Nick</td>
-                <td>CEO</td>
-              </tr>
-              <tr>
-                <td>Asset creation (video / design)</td>
-                <td>Assigned creator (e.g. Adib)</td>
-                <td>Content lead</td>
-                <td>Hidayat</td>
-                <td>—</td>
-              </tr>
-              <tr>
-                <td>Registration link &amp; landing page live</td>
-                <td>Digital Marketing Manager</td>
-                <td>Hidayat</td>
-                <td>Content lead</td>
-                <td>CEO</td>
-              </tr>
-              <tr>
-                <td>Approval of each phase's content</td>
-                <td>Hidayat</td>
-                <td>Hidayat</td>
-                <td>Content lead</td>
-                <td>CEO</td>
-              </tr>
-              <tr>
-                <td>Live event coverage</td>
-                <td>Content lead</td>
-                <td>Content lead</td>
-                <td>Hidayat</td>
-                <td>—</td>
-              </tr>
-              <tr>
-                <td>Post-event recap &amp; follow-up</td>
-                <td>Content lead</td>
-                <td>Hidayat</td>
-                <td>—</td>
-                <td>CEO</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
       <div class="card" id="s1-programme">
         <h2>Content Programme</h2>
-        <p>The programme opens <strong>6–8 weeks before the event</strong>. Every phase must be planned and assets assigned before the Announce phase goes live.</p>
+        <p>The programme starts <strong>6-8 weeks before the event</strong>. Plan every phase and assign every asset before the Announce phase goes live.</p>
         <div class="timeline">
           <div class="tl-row">
             <div class="tl-day">Week -8 to -7</div>
@@ -418,7 +343,7 @@
             <div class="tl-content"><strong>Post-Event Recap</strong> Highlights reel, key moments, attendee reactions. Tag attendees where possible. Tease the next event if applicable. Close the loop with CEO if any commitments were made publicly.</div>
           </div>
         </div>
-        <p class="note">Minimum lead time is 6 weeks. If the event is confirmed with less than 6 weeks' notice, compress proportionally but never skip the Announce or Urgency phases.</p>
+        <p class="note">The minimum lead time is 6 weeks. If the event is confirmed with less notice, shorten each phase in proportion, but never skip the Announce or Urgency phases.</p>
       </div>
 
       <div class="card" id="s1-diagram">
@@ -485,8 +410,8 @@
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Content lead, with Hidayat's sign-off</div>
             <div class="field"><span class="label">When:</span> 6–8 weeks before the event date</div>
-            <div class="field"><span class="label">How:</span> Build the full content plan — one entry per post/Story across all four phases. Every slot must have a topic, format, owner, and due date. Confirm the registration link is live or has a confirmed go-live date before the Announce phase begins.</div>
-            <div class="field"><span class="label">Output:</span> Approved content programme visible to the whole team. Registration link confirmed live.</div>
+            <div class="field"><span class="label">How:</span> Build the full content plan with one entry per post or Story across all four phases. Every slot needs a topic, format, owner, and due date. Make sure the registration link is live (or has a confirmed go-live date) before the Announce phase starts.</div>
+            <div class="field"><span class="label">Output:</span> An approved content programme that the whole team can see. Registration link confirmed live.</div>
           </div>
         </div>
 
@@ -497,8 +422,8 @@
           </div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Content lead (execution), Hidayat (approval)</div>
-            <div class="field"><span class="label">How:</span> Reveal the event. Posts should answer: What is it? Why should I care? Who is it for? Stories should drive swipe-up to the registration link from day one. Do not hold back the registration link — the goal is to start collecting sign-ups immediately.</div>
-            <div class="field"><span class="label">Output:</span> Registration link live and being driven to. First sign-ups logged.</div>
+            <div class="field"><span class="label">How:</span> Reveal the event. Posts should answer: What is it? Why should I care? Who is it for? Stories should send people to the registration link from day one. Don't hold the link back. The goal is to start collecting sign-ups straight away.</div>
+            <div class="field"><span class="label">Output:</span> Registration link live and being pushed. First sign-ups logged.</div>
           </div>
         </div>
 
@@ -508,9 +433,9 @@
             <span class="chev">&#9654;</span>
           </div>
           <div class="step-body">
-            <div class="field"><span class="label">Who:</span> Content lead (execution), Hidayat (approval per phase)</div>
-            <div class="field"><span class="label">How:</span> Deepen the case for attending — highlights, guest speakers, past event recaps if available, FAQs, logistics detail. Track registration numbers weekly. If sign-ups are below target by Week -2, escalate to Hidayat for additional push (paid boost, direct outreach).</div>
-            <div class="field"><span class="label">Output:</span> Steady registration growth. Logistics content (venue, timing, what to expect) published no later than Week -1.</div>
+            <div class="field"><span class="label">Who:</span> Content lead (does the work), Hidayat (approves each phase)</div>
+            <div class="field"><span class="label">How:</span> Make the case for coming: highlights, guest speakers, recaps of past events if available, FAQs, and logistics. Track registrations weekly. If sign-ups are below target by Week -2, tell Hidayat so we can add a push (paid boost, direct outreach).</div>
+            <div class="field"><span class="label">Output:</span> Registrations keep growing. Logistics content (venue, timing, what to expect) published by Week -1 at the latest.</div>
           </div>
         </div>
 
@@ -521,8 +446,8 @@
           </div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Content lead</div>
-            <div class="field"><span class="label">How:</span> Last-chance messaging. If capacity allows, highlight remaining spots. Countdown Stories. Practical day-of information — venue, arrival time, what to bring. The tone shifts from "why should I come" to "here's everything you need for tomorrow."</div>
-            <div class="field"><span class="label">Output:</span> Registered attendees have all the information they need. Final push to any uncommitted followers.</div>
+            <div class="field"><span class="label">How:</span> Last-chance messages. If there is room, show how many spots are left. Countdown Stories. Practical day-of info: venue, arrival time, what to bring. The tone changes from "why should I come" to "here's everything you need for tomorrow."</div>
+            <div class="field"><span class="label">Output:</span> Registered guests have all the info they need. A final push to anyone still undecided.</div>
           </div>
         </div>
 
@@ -532,9 +457,9 @@
             <span class="chev">&#9654;</span>
           </div>
           <div class="step-body">
-            <div class="field"><span class="label">Who:</span> Content lead (primary), with support from assigned creator</div>
-            <div class="field"><span class="label">How:</span> Continuous IG Stories throughout the day — arrival, setup, crowd moments, activations, product placements. Post 1–2 real-time feed posts. Capture raw footage and photos for Day +1 recap — designate one person responsible for capturing, not just posting.</div>
-            <div class="field"><span class="label">Output:</span> Real-time Stories active throughout. Enough raw content captured for a full post-event recap.</div>
+            <div class="field"><span class="label">Who:</span> Content lead (main), with help from the assigned creator</div>
+            <div class="field"><span class="label">How:</span> Post IG Stories all day: arrival, setup, crowd moments, activations, product displays. Post 1-2 real-time feed posts. Capture raw footage and photos for the Day +1 recap. Name one person whose job is to capture, not just post.</div>
+            <div class="field"><span class="label">Output:</span> Real-time Stories running all day. Enough raw content for a full post-event recap.</div>
           </div>
         </div>
 
@@ -545,73 +470,11 @@
           </div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Content lead</div>
-            <div class="field"><span class="label">How:</span> Highlights reel, key moments, attendee reactions. Tag attendees where possible. If a next event is planned or likely, tease it. Hidayat briefs the CEO on outcomes and attendance numbers within Day +1.</div>
-            <div class="field"><span class="label">Output:</span> Recap post published. CEO briefed. Any follow-up commitments (e.g. "we'll send you X") actioned.</div>
+            <div class="field"><span class="label">How:</span> Highlights reel, key moments, guest reactions. Tag attendees where possible. If another event is planned or likely, tease it. Hidayat tells the CEO the results and attendance numbers by Day +1.</div>
+            <div class="field"><span class="label">Output:</span> Recap post published. CEO briefed. Any follow-ups we promised (e.g. "we'll send you X") done.</div>
           </div>
         </div>
 
-      </div>
-
-      <div class="card" id="s1-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr><th>Scenario</th><th>What to Do</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Event confirmed with less than 6 weeks' notice</td>
-                <td>Compress the Announce and Registration Push phases proportionally. Announce immediately upon confirmation. Flag compressed timeline to CEO upfront. Do not skip the Final Urgency or Post-Event phases.</td>
-              </tr>
-              <tr>
-                <td>Registration numbers well below target by Week -2</td>
-                <td>Escalate to Hidayat. Consider a paid boost on the Announce content, direct personal outreach, or extending the registration window. Do not wait until the week of the event to flag low sign-ups.</td>
-              </tr>
-              <tr>
-                <td>Registration link not ready when Announce is due</td>
-                <td>Do not announce without the registration link. Delay the Announce phase by up to one week. If still not ready, escalate to Hidayat immediately — this is a blocking issue.</td>
-              </tr>
-              <tr>
-                <td>Event cancelled after announcement</td>
-                <td>Hidayat owns the communication to registered attendees and to the public on social. Content lead prepares a draft for Hidayat's review. Do not post any cancellation notice without Hidayat's explicit approval.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="card" id="s1-metrics">
-        <h2>Metrics</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Content programme locked</td>
-                <td>6–8 weeks before event</td>
-                <td>Programme approval timestamp vs. event date</td>
-              </tr>
-              <tr>
-                <td>Registration link live at Announce</td>
-                <td>100% of registration events</td>
-                <td>Link confirmed live before first Announce post</td>
-              </tr>
-              <tr>
-                <td>Post-event recap published</td>
-                <td>Within 48 hours of event</td>
-                <td>Post timestamp vs. event end time</td>
-              </tr>
-              <tr>
-                <td>Live Stories active during event</td>
-                <td>Continuous throughout event hours</td>
-                <td>Story gap check in IG insights</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
       </div>
 
     </div><!-- /section1 -->
@@ -622,13 +485,6 @@
     ═══════════════════════════════════════════ -->
     <div id="section2" class="tab-content">
 
-      <div class="card" id="s2-purpose">
-        <span class="track-badge walkin-track">No Registration Required</span>
-        <h2>Purpose</h2>
-        <p>For events where the audience can walk in without signing up — brand booths at third-party fairs, pop-ups, community festivals — the content window is <strong>7 days leading up to the event, live on the day, and post-event</strong>.</p>
-        <p>Content must be fresh and timely. The goal is to create FOMO among followers who haven't come yet (during the event) and a sense of inclusion for those who did (post-event). There is no registration funnel to drive — the only objectives are awareness, footfall, and community engagement.</p>
-      </div>
-
       <div class="card" id="s2-scope">
         <h2>Scope &amp; Examples</h2>
         <div class="scope-cols">
@@ -637,69 +493,22 @@
             <ul class="plain">
               <li>Third-party fairs and festivals where the brand has a booth (e.g. Celebfest)</li>
               <li>Pop-up activations with open access</li>
-              <li>Community or market events — no sign-up required</li>
+              <li>Community or market events: no sign-up needed</li>
             </ul>
           </div>
           <div>
             <h4>Not this track</h4>
             <ul class="plain">
-              <li>Events where the audience must register or buy a ticket (use Section 1)</li>
+              <li>Events where guests must register or buy a ticket (use Section 1)</li>
               <li>Internal team events or training sessions</li>
             </ul>
           </div>
         </div>
       </div>
 
-      <div class="card" id="s2-raci">
-        <h2>RACI Matrix</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr>
-                <th>Step</th>
-                <th>Responsible</th>
-                <th>Accountable</th>
-                <th>Consulted</th>
-                <th>Informed</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>7-day content plan built</td>
-                <td>Content lead (e.g. Dhora)</td>
-                <td>Hidayat</td>
-                <td>Nick</td>
-                <td>CEO</td>
-              </tr>
-              <tr>
-                <td>Asset creation</td>
-                <td>Assigned creator (e.g. Adib)</td>
-                <td>Content lead</td>
-                <td>Hidayat</td>
-                <td>—</td>
-              </tr>
-              <tr>
-                <td>Live event Stories &amp; posts</td>
-                <td>Content lead</td>
-                <td>Content lead</td>
-                <td>Hidayat</td>
-                <td>—</td>
-              </tr>
-              <tr>
-                <td>Post-event recap</td>
-                <td>Content lead</td>
-                <td>Hidayat</td>
-                <td>—</td>
-                <td>CEO</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
       <div class="card" id="s2-calendar">
         <h2>7-Day Content Calendar</h2>
-        <p>The content plan must be approved <strong>no later than 7 days before the event</strong>. All lead-up assets must be produced and ready before Day -7 ends.</p>
+        <p>The content plan must be approved <strong>at least 7 days before the event</strong>. All lead-up assets must be made and ready before Day -7 ends.</p>
         <div class="timeline">
           <div class="tl-row">
             <div class="tl-day">Day -7</div>
@@ -726,7 +535,7 @@
             <div class="tl-content"><strong>Post-Event Recap</strong> Highlights, best moments, attendee shoutouts. Thank the audience for coming. If there's a next event already, tease it here.</div>
           </div>
         </div>
-        <p class="note">Content must feel fresh and spontaneous — especially on the day. Avoid over-scheduled, stiff content during live coverage. Stories should look like you're actually there.</p>
+        <p class="note">Content must feel fresh and natural, especially on the day. Avoid stiff, over-scheduled content during live coverage. Stories should look like you're really there.</p>
       </div>
 
       <div class="card" id="s2-diagram">
@@ -789,9 +598,9 @@
           </div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Content lead, with Hidayat's sign-off</div>
-            <div class="field"><span class="label">When:</span> No later than 7 days before the event</div>
-            <div class="field"><span class="label">How:</span> Populate the full content plan — lead-up posts, Day-of coverage plan (who posts Stories, who captures), post-event recap brief. All lead-up assets must be produced and approved before Day -7 ends.</div>
-            <div class="field"><span class="label">Output:</span> Approved content plan. Pre-produced lead-up assets ready to schedule.</div>
+            <div class="field"><span class="label">When:</span> At least 7 days before the event</div>
+            <div class="field"><span class="label">How:</span> Fill in the full content plan: lead-up posts, day-of coverage plan (who posts Stories, who captures), and the post-event recap brief. All lead-up assets must be made and approved before Day -7 ends.</div>
+            <div class="field"><span class="label">Output:</span> Approved content plan. Lead-up assets made and ready to schedule.</div>
           </div>
         </div>
 
@@ -802,8 +611,8 @@
           </div>
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Content lead (scheduling), assigned creator (assets)</div>
-            <div class="field"><span class="label">How:</span> Pre-produced posts go out on schedule. Day -1 content should feel personal — someone from the team confirming "we'll be there tomorrow." If possible, shoot Day -1 content fresh rather than relying entirely on pre-produced material.</div>
-            <div class="field"><span class="label">Output:</span> Consistent daily presence in the 6 days before the event.</div>
+            <div class="field"><span class="label">How:</span> Pre-made posts go out on schedule. Day -1 content should feel personal: someone from the team saying "we'll be there tomorrow." If you can, shoot Day -1 content fresh instead of relying only on pre-made material.</div>
+            <div class="field"><span class="label">Output:</span> A steady daily presence in the 6 days before the event.</div>
           </div>
         </div>
 
@@ -813,10 +622,10 @@
             <span class="chev">&#9654;</span>
           </div>
           <div class="step-body">
-            <div class="field"><span class="label">Who:</span> Content lead, with a designated capture person</div>
-            <div class="field"><span class="label">How:</span> IG Stories run continuously — do not go silent for more than 2 hours during event hours. At least 1 feed post during the event itself. One team member focuses on posting Stories in real-time; a second focuses on capturing raw footage for the recap. These are two different jobs on the day.</div>
+            <div class="field"><span class="label">Who:</span> Content lead, with a named capture person</div>
+            <div class="field"><span class="label">How:</span> Keep IG Stories going. Don't go quiet for more than 2 hours during event hours. Post at least 1 feed post during the event. One team member posts Stories in real time and another captures raw footage for the recap. These are two different jobs on the day.</div>
             <div class="field"><span class="label">Output:</span> Active Stories throughout event hours. 1+ feed post. Enough raw content for a full recap.</div>
-            <div class="quote">Stories should look like you're actually there — candid, energetic, real. Overly polished content defeats the purpose of live coverage.</div>
+            <div class="quote">Stories should look like you're really there: candid, energetic, real. Over-polished content defeats the point of live coverage.</div>
           </div>
         </div>
 
@@ -828,69 +637,11 @@
           <div class="step-body">
             <div class="field"><span class="label">Who:</span> Content lead</div>
             <div class="field"><span class="label">When:</span> Published within 48 hours of the event ending</div>
-            <div class="field"><span class="label">How:</span> Curate the best moments. Tag the event organiser and any notable attendees. Thank the community. If any product sold out or had strong interest at the event, note it in the caption — it signals demand and builds brand credibility.</div>
+            <div class="field"><span class="label">How:</span> Pick the best moments. Tag the event organiser and notable guests. Thank the community. If a product sold out or got strong interest at the event, mention it in the caption. It shows demand and builds trust.</div>
             <div class="field"><span class="label">Output:</span> Recap post live within 48 hours.</div>
           </div>
         </div>
 
-      </div>
-
-      <div class="card" id="s2-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr><th>Scenario</th><th>What to Do</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Event confirmed with less than 7 days' notice</td>
-                <td>Compress the lead-up phases. Announce immediately. Prioritise Day -1 teaser and live Day-of coverage. Skip Days -6 to -4 awareness if there isn't time — it's more important that live coverage and the recap are strong.</td>
-              </tr>
-              <tr>
-                <td>No one available to cover the event live</td>
-                <td>Escalate to Hidayat before the event — not on the day. Identify a backup (another team member, even a KOL) before confirming the brand's presence. If no live coverage is possible, reconsider the level of pre-event promotion, since you won't be able to deliver on audience expectations.</td>
-              </tr>
-              <tr>
-                <td>Event is rained out or significantly disrupted</td>
-                <td>Post an honest, brief update in Stories. Don't over-explain. Hidayat approves any public-facing statement about the disruption before posting.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="card" id="s2-metrics">
-        <h2>Metrics</h2>
-        <div style="overflow-x:auto;">
-          <table class="data">
-            <thead>
-              <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Content plan locked</td>
-                <td>7 days before event</td>
-                <td>Plan approval timestamp vs. event date</td>
-              </tr>
-              <tr>
-                <td>Stories active during event</td>
-                <td>No gap longer than 2 hours during event hours</td>
-                <td>IG Story archive review post-event</td>
-              </tr>
-              <tr>
-                <td>Feed post during event</td>
-                <td>Minimum 1 post on the event day</td>
-                <td>Post timestamp</td>
-              </tr>
-              <tr>
-                <td>Recap published</td>
-                <td>Within 48 hours of event end</td>
-                <td>Post timestamp vs. event end time</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
       </div>
 
     </div><!-- /section2 -->
@@ -930,5 +681,6 @@
   }
 </script>
 
+<script src="theme.js"></script>
 </body>
 </html>

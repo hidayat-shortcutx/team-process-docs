@@ -229,11 +229,12 @@
   .badge-dmm  { background: #2563C4; }
   .badge-em   { background: #C97200; }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
 <header class="top">
-  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All roles</a>
+  <a href="index.html" style="display:inline-block; font-size:12.5px; color:#E8D0D0; text-decoration:none; margin-bottom:10px;">&larr; All documents</a>
   <h1>Media Manager — Process Documentation</h1>
   <div class="meta">Owner: Media Manager &nbsp;|&nbsp; Last Updated: 23 July 2026 &nbsp;|&nbsp; Review Cadence: Monthly</div>
 </header>
@@ -242,93 +243,60 @@
   <nav class="side">
     <button class="section-tab active" data-tab="section1" onclick="showTab('section1', this)">Section 1: Paid Media Strategy &amp; Planning</button>
     <div class="jumplist visible" id="jump-section1">
-      <a href="#s1-purpose">Purpose</a>
       <a href="#s1-scope">Scope</a>
-      <a href="#s1-raci">RACI Matrix</a>
-      <a href="#s1-flow">Process Flow</a>
       <a href="#s1-diagram">Process Flow Diagram</a>
       <a href="#s1-steps">Detailed Steps</a>
-      <a href="#s1-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s1-metrics">Metrics</a>
       <a href="#s1-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section2" onclick="showTab('section2', this)">Section 2: Always-On Campaign Management</button>
     <div class="jumplist" id="jump-section2">
-      <a href="#s2-purpose">Purpose</a>
       <a href="#s2-scope">Scope</a>
-      <a href="#s2-raci">RACI Matrix</a>
-      <a href="#s2-flow">Process Flow</a>
       <a href="#s2-diagram">Process Flow Diagram</a>
       <a href="#s2-steps">Detailed Steps</a>
-      <a href="#s2-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s2-metrics">Metrics</a>
       <a href="#s2-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section3" onclick="showTab('section3', this)">Section 3: eCommerce Campaign Management</button>
     <div class="jumplist" id="jump-section3">
-      <a href="#s3-purpose">Purpose</a>
       <a href="#s3-scope">Scope</a>
-      <a href="#s3-raci">RACI Matrix</a>
-      <a href="#s3-flow">Process Flow</a>
       <a href="#s3-diagram">Process Flow Diagram</a>
       <a href="#s3-steps">Detailed Steps</a>
-      <a href="#s3-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s3-metrics">Metrics</a>
       <a href="#s3-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section4" onclick="showTab('section4', this)">Section 4: Budget Management</button>
     <div class="jumplist" id="jump-section4">
-      <a href="#s4-purpose">Purpose</a>
       <a href="#s4-scope">Scope</a>
-      <a href="#s4-raci">RACI Matrix</a>
-      <a href="#s4-flow">Process Flow</a>
       <a href="#s4-diagram">Process Flow Diagram</a>
       <a href="#s4-steps">Detailed Steps</a>
-      <a href="#s4-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s4-metrics">Metrics</a>
       <a href="#s4-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section5" onclick="showTab('section5', this)">Section 5: Performance Reporting</button>
     <div class="jumplist" id="jump-section5">
-      <a href="#s5-purpose">Purpose</a>
       <a href="#s5-scope">Scope</a>
-      <a href="#s5-raci">RACI Matrix</a>
-      <a href="#s5-flow">Process Flow</a>
       <a href="#s5-diagram">Process Flow Diagram</a>
       <a href="#s5-steps">Detailed Steps</a>
-      <a href="#s5-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s5-metrics">Metrics</a>
       <a href="#s5-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section6" onclick="showTab('section6', this)">Section 6: Weekly Creative Performance Sync</button>
     <div class="jumplist" id="jump-section6">
-      <a href="#s6-purpose">Purpose</a>
       <a href="#s6-scope">Scope</a>
-      <a href="#s6-raci">RACI Matrix</a>
-      <a href="#s6-flow">Process Flow</a>
       <a href="#s6-diagram">Process Flow Diagram</a>
       <a href="#s6-steps">Detailed Steps</a>
-      <a href="#s6-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s6-metrics">Metrics</a>
       <a href="#s6-related">Related Documents</a>
     </div>
 
     <button class="section-tab" data-tab="section7" onclick="showTab('section7', this)">Section 7: Weekly Performance Check-In</button>
     <div class="jumplist" id="jump-section7">
-      <a href="#s7-purpose">Purpose</a>
       <a href="#s7-scope">Scope</a>
       <a href="#s7-attendees">Attendees</a>
       <a href="#s7-prep">Pre-Meeting Preparation</a>
       <a href="#s7-snapshot">Data Snapshot Template</a>
       <a href="#s7-agenda">Meeting Agenda</a>
       <a href="#s7-postmtg">Post-Meeting Actions</a>
-      <a href="#s7-exceptions">Exceptions &amp; Edge Cases</a>
-      <a href="#s7-metrics">Metrics</a>
     </div>
   </nav>
 
@@ -337,63 +305,31 @@
     <!-- ================= SECTION 1: PAID MEDIA STRATEGY & PLANNING ================= -->
     <div class="tab-content active" id="section1">
 
-      <div class="card" id="s1-purpose">
-        <h2>Purpose</h2>
-        <p>This process ensures the team's paid media investment is directed intentionally — with a quarterly topline strategy setting channel allocation, funnel mapping, and budget split, supported by a monthly tactical review that tracks performance against targets and adjusts where needed. Unit economics are run against proposed campaign metrics before any plan goes to the Head of Marketing for sign-off, ensuring every campaign is commercially viable before spend begins.</p>
-      </div>
-
       <div class="card" id="s1-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Quarterly topline paid media strategy: channel selection, funnel stage mapping (TOFU / MOFU / BOFU), and budget allocation across Meta, Google, and TikTok</li>
-              <li>Monthly tactical review: performance vs. quarterly targets, channel mix assessment, and pacing adjustments within the approved budget</li>
-              <li>Unit economics analysis per proposed campaign: AOV, CAC, OpEx, pricing, and profitability assessment — completed before the plan is submitted to the Head of Marketing</li>
-              <li>Campaign structure planning: objective, targeting approach, ad formats per channel</li>
-              <li>Quarterly strategy and monthly review presentations to Head of Marketing for sign-off</li>
+              <li>Quarterly paid media plan: which channels to use, what each does at each funnel stage (TOFU / MOFU / BOFU), and how to split the budget across Meta, Google, and TikTok</li>
+              <li>Monthly check: how we did vs. the quarterly targets, whether the channel mix is right, and pacing changes within the approved budget</li>
+              <li>Checking the numbers for each proposed campaign (order value, cost to win a customer, running costs, pricing, profit) before the plan goes to the Head of Marketing</li>
+              <li>Planning each campaign: goal, who to target, and ad formats per channel</li>
+              <li>Presenting the quarterly plan and monthly reviews to the Head of Marketing for sign-off</li>
               <li>Briefing the eCommerce Manager on the approved plan</li>
-              <li>Maintaining an always-on media plan document in Google Drive</li>
+              <li>Keeping an always-on media plan document in Google Drive</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Creative production — owned by the Digital Marketing Manager</li>
-              <li>Organic social media strategy — owned by the Digital Marketing Manager</li>
-              <li>Campaign-specific budget uplifts for eCommerce campaigns (covered in Section 3)</li>
-              <li>Setting overall marketing budget — determined by the Head of Marketing and CEO</li>
+              <li>Creative production: owned by the Digital Marketing Manager</li>
+              <li>Organic social strategy: owned by the Digital Marketing Manager</li>
+              <li>Extra budget for eCommerce campaigns (covered in Section 3)</li>
+              <li>Setting the total marketing budget: decided by the Head of Marketing and CEO</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s1-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Review previous quarter/month performance</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Map channels to funnel stages &amp; draft plan</td><td>Media Manager</td><td>Media Manager</td><td>Digital Marketing Manager</td><td>—</td></tr>
-          <tr><td>3. Run unit economics per proposed campaign</td><td>Media Manager</td><td>Media Manager</td><td>eCommerce Manager (pricing/mechanics)</td><td>—</td></tr>
-          <tr><td>4. Present strategy/monthly review to Head of Marketing</td><td>Media Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Incorporate feedback &amp; finalise plan</td><td>Media Manager</td><td>Media Manager</td><td>Head of Marketing</td><td>—</td></tr>
-          <tr><td>6. Brief eCommerce Manager</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>eCommerce Manager</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s1-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Pull the previous quarter's (or month's) performance data from Google Data Studio — ROAS, CTR, CPM, CPC, and conversion rate per channel.</li>
-          <li>Identify which channels performed above/below target and carry insights into the new plan.</li>
-          <li>Draft the media plan: assign each channel a funnel role (TOFU / MOFU / BOFU), set campaign objectives, and propose budget split. For quarterly plans this is a full topline strategy; for monthly reviews this is a tactical adjustment within the approved quarterly framework.</li>
-          <li>Consult with the Digital Marketing Manager to confirm the plan maps to the creative pipeline and what ad formats and volumes are achievable.</li>
-          <li>Run unit economics for each proposed campaign: model AOV, projected CAC, OpEx, and expected ROAS to confirm the campaign is profitable at the proposed spend level. Consult the eCommerce Manager for current pricing and mechanics. Do not submit the plan to HoM if the unit economics do not support the proposed budget.</li>
-          <li>Present the plan and unit economics summary to the Head of Marketing for review and sign-off. No new spending begins without this approval.</li>
-          <li>Incorporate any feedback, finalise the plan, and publish it to the shared Google Drive folder.</li>
-          <li>Brief the eCommerce Manager on media timing and campaign windows so platform setups are aligned.</li>
-        </ol>
       </div>
 
       <div class="card" id="s1-diagram">
@@ -475,7 +411,7 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <div class="field"><span class="label">When:</span> First week of each new quarter (full strategy); first week of each month (tactical review)</div>
+              <div class="field"><span class="label">When:</span> First week of each quarter (full plan). First week of each month (monthly check).</div>
               <p>Open Google Data Studio and pull ROAS, CTR, CPM, CPC, and conversion rate for the prior period, broken down by channel (Meta, Google, TikTok) and campaign type (TOFU, MOFU, BOFU). Note which channels and ad formats outperformed or underperformed targets. For monthly reviews, assess performance against the quarterly targets set in the approved plan and identify any pacing issues or channel adjustments needed within the existing budget.</p>
             </div>
           </div>
@@ -490,13 +426,13 @@
               <div class="field"><span class="label">Consult:</span> <span class="badge badge-dmm">Digital Marketing Manager</span></div>
               <p>For quarterly plans, draft the full topline strategy covering:</p>
               <ul class="plain">
-                <li><strong>Channel allocation</strong> — which percentage of budget goes to Meta, Google, TikTok</li>
-                <li><strong>Funnel mapping</strong> — which channel and ad format serves TOFU (awareness), MOFU (consideration), BOFU (conversion)</li>
-                <li><strong>Campaign objectives</strong> — reach, traffic, conversion, retargeting — per channel</li>
-                <li><strong>Ad formats</strong> — video, carousel, static, search, performance max, etc.</li>
-                <li><strong>Targeting approach</strong> — audiences, lookalikes, remarketing lists</li>
+                <li><strong>Channel split</strong>: what % of budget goes to Meta, Google, and TikTok</li>
+                <li><strong>Funnel stages</strong>: which channel and ad format serves TOFU (awareness), MOFU (consideration), and BOFU (conversion)</li>
+                <li><strong>Campaign goals</strong>: reach, traffic, sales, or retargeting, for each channel</li>
+                <li><strong>Ad formats</strong>: video, carousel, static, search, performance max, etc.</li>
+                <li><strong>Targeting</strong>: audiences, lookalikes, remarketing lists</li>
               </ul>
-              <p>For monthly reviews, document proposed tactical adjustments: channel reallocation, budget pacing changes, or new campaign types within the approved quarterly framework. Consult with the Digital Marketing Manager to confirm the creative pipeline supports the planned mix.</p>
+              <p>For monthly reviews, write down suggested changes: moving budget between channels, pacing changes, or new campaign types within the approved quarterly plan. Check with the Digital Marketing Manager that the creative can support the plan.</p>
             </div>
           </div>
 
@@ -508,15 +444,15 @@
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
               <div class="field"><span class="label">Consult:</span> <span class="badge badge-em">eCommerce Manager</span> (pricing &amp; campaign mechanics)</div>
-              <p>Before submitting any plan to the Head of Marketing, run unit economics for each proposed campaign to confirm it is commercially viable. The analysis must cover:</p>
+              <p>Before sending any plan to the Head of Marketing, check the numbers for each campaign to make sure it makes money. Cover:</p>
               <ul class="plain">
-                <li><strong>AOV (Average Order Value)</strong> — expected average order value based on the campaign's product mix, bundle, or voucher mechanics</li>
-                <li><strong>CAC (Customer Acquisition Cost)</strong> — projected cost to acquire one customer at the proposed budget and conversion rate targets</li>
-                <li><strong>OpEx</strong> — relevant operating costs that affect the margin available per order (fulfilment, platform fees, etc.)</li>
-                <li><strong>Pricing &amp; profitability</strong> — confirm that after CAC and OpEx, the campaign generates an acceptable margin; flag if not</li>
-                <li><strong>ROAS target</strong> — back-calculate the minimum ROAS required for the campaign to break even, and confirm the proposed budget is achievable at that threshold</li>
+                <li><strong>AOV (Average Order Value)</strong>: the average order size we expect, based on the product mix, bundle, or voucher</li>
+                <li><strong>CAC (Customer Acquisition Cost)</strong>: the expected cost to win one customer at the proposed budget and conversion targets</li>
+                <li><strong>OpEx</strong>: running costs that affect profit per order (fulfilment, platform fees, etc.)</li>
+                <li><strong>Pricing &amp; profit</strong>: after CAC and OpEx, is the margin acceptable? Flag it if not</li>
+                <li><strong>ROAS target</strong>: work out the lowest ROAS needed to break even, and check the budget can reach it</li>
               </ul>
-              <p>Consult the eCommerce Manager for the current pricing, voucher mechanics, and bundle details for each campaign being modelled. Do not submit the plan to the Head of Marketing if the unit economics show the campaign is loss-making at the proposed spend level — either revise the budget, mechanics, or escalate to HoM with a clear explanation of the trade-off.</p>
+              <p>Ask the eCommerce Manager for current pricing, voucher, and bundle details for each campaign. Don't send the plan to the Head of Marketing if the campaign loses money at the proposed spend. Change the budget or mechanics, or explain the trade-off to the Head of Marketing.</p>
             </div>
           </div>
 
@@ -528,8 +464,8 @@
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
               <div class="field"><span class="label">Accountable:</span> <span class="badge badge-hom">Head of Marketing</span></div>
-              <p>Schedule a review with the Head of Marketing. Present the plan with performance context, channel rationale, proposed budget split, and the unit economics summary for each campaign. Capture any changes or directives from the HoM.</p>
-              <div class="quote">No new spending or material reallocation begins until this approval is given. If the meeting is delayed, the existing plan continues at maintenance level until the new plan is signed off.</div>
+              <p>Book a review with the Head of Marketing. Present the plan with past performance, why each channel, the budget split, and the numbers for each campaign. Note any changes or instructions from the Head of Marketing.</p>
+              <div class="quote">No new spending or big budget shifts start until this is approved. If the meeting is delayed, the current plan keeps running at a basic level until the new plan is signed off.</div>
             </div>
           </div>
 
@@ -540,34 +476,11 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <p>Incorporate HoM feedback, finalise the media plan document, and upload it to the shared Google Drive folder. Brief the eCommerce Manager specifically on media timing around campaign windows (6.6, 9.9, 11.11, 12.12, seasonal events) so platform setups and paid amplification are coordinated.</p>
+              <p>Make the Head of Marketing's changes, finalise the media plan document, and upload it to the shared Google Drive folder. Brief the eCommerce Manager on media timing around campaign dates (6.6, 9.9, 11.11, 12.12, seasonal events) so platform setup and paid ads are lined up.</p>
             </div>
           </div>
 
         </div>
-      </div>
-
-      <div class="card" id="s1-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Situation</th><th>Action</th></tr>
-          <tr><td>HoM is unavailable for the quarterly strategy review or monthly review</td><td>Continue with the current approved plan at maintenance spend. Do not reallocate budget or start new campaign types without sign-off. Reschedule within 2 weeks for quarterly; within 1 week for monthly.</td></tr>
-          <tr><td>Unit economics show a proposed campaign is loss-making</td><td>Do not submit to HoM as-is. Revise the budget or mechanics first, or escalate to HoM with the full unit economics breakdown and a clear explanation of the trade-off and proposed options.</td></tr>
-          <tr><td>A new channel (e.g. Pinterest, YouTube) is proposed mid-quarter</td><td>Escalate to HoM for approval before any test budget is allocated. Document the rationale, present as a mini-strategy brief, and include unit economics for the proposed test.</td></tr>
-          <tr><td>Creative pipeline is delayed and cannot support the planned channel mix</td><td>Flag to HoM and DMM immediately. Temporarily shift budget to channels where existing creative is available, and update the media plan.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s1-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Quarterly topline media plan submitted and approved</td><td>Before first day of new quarter's spending</td><td>Approval date vs. quarter start date</td></tr>
-          <tr><td>Monthly tactical review submitted and approved</td><td>By end of first week of each month</td><td>Submission date vs. month start date</td></tr>
-          <tr><td>Unit economics completed per proposed campaign</td><td>100% of campaigns presented to HoM must have a unit economics summary</td><td>Check plan submission — economics summary included yes/no</td></tr>
-          <tr><td>Stakeholders briefed</td><td>Within 3 days of HoM sign-off</td><td>Date of briefing vs. sign-off date</td></tr>
-          <tr><td>Plan documented in Google Drive</td><td>Published same day as approval</td><td>File creation/update timestamp</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s1-related">
@@ -586,60 +499,30 @@
     <!-- ================= SECTION 2: ALWAYS-ON CAMPAIGN MANAGEMENT ================= -->
     <div class="tab-content" id="section2">
 
-      <div class="card" id="s2-purpose">
-        <h2>Purpose</h2>
-        <p>This process ensures always-on paid campaigns across Meta, Google, and TikTok run continuously, are set up correctly, are refreshed with approved creative before fatigue sets in, and are monitored daily so performance issues are caught and acted on quickly.</p>
-      </div>
-
       <div class="card" id="s2-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Receiving approved creative assets from the Digital Marketing Manager via Google Shared Drive</li>
-              <li>Uploading and configuring ad sets on Meta Ads Manager, Google Ads, and TikTok Ads Manager</li>
-              <li>Setting targeting parameters, bid strategies, and daily/lifetime budgets</li>
-              <li>Daily monitoring of CTR, ROAS, CPM, CPC, frequency, and conversion rate</li>
-              <li>Flagging creative fatigue to the Digital Marketing Manager when performance signals indicate a refresh is needed</li>
-              <li>Optimising bids, budgets, and targeting within the approved media plan</li>
+              <li>Getting approved creative from the Digital Marketing Manager through the Google Shared Drive</li>
+              <li>Uploading and setting up ad sets in Meta Ads Manager, Google Ads, and TikTok Ads Manager</li>
+              <li>Setting targeting, bidding, and daily or total budgets</li>
+              <li>Daily checks of CTR, ROAS, CPM, CPC, frequency, and conversion rate</li>
+              <li>Telling the Digital Marketing Manager when creative looks tired and needs a refresh</li>
+              <li>Improving bids, budgets, and targeting within the approved media plan</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Creating ad creative — owned by the Digital Marketing Manager</li>
-              <li>Content calendar and organic post scheduling — owned by the Digital Marketing Manager</li>
-              <li>Setting the overall campaign budget — set at strategy stage (Section 1) or via HoM approval for changes (Section 4)</li>
-              <li>Campaign-specific eCommerce campaign pushes (6.6, 9.9, etc.) — covered in Section 3</li>
+              <li>Making ad creative: owned by the Digital Marketing Manager</li>
+              <li>Content calendar and organic post scheduling: owned by the Digital Marketing Manager</li>
+              <li>Setting the total campaign budget: set in the plan (Section 1), or changed with Head of Marketing approval (Section 4)</li>
+              <li>eCommerce campaign pushes (6.6, 9.9, etc.): covered in Section 3</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s2-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Receive creative assets from DMM</td><td>Media Manager</td><td>Media Manager</td><td>Digital Marketing Manager</td><td>—</td></tr>
-          <tr><td>2. Upload &amp; configure on platforms</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>3. Set targeting &amp; bidding</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Daily performance monitoring</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Flag creative fatigue &amp; request refresh</td><td>Media Manager</td><td>Digital Marketing Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>6. Optimise bids &amp; targeting</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s2-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Digital Marketing Manager uploads approved creative to the Google Shared Drive folder and notifies the Media Manager.</li>
-          <li>Media Manager downloads assets, checks specs (dimensions, file size, copy length) against each platform's requirements, and flags any issues to the DMM before uploading.</li>
-          <li>Upload creative to Meta Ads Manager, Google Ads, and/or TikTok Ads Manager. Set campaign objective, targeting, ad set budget, bid strategy, and scheduling.</li>
-          <li>Once live, monitor daily — pull CTR, ROAS, CPM, CPC, frequency, and conversion rate from each platform.</li>
-          <li>If any creative shows a consistent decline in CTR or frequency above 3 over two consecutive weeks, flag it in the weekly performance sync with the eCommerce Managers and Head of Marketing (see Section 6). The eCommerce Manager then briefs the DMM on the refresh required.</li>
-          <li>Optimise active campaigns continuously: adjust bids, refine targeting, pause underperforming ad sets, and reallocate budget within the approved plan.</li>
-        </ol>
       </div>
 
       <div class="card" id="s2-diagram">
@@ -725,7 +608,7 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Handoff from:</span> <span class="badge badge-dmm">Digital Marketing Manager</span></div>
-              <p>The DMM places final approved creative into the designated Google Shared Drive folder and notifies the Media Manager (via ClickUp or agreed channel). The MM must not upload any creative that has not been approved through the DMM's own sign-off process.</p>
+              <p>The Digital Marketing Manager puts final approved creative in the Google Shared Drive folder and tells the Media Manager (in ClickUp or the agreed channel). The Media Manager must not upload any creative that hasn't been approved.</p>
             </div>
           </div>
 
@@ -736,7 +619,7 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <p>Before uploading to any platform, verify that each asset meets platform spec requirements — image dimensions, video length, file size, aspect ratio, and text overlay limits. If an asset fails a spec check, return it to the DMM with a clear note on what needs to be fixed. Do not upload non-compliant assets.</p>
+              <p>Before uploading, check each asset meets the platform specs: image size, video length, file size, aspect ratio, and text limits. If an asset fails, send it back to the Digital Marketing Manager with a note on what to fix. Don't upload assets that fail.</p>
             </div>
           </div>
 
@@ -747,13 +630,13 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <p>Upload the creative to each applicable platform (Meta Ads Manager, Google Ads, TikTok Ads Manager). For each campaign, configure:</p>
+              <p>Upload the creative to each platform (Meta Ads Manager, Google Ads, TikTok Ads Manager). For each campaign, set up:</p>
               <ul class="plain">
-                <li><strong>Campaign objective</strong> — aligned to funnel stage in the approved media plan</li>
-                <li><strong>Targeting</strong> — audience segments, lookalikes, or remarketing lists as per the plan</li>
-                <li><strong>Bid strategy</strong> — lowest cost, target CPA, or ROAS-based as appropriate</li>
-                <li><strong>Daily/lifetime budget</strong> — within the approved allocation</li>
-                <li><strong>Scheduling</strong> — start date, end date (or ongoing for always-on)</li>
+                <li><strong>Campaign goal</strong>: matches the funnel stage in the approved media plan</li>
+                <li><strong>Targeting</strong>: audiences, lookalikes, or remarketing lists as per the plan</li>
+                <li><strong>Bidding</strong>: lowest cost, target CPA, or ROAS-based, as fits</li>
+                <li><strong>Daily/total budget</strong>: within the approved amount</li>
+                <li><strong>Schedule</strong>: start date and end date (or ongoing for always-on)</li>
               </ul>
             </div>
           </div>
@@ -766,7 +649,7 @@
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
               <div class="field"><span class="label">Frequency:</span> Every business day</div>
-              <p>Pull daily metrics from each platform for all active campaigns: CTR, ROAS, CPM, CPC, frequency, and conversion rate. Log results in the tracking sheet or Google Data Studio. Any metric that moves 20% or more from the rolling weekly average should be flagged for investigation that same day.</p>
+              <p>Pull daily numbers from each platform for all live campaigns: CTR, ROAS, CPM, CPC, frequency, and conversion rate. Log them in the tracking sheet or Google Data Studio. If any number moves 20% or more from the weekly average, look into it the same day.</p>
             </div>
           </div>
 
@@ -777,39 +660,18 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <p>Based on daily monitoring, optimise continuously. Allowable optimisations within the approved plan (no HoM approval needed):</p>
+              <p>Based on the daily numbers, keep improving. These changes are allowed within the approved plan (no Head of Marketing approval needed):</p>
               <ul class="plain">
                 <li>Adjusting bids within the same campaign</li>
                 <li>Pausing underperforming ad sets</li>
-                <li>Shifting budget between ad sets within the same campaign</li>
-                <li>Refining audience targeting within the approved strategy</li>
+                <li>Moving budget between ad sets in the same campaign</li>
+                <li>Fine-tuning audience targeting within the approved plan</li>
               </ul>
-              <p>Any change to total campaign budget or channel allocation requires HoM approval first — see Section 4: Budget Management.</p>
+              <p>Any change to the total campaign budget or channel split needs Head of Marketing approval first. See Section 4: Budget Management.</p>
             </div>
           </div>
 
         </div>
-      </div>
-
-      <div class="card" id="s2-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Situation</th><th>Action</th></tr>
-          <tr><td>Platform rejects an ad (policy violation)</td><td>Do not try to rework the creative yourself. Return the rejected creative to the DMM with the platform's rejection reason. Pause the ad slot until a compliant version is provided.</td></tr>
-          <tr><td>Creative is delayed and campaigns have no fresh assets</td><td>Flag to HoM and DMM. Keep existing creative running if still within acceptable frequency. If frequency is already high, reduce budget on that ad set and escalate to HoM.</td></tr>
-          <tr><td>Platform algorithm change causes sudden performance drop</td><td>Document the change, flag to HoM and BM with context, and propose a bid/targeting adjustment. Do not reallocate budget across channels without HoM approval.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s2-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>ROAS (Return on Ad Spend)</td><td>Per channel target set in quarterly media plan</td><td>Platform reporting / Google Data Studio</td></tr>
-          <tr><td>CTR (Click-Through Rate)</td><td>Baseline established per channel; flag if drops &gt;20% week-on-week</td><td>Platform reporting</td></tr>
-          <tr><td>Ad Frequency</td><td>≤3 per week per audience segment</td><td>Meta / TikTok platform reports</td></tr>
-          <tr><td>Time to launch after creative received</td><td>Within 2 business days of receiving approved assets from DMM</td><td>Drive upload date vs. platform go-live date</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s2-related">
@@ -828,60 +690,30 @@
     <!-- ================= SECTION 3: ECOMMERCE CAMPAIGN MANAGEMENT ================= -->
     <div class="tab-content" id="section3">
 
-      <div class="card" id="s3-purpose">
-        <h2>Purpose</h2>
-        <p>This process covers the Media Manager's role in paid media amplification during eCommerce campaign windows — 6.6, 9.9, 11.11, 12.12, Raya, CNY, and any other campaign period designated by the brand calendar. The goal is to coordinate paid amplification with the eCommerce Manager's platform mechanics, so spend, targeting, and timing are fully aligned before each campaign goes live.</p>
-      </div>
-
       <div class="card" id="s3-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Campaign brief intake from Head of Marketing ahead of each eCommerce campaign window</li>
-              <li>Coordinating with eCommerce Manager on campaign mechanics (vouchers, bundle pricing, landing URLs) before setting up ads</li>
-              <li>Setting up campaign-specific paid ad campaigns on Meta, Google, and TikTok</li>
-              <li>Proposing and obtaining HoM approval for campaign budget uplift</li>
-              <li>Heightened daily monitoring during the live campaign window</li>
-              <li>Contributing paid media results to the post-campaign report</li>
+              <li>Getting the campaign brief from the Head of Marketing before each eCommerce campaign</li>
+              <li>Checking campaign details (vouchers, bundle prices, landing page links) with the eCommerce Manager before setting up ads</li>
+              <li>Setting up campaign-specific paid ads on Meta, Google, and TikTok</li>
+              <li>Proposing extra campaign budget and getting Head of Marketing approval</li>
+              <li>Checking more often each day while the campaign is live</li>
+              <li>Adding paid media results to the post-campaign report</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Platform mechanics setup — Shopify, Shopee, Lazada configurations owned by eCommerce Manager</li>
-              <li>Pricing and voucher creation — owned by eCommerce Manager</li>
-              <li>Campaign creative production — owned by Digital Marketing Manager</li>
-              <li>Post-campaign report compilation — owned by Head of Marketing (MM provides paid media data)</li>
+              <li>Setting up platforms (Shopify, Shopee, Lazada): owned by the eCommerce Manager</li>
+              <li>Pricing and vouchers: owned by the eCommerce Manager</li>
+              <li>Campaign creative: owned by the Digital Marketing Manager</li>
+              <li>Post-campaign report: owned by the Head of Marketing (the Media Manager provides the paid media data)</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s3-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Receive campaign brief from HoM</td><td>Media Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Align mechanics with eCommerce Manager</td><td>Media Manager</td><td>Media Manager</td><td>eCommerce Manager</td><td>—</td></tr>
-          <tr><td>3. Request budget uplift approval from HoM</td><td>Media Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Set up campaign-specific paid ads</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>eCommerce Manager</td></tr>
-          <tr><td>5. Heightened monitoring during live window</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>6. Submit paid media results for post-campaign report</td><td>Media Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s3-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Receive campaign brief from Head of Marketing — at least 3 weeks before campaign launch date. Brief must include: campaign name, key dates, target audience, and campaign objective.</li>
-          <li>Meet with eCommerce Manager to confirm platform mechanics: landing URLs, voucher codes, bundle pricing, and platform-specific promotions. Do not set up ads until landing URLs and mechanics are confirmed.</li>
-          <li>Propose campaign budget uplift to Head of Marketing (via ClickUp or agreed channel). No campaign-specific budget increase may be executed without explicit HoM approval.</li>
-          <li>Once budget is approved and creative is received from DMM, set up campaign-specific paid campaigns on applicable platforms with campaign-specific targeting and messaging.</li>
-          <li>During the live campaign window: monitor daily (morning and afternoon check-in). Reallocate budget in real time to best-performing channels, within approved total.</li>
-          <li>Within 2 days of campaign end, compile paid media performance data (ROAS, spend, CTR, conversions, CPA) and submit to the Head of Marketing.</li>
-        </ol>
       </div>
 
       <div class="card" id="s3-diagram">
@@ -959,7 +791,7 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">From:</span> <span class="badge badge-hom">Head of Marketing</span></div>
-              <p>The Head of Marketing issues the campaign brief at least 3 weeks before the campaign launch date. The brief must include: campaign name and dates, key promotion mechanic, target audiences, campaign objective, and which platforms to activate. If any of these are missing, return the brief with a request to complete it before proceeding.</p>
+              <p>The Head of Marketing sends the campaign brief at least 3 weeks before launch. It must include: campaign name and dates, main promo, target audiences, campaign goal, and which platforms to use. If anything is missing, send it back and ask for it before going further.</p>
             </div>
           </div>
 
@@ -970,7 +802,7 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Coordinate with:</span> <span class="badge badge-em">eCommerce Manager</span></div>
-              <p>Before building any ad campaign, confirm with the eCommerce Manager: the exact landing page URLs, voucher codes or bundle mechanics that will appear in ads, and the platform go-live schedule. Ads must not go live before the mechanics are confirmed live on the platform — a mismatch between the ad and the landing page will waste budget and damage conversion rates.</p>
+              <p>Before building any ad campaign, confirm with the eCommerce Manager: the exact landing page links, the voucher codes or bundle details shown in ads, and the platform go-live schedule. Ads must not go live before the offer is live on the platform. A mismatch wastes budget and hurts sales.</p>
             </div>
           </div>
 
@@ -981,7 +813,7 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Approval from:</span> <span class="badge badge-hom">Head of Marketing</span></div>
-              <div class="quote">No campaign budget increase may be executed without explicit approval from the Head of Marketing. Submit the request with the campaign name, proposed uplift amount, and rationale. Wait for written approval before executing any spend changes.</div>
+              <div class="quote">No campaign budget increase can be done without clear approval from the Head of Marketing. Send the request with the campaign name, the extra amount, and why. Wait for written approval before changing any spend.</div>
             </div>
           </div>
 
@@ -1003,7 +835,7 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <p>During the campaign live window, check performance in the morning (before 9:30am) and afternoon (around 3pm) every day. Identify best-performing channels and ad sets. Shift budget in real time to maximise ROAS, within the approved total. Flag any critical performance anomalies to the Head of Marketing the same day.</p>
+              <p>While the campaign is live, check performance every morning (before 9:30am) and afternoon (around 3pm). Find the best channels and ad sets. Move budget quickly to get the best ROAS, within the approved total. Flag any serious problem to the Head of Marketing the same day.</p>
             </div>
           </div>
 
@@ -1014,31 +846,11 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Handoff to:</span> <span class="badge badge-hom">Head of Marketing</span></div>
-              <p>Within 2 days of the campaign end date, compile paid media performance data and submit to the Head of Marketing: total spend, ROAS per channel, CTR, conversion rate, CPA, and top-performing creatives.</p>
+              <p>Within 2 days of the campaign ending, put together the paid media results and send them to the Head of Marketing: total spend, ROAS per channel, CTR, conversion rate, CPA, and top creatives.</p>
             </div>
           </div>
 
         </div>
-      </div>
-
-      <div class="card" id="s3-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Situation</th><th>Action</th></tr>
-          <tr><td>eCommerce Manager's platform setup is delayed — mechanics not confirmed before ad go-live date</td><td>Do not launch ads until mechanics are confirmed. Alert HoM immediately. Push launch date if needed; do not activate campaigns pointing to broken or unready landing pages.</td></tr>
-          <tr><td>HoM is unavailable to approve budget uplift before campaign window</td><td>Run campaign at existing always-on budget. Do not exceed approved amounts. Escalate urgency via alternative contact method and document the constraint.</td></tr>
-          <tr><td>Campaign creative is not delivered by DMM in time for platform setup</td><td>Flag to HoM with enough lead time (at least 5 days before launch). Consult with DMM on whether an existing compliant creative can be used as a temporary placeholder — but only with HoM sign-off.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s3-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Campaign ROAS</td><td>Target set per campaign in brief; minimum 2× always-on baseline</td><td>Platform reporting, Google Data Studio</td></tr>
-          <tr><td>Campaign setup completed before launch date</td><td>All ads configured at least 24 hours before campaign window opens</td><td>Campaign setup date vs. launch date</td></tr>
-          <tr><td>Post-campaign data submitted to Head of Marketing</td><td>Within 2 days of campaign end</td><td>Submission date vs. campaign end date</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s3-related">
@@ -1057,58 +869,29 @@
     <!-- ================= SECTION 4: BUDGET MANAGEMENT ================= -->
     <div class="tab-content" id="section4">
 
-      <div class="card" id="s4-purpose">
-        <h2>Purpose</h2>
-        <p>This process ensures all paid media budgets are tracked daily, spending stays within plan, ROAS targets are monitored and flagged, and any budget change — increase or decrease, across any channel — goes through the Head of Marketing for approval before it is executed.</p>
-      </div>
-
       <div class="card" id="s4-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Daily spend tracking against the approved media plan</li>
+              <li>Tracking spend every day against the approved media plan</li>
               <li>ROAS monitoring per channel and campaign</li>
-              <li>Flagging overspend, underspend, and ROAS anomalies to the Head of Marketing</li>
-              <li>Submitting budget change requests to HoM for approval before execution</li>
-              <li>Documenting all approved budget changes with date, amount, rationale, and HoM sign-off</li>
+              <li>Flagging overspend, underspend, and unusual ROAS to the Head of Marketing</li>
+              <li>Sending budget change requests to the Head of Marketing for approval before making them</li>
+              <li>Recording every approved budget change with date, amount, reason, and Head of Marketing sign-off</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Approving budget changes — this authority rests with the Head of Marketing</li>
-              <li>Setting the initial media budget — set at the quarterly strategy stage (Section 1)</li>
-              <li>Paying media invoices — handled outside the Media Manager's scope</li>
+              <li>Approving budget changes: this is the Head of Marketing's call</li>
+              <li>Setting the starting media budget: done in the quarterly plan (Section 1)</li>
+              <li>Paying media invoices: handled outside the Media Manager's work</li>
               <li>Reporting on non-paid channels (email, organic, SEO)</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s4-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Daily spend tracking</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Flag ROAS anomaly or overspend</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>3. Submit budget change request</td><td>Media Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-          <tr><td>4. Execute approved budget change</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>5. Document change in budget log</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s4-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Each business day, pull actual spend per channel from each platform and compare to the daily pacing target (monthly budget ÷ number of days in month).</li>
-          <li>If actual spend deviates from the pacing target by more than 15%, investigate the cause (algorithm, audience exhaustion, creative issue).</li>
-          <li>If ROAS falls below the channel target for 3 consecutive days, flag to the Head of Marketing with a brief summary of the cause and proposed action.</li>
-          <li>If a budget change is needed (up or down), submit a change request to the Head of Marketing with: channel, current budget, proposed budget, reason, and expected impact.</li>
-          <li>Wait for explicit HoM approval before executing any change. No exceptions.</li>
-          <li>Once approved, execute the change on the platform and log it in the budget change log: date, channel, change amount, reason, approved by.</li>
-        </ol>
       </div>
 
       <div class="card" id="s4-diagram">
@@ -1184,7 +967,7 @@
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
               <div class="field"><span class="label">Frequency:</span> Every business day, before 10am</div>
-              <p>Pull actual spend for the previous day from each platform. Compare to the daily pacing target (monthly approved budget ÷ days in month). Record in the budget tracking sheet. Any deviation greater than 15% from pacing triggers Step 2.</p>
+              <p>Pull yesterday's actual spend from each platform. Compare it to the daily pacing target (monthly approved budget ÷ days in the month). Record it in the budget tracking sheet. If spend is more than 15% off the target, go to Step 2.</p>
             </div>
           </div>
 
@@ -1195,11 +978,11 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <p>Track ROAS daily per channel. If ROAS drops below the channel target for 3 consecutive days, flag to the Head of Marketing with:</p>
+              <p>Track ROAS daily for each channel. If ROAS is below the channel target for 3 days in a row, tell the Head of Marketing, with:</p>
               <ul class="plain">
                 <li>The affected channel and campaign</li>
                 <li>Current ROAS vs. target</li>
-                <li>Likely cause (creative fatigue, audience exhaustion, competitor activity, platform issue)</li>
+                <li>Likely cause (tired creative, audience used up, competitor activity, platform issue)</li>
                 <li>Proposed action</li>
               </ul>
             </div>
@@ -1212,8 +995,8 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Approval from:</span> <span class="badge badge-hom">Head of Marketing</span></div>
-              <div class="quote">Every budget change — regardless of direction or amount — requires Head of Marketing approval before the Media Manager executes it on any platform. This applies to shifts between channels, total budget increases, and budget reductions.</div>
-              <p>Submit the request with: channel, current approved budget, proposed new budget, expected impact on ROAS and delivery, and a brief rationale.</p>
+              <div class="quote">Every budget change, up or down and of any size, needs Head of Marketing approval before the Media Manager makes it on any platform. This includes moving budget between channels, total budget increases, and cuts.</div>
+              <p>Send the request with: channel, current approved budget, proposed new budget, expected effect on ROAS and delivery, and a short reason.</p>
             </div>
           </div>
 
@@ -1224,32 +1007,11 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <p>Once HoM approval is received (in writing), update the campaign budget on the relevant platform. Immediately log the change in the budget change log: date of change, channel, previous budget, new budget, reason, and name of approver. This log is reviewed monthly as part of the performance reporting cycle.</p>
+              <p>Once the Head of Marketing approves in writing, update the budget on the platform. Log it straight away in the budget change log: date, channel, old budget, new budget, reason, and who approved it. The log is reviewed monthly with the performance report.</p>
             </div>
           </div>
 
         </div>
-      </div>
-
-      <div class="card" id="s4-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Situation</th><th>Action</th></tr>
-          <tr><td>Platform overbills (actual spend exceeds budget setting due to platform error)</td><td>Document the overbilling with screenshots, flag to HoM, and raise a dispute with the platform. Do not adjust future budgets to compensate without HoM approval.</td></tr>
-          <tr><td>ROAS falls critically below target during a live campaign and HoM is unreachable</td><td>Pause the worst-performing ad sets (not the entire campaign) to stop bleed. Document the action taken and present to HoM for retrospective review as soon as they are available.</td></tr>
-          <tr><td>Budget runs out before the end of the month</td><td>Flag to HoM immediately. Do not top up without approval.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s4-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Spend pacing accuracy</td><td>Actual spend within ±15% of daily pacing target</td><td>Daily spend log vs. pacing target</td></tr>
-          <tr><td>ROAS per channel</td><td>Per channel target from quarterly media plan</td><td>Platform reporting / Data Studio</td></tr>
-          <tr><td>Budget change requests approved before execution</td><td>100% — zero unauthorised changes</td><td>Budget change log audit</td></tr>
-          <tr><td>Budget change log up to date</td><td>Updated within 24 hours of each change</td><td>Log timestamp vs. platform change date</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s4-related">
@@ -1268,56 +1030,29 @@
     <!-- ================= SECTION 5: PERFORMANCE REPORTING ================= -->
     <div class="tab-content" id="section5">
 
-      <div class="card" id="s5-purpose">
-        <h2>Purpose</h2>
-        <p>This process ensures paid media performance is visible, consistent, and actionable across the team. The Media Manager owns the Google Data Studio dashboard, delivers a weekly performance report to the Head of Marketing, and compiles paid media data after each campaign window.</p>
-      </div>
-
       <div class="card" id="s5-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Maintaining the Google Data Studio dashboard — all paid channels, updated weekly</li>
-              <li>Connecting Google Analytics to the dashboard for conversion and audience data</li>
+              <li>Keeping the Google Data Studio dashboard up to date: all paid channels, updated weekly</li>
+              <li>Connecting Google Analytics to the dashboard for sales and audience data</li>
               <li>Weekly performance report: ROAS, CTR, CPM, CPC, and conversion rate per channel</li>
-              <li>Post-campaign paid media data submitted to the Head of Marketing</li>
-              <li>Trend analysis: identifying what is improving, declining, or anomalous across weeks</li>
+              <li>Sending post-campaign paid media data to the Head of Marketing</li>
+              <li>Spotting trends: what is getting better, worse, or odd from week to week</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Business-level P&amp;L reporting — not the Media Manager's responsibility</li>
-              <li>Email campaign performance reporting — owned by Digital Marketing Manager</li>
-              <li>Organic social media reporting — owned by Digital Marketing Manager</li>
-              <li>Compiling the full post-campaign report — owned by Head of Marketing (MM provides the paid data)</li>
+              <li>Business-level P&amp;L reporting: not the Media Manager's job</li>
+              <li>Email campaign reporting: owned by the Digital Marketing Manager</li>
+              <li>Organic social reporting: owned by the Digital Marketing Manager</li>
+              <li>Full post-campaign report: owned by the Head of Marketing (the Media Manager provides the paid data)</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s5-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Maintain Data Studio dashboard</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>2. Pull weekly performance data</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>3. Compile &amp; share weekly report</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>Head of Marketing</td></tr>
-          <tr><td>4. Submit post-campaign paid data to HoM</td><td>Media Manager</td><td>Head of Marketing</td><td>—</td><td>—</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s5-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Every Monday morning, pull the previous week's performance data from Meta, Google, and TikTok and refresh the Google Data Studio dashboard.</li>
-          <li>Review the data: compare ROAS, CTR, CPM, CPC, and conversion rate against the prior week and against the quarterly targets from the media plan.</li>
-          <li>Flag any metric that moved more than 20% week-on-week — note the likely cause and proposed action.</li>
-          <li>Share the weekly report with the Head of Marketing by end of day Monday. The report should include: channel summary table, top-performing creatives, key trends, and any recommended actions.</li>
-          <li>Post-campaign: within 2 days of each campaign window closing, compile paid media performance data (spend, ROAS, CTR, conversions, CPA, top creatives) and submit to the Head of Marketing.</li>
-        </ol>
       </div>
 
       <div class="card" id="s5-diagram">
@@ -1397,12 +1132,12 @@
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
               <div class="field"><span class="label">Deadline:</span> Every Monday, end of day</div>
-              <p>Every Monday: pull the previous week's data and refresh the dashboard. Write a short weekly report (a summary doc or email is acceptable) that covers:</p>
+              <p>Every Monday: pull last week's data and refresh the dashboard. Write a short weekly report (a summary doc or email is fine) covering:</p>
               <ul class="plain">
-                <li><strong>Channel performance table</strong> — ROAS, CTR, CPM, CPC, conversion rate vs. target</li>
-                <li><strong>Top-performing creatives</strong> — highest CTR or ROAS assets from the week</li>
-                <li><strong>Key trends</strong> — what improved, what declined, and why</li>
-                <li><strong>Recommended actions</strong> — specific, actionable items for the coming week</li>
+                <li><strong>Channel table</strong>: ROAS, CTR, CPM, CPC, and conversion rate vs. target</li>
+                <li><strong>Top creatives</strong>: the assets with the best CTR or ROAS this week</li>
+                <li><strong>Key trends</strong>: what got better, what got worse, and why</li>
+                <li><strong>Next steps</strong>: clear actions for the coming week</li>
               </ul>
               <p>Share the report and dashboard link with the Head of Marketing.</p>
             </div>
@@ -1415,32 +1150,11 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Handoff to:</span> <span class="badge badge-hom">Head of Marketing</span></div>
-              <p>Within 2 days of each campaign window closing, compile and submit the following paid media data to the Head of Marketing: total spend, ROAS per channel, total conversions, CPA, CTR, top-performing creatives, and a brief narrative on what worked and what to do differently next time.</p>
+              <p>Within 2 days of each campaign ending, send this paid media data to the Head of Marketing: total spend, ROAS per channel, total sales, CPA, CTR, top creatives, and a short note on what worked and what to do differently next time.</p>
             </div>
           </div>
 
         </div>
-      </div>
-
-      <div class="card" id="s5-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Situation</th><th>Action</th></tr>
-          <tr><td>Google Data Studio connector breaks and data does not refresh</td><td>Notify HoM immediately. Pull data manually from each platform and share a temporary summary. Resolve the connector issue within 24 hours.</td></tr>
-          <tr><td>Weekly report is late due to public holiday or absence</td><td>If Monday is a public holiday, submit by the next business day. If the MM is on leave, arrange cover with the Head of Marketing in advance — the report cadence must not be missed.</td></tr>
-          <tr><td>Platform data is inconsistent between platforms and Analytics</td><td>Use Google Analytics as the source of truth for on-site conversions. Note the discrepancy in the report with a brief explanation (attribution model differences, ad blocker impact, etc.).</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s5-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Weekly report submitted on time</td><td>Every Monday by EOD</td><td>Report submission timestamp</td></tr>
-          <tr><td>Dashboard last-updated date</td><td>Refreshed every Monday morning</td><td>Data Studio last-refresh timestamp</td></tr>
-          <tr><td>Post-campaign data submitted on time</td><td>Within 2 days of campaign end</td><td>Submission date vs. campaign end date</td></tr>
-          <tr><td>ROAS vs. quarterly target (weekly tracking)</td><td>At or above target — flag if below for 3 consecutive days</td><td>Data Studio / platform reporting</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s5-related">
@@ -1460,57 +1174,29 @@
     <!-- ================= SECTION 6: WEEKLY CREATIVE PERFORMANCE SYNC ================= -->
     <div class="tab-content" id="section6">
 
-      <div class="card" id="s6-purpose">
-        <h2>Purpose</h2>
-        <p>This process ensures paid channel performance is reviewed weekly in a structured session between the Media Manager, eCommerce Managers, and Head of Marketing — surfacing creative fatigue signals, optimisation opportunities, and campaign-level insights before they become performance problems. Creative refresh needs identified in the sync are communicated to the Digital Marketing Manager by the eCommerce Manager, keeping the DMM briefed without adding another recurring meeting to their schedule.</p>
-      </div>
-
       <div class="card" id="s6-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Weekly 30-minute sync between Media Manager, eCommerce Managers, and Head of Marketing</li>
-              <li>MM prepares creative performance data ahead of each sync (CTR, frequency, CPM per creative)</li>
-              <li>Identifying creatives with consistent 2-week CTR decline or frequency above 3 — these trigger a formal creative refresh request</li>
-              <li>eCommerce Manager agrees the refresh timeline in the sync and subsequently briefs the DMM</li>
-              <li>Following up on previously agreed refresh requests</li>
+              <li>Weekly 30-minute sync between the Media Manager, eCommerce Managers, and Head of Marketing</li>
+              <li>The Media Manager prepares creative performance data before each sync (CTR, frequency, CPM per creative)</li>
+              <li>Finding creatives where CTR has dropped for 2 weeks in a row, or frequency is above 3. These trigger a formal creative refresh request</li>
+              <li>The eCommerce Manager agrees the refresh timeline in the sync and then briefs the Digital Marketing Manager</li>
+              <li>Following up on refresh requests agreed earlier</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Creative production decisions — owned by the Digital Marketing Manager</li>
-              <li>Strategic creative direction — owned by the Head of Marketing</li>
-              <li>Organic content planning — owned by the Digital Marketing Manager</li>
-              <li>Budget decisions triggered by creative fatigue — require HoM approval (see Section 4)</li>
+              <li>Creative production decisions: owned by the Digital Marketing Manager</li>
+              <li>Creative direction: owned by the Head of Marketing</li>
+              <li>Organic content planning: owned by the Digital Marketing Manager</li>
+              <li>Budget decisions caused by tired creative: need Head of Marketing approval (see Section 4)</li>
             </ul>
           </div>
         </div>
-      </div>
-
-      <div class="card" id="s6-raci">
-        <h2>RACI Matrix</h2>
-        <table class="data">
-          <tr><th>Step</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr>
-          <tr><td>1. Prepare creative performance data</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>2. Identify fatigue signals</td><td>Media Manager</td><td>Media Manager</td><td>—</td><td>—</td></tr>
-          <tr><td>3. Run weekly sync</td><td>Media Manager</td><td>Media Manager</td><td>eCommerce Manager, Head of Marketing</td><td>—</td></tr>
-          <tr><td>4. Agree refresh timeline &amp; brief DMM</td><td>eCommerce Manager</td><td>eCommerce Manager</td><td>Media Manager</td><td>Digital Marketing Manager</td></tr>
-          <tr><td>5. Follow up on refresh actions</td><td>Media Manager</td><td>Media Manager</td><td>eCommerce Manager</td><td>—</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s6-flow">
-        <h2>Process Flow</h2>
-        <ol class="plain">
-          <li>Before the weekly sync, the Media Manager pulls CTR, frequency, and CPM for every active ad creative across Meta, Google, and TikTok.</li>
-          <li>Flag any creative with: (a) a consistent CTR decline over 2 consecutive weeks, or (b) ad frequency above 3 per week — these are formal fatigue signals.</li>
-          <li>In the weekly 30-minute sync with the eCommerce Managers and Head of Marketing, share the creative performance data. Walk through flagged creatives and their metrics.</li>
-          <li>The eCommerce Manager agrees the refresh timeline in the sync and commits to briefing the Digital Marketing Manager on what needs to be refreshed and by when. The Media Manager documents the agreed actions in ClickUp.</li>
-          <li>In the following week's sync, check if agreed refreshes were delivered. If a creative refresh was not delivered by the agreed date and the flagged creative is still running, escalate to the Head of Marketing.</li>
-        </ol>
       </div>
 
       <div class="card" id="s6-diagram">
@@ -1584,8 +1270,8 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <div class="field"><span class="label">When:</span> Day before or morning of the weekly sync</div>
-              <p>Pull CTR, frequency, CPM, and impressions for every active ad creative across Meta, Google, and TikTok. Organise by channel and creative, with week-on-week comparison. This data is the agenda for the sync — do not run the sync without it.</p>
+              <div class="field"><span class="label">When:</span> The day before, or the morning of, the weekly sync.</div>
+              <p>Pull CTR, frequency, CPM, and impressions for every live ad creative across Meta, Google, and TikTok. Sort by channel and creative, with a week-on-week comparison. This data is the agenda. Don't run the sync without it.</p>
             </div>
           </div>
 
@@ -1596,12 +1282,12 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <p>A creative is considered fatigued and triggers a formal refresh request when either of the following conditions is met:</p>
+              <p>A creative counts as tired and triggers a formal refresh request when either of these is true:</p>
               <ul class="plain">
-                <li><strong>CTR decline:</strong> CTR has dropped for 2 consecutive weeks with no recovery</li>
-                <li><strong>High frequency:</strong> ad frequency has exceeded 3 per week for the target audience</li>
+                <li><strong>CTR drop:</strong> CTR has fallen for 2 weeks in a row with no recovery</li>
+                <li><strong>High frequency:</strong> the ad has been shown more than 3 times a week to the same audience</li>
               </ul>
-              <p>Creatives meeting these criteria are marked as "refresh required" in the performance data going into the sync.</p>
+              <p>Creatives that meet these rules are marked "refresh required" in the data for the sync.</p>
             </div>
           </div>
 
@@ -1635,33 +1321,11 @@
             </div>
             <div class="step-body">
               <div class="field"><span class="label">Owner:</span> <span class="badge badge-mm">Media Manager</span></div>
-              <p>At the start of each sync, check the status of previously agreed refresh requests. If a creative refresh was not delivered by the agreed date and the fatigued creative is still running on paid channels, escalate to the Head of Marketing. Do not silently continue running a fatigued creative beyond the agreed refresh date.</p>
+              <p>At the start of each sync, check the status of earlier refresh requests. If a refresh wasn't delivered by the agreed date and the tired creative is still running, escalate to the Head of Marketing. Don't keep running a tired creative past the agreed refresh date.</p>
             </div>
           </div>
 
         </div>
-      </div>
-
-      <div class="card" id="s6-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Situation</th><th>Action</th></tr>
-          <tr><td>An eCommerce Manager or the Head of Marketing is unavailable for the weekly sync</td><td>Reschedule within the same week — do not skip. If a recurring pattern emerges, flag to the Head of Marketing to protect the sync cadence.</td></tr>
-          <tr><td>Multiple creatives are fatigued at the same time and the DMM cannot refresh all of them at once</td><td>Prioritise by highest spend exposure first. Agree a phased refresh timeline with the eCommerce Manager (who briefs the DMM) and confirm with the Head of Marketing. Reduce budget on the most fatigued creatives in the interim.</td></tr>
-          <tr><td>A creative shows CTR decline but frequency is low — could be seasonal or audience saturation rather than creative fatigue</td><td>Note it as "under observation" rather than issuing a formal refresh request. If the decline continues for a third week, issue the refresh request. Apply context before triggering the process.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s6-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Weekly sync held (MM + eComm Managers + HoM)</td><td>Every week without exception</td><td>Calendar / meeting log</td></tr>
-          <tr><td>Refresh requests documented in ClickUp</td><td>100% of flagged creatives logged with agreed delivery date</td><td>ClickUp task log</td></tr>
-          <tr><td>eCommerce Manager briefs DMM on time</td><td>Within 24 hours of the sync</td><td>ClickUp task creation date vs. sync date</td></tr>
-          <tr><td>Refresh delivered on time</td><td>By the agreed date</td><td>ClickUp task completion date vs. agreed date</td></tr>
-          <tr><td>Ad frequency per creative</td><td>≤3 per week before refresh is triggered</td><td>Platform frequency reports</td></tr>
-        </table>
       </div>
 
       <div class="card" id="s6-related">
@@ -1679,37 +1343,31 @@
     <!-- ================= SECTION 7: WEEKLY PERFORMANCE CHECK-IN ================= -->
     <div class="tab-content" id="section7">
 
-      <div class="card" id="s7-purpose">
-        <h2>Purpose</h2>
-        <p>This meeting exists so the Media Manager gives the eCommerce Manager a clear, structured view of paid media performance every week — what campaigns are producing results, what is not, where money was spent, what the data says about landing pages and conversion, and what decisions need to be made. It is a 1-hour working session, not a status update. The outcome is a shared understanding of performance and a list of agreed actions for the following week.</p>
-        <div class="quote">This is distinct from the Section 6 Creative Performance Sync — that meeting is about creative refresh decisions. This one is about commercial performance: spend, efficiency, conversion, and ROI.</div>
-      </div>
-
       <div class="card" id="s7-scope">
         <h2>Scope</h2>
         <div class="scope-cols">
           <div>
             <h4>In Scope</h4>
             <ul class="plain">
-              <li>Weekly paid media performance review across Meta, Google, and TikTok</li>
-              <li>Budget pacing — spend to date vs monthly budget allocation per brand</li>
-              <li>Campaign-level ROAS, CPC, CTR, CPM, and frequency</li>
-              <li>Landing page traffic analysis — which pages users arrive on, where they drop off</li>
-              <li>CRO flag-raising — pages with poor conversion rates that need attention</li>
-              <li>Observed AOV and conversion rate vs expected targets</li>
+              <li>Weekly paid media review across Meta, Google, and TikTok</li>
+              <li>Budget pacing: spend so far vs. monthly budget for each brand</li>
+              <li>Campaign ROAS, CPC, CTR, CPM, and frequency</li>
+              <li>Landing page traffic: which pages people arrive on and where they drop off</li>
+              <li>Raising CRO flags: pages with low conversion that need attention</li>
+              <li>Actual AOV and conversion rate vs. targets</li>
               <li>Ad quality and relevance scores</li>
-              <li>Scale / pause / test decisions for the following week</li>
-              <li>Brands covered: <strong>Shortcutx</strong> and <strong>Tradishot</strong> (Solulu Beauty to be added in a future phase)</li>
+              <li>Scale / pause / test decisions for next week</li>
+              <li>Brands covered: <strong>Shortcutx</strong> and <strong>Tradishot</strong> (Solulu Beauty to be added later)</li>
             </ul>
           </div>
           <div>
             <h4>Out of Scope</h4>
             <ul class="plain">
-              <li>Creative refresh decisions — handled in Section 6 (Weekly Creative Performance Sync)</li>
+              <li>Creative refresh decisions: handled in Section 6 (Weekly Creative Performance Sync)</li>
               <li>Campaign brief or concept development</li>
-              <li>Shopee marketplace performance — tracked separately by eCommerce Manager</li>
+              <li>Shopee marketplace performance: tracked separately by the eCommerce Manager</li>
               <li>KOL or content decisions</li>
-              <li>Unit economics modelling — covered in Section 1 pre-plan sign-off process</li>
+              <li>Numbers check for campaigns: covered in the Section 1 sign-off process</li>
             </ul>
           </div>
         </div>
@@ -1722,33 +1380,33 @@
           <tr>
             <td><span class="badge badge-mm">Media Manager</span></td>
             <td>Required — meeting lead</td>
-            <td>Prepares and presents all data. Drives the agenda. Proposes scale / pause / test decisions. Records action items.</td>
+            <td>Prepares and presents all data. Leads the agenda. Suggests scale / pause / test decisions. Records action items.</td>
           </tr>
           <tr>
             <td><span class="badge badge-em">eCommerce Manager</span></td>
             <td>Required</td>
-            <td>Provides marketplace context (platform sales, conversion signals from Shopee). Validates AOV observations. Confirms or challenges proposed actions based on ground-level eCommerce data. Owns CRO flags that go to the website or product listing.</td>
+            <td>Gives marketplace context (platform sales, Shopee conversion signals). Checks AOV observations. Agrees with or challenges suggested actions using eCommerce data. Owns CRO flags for the website or product listings.</td>
           </tr>
         </table>
-        <p class="note" style="margin-top:1rem;">Head of Marketing is <em>not</em> a standing attendee. The MM escalates decisions that exceed authority or budget thresholds to HoM separately after the check-in.</p>
+        <p class="note" style="margin-top:1rem;">The Head of Marketing is <em>not</em> a regular attendee. The Media Manager escalates decisions beyond their authority or budget limits to the Head of Marketing separately after the check-in.</p>
       </div>
 
       <div class="card" id="s7-prep">
         <h2>Pre-Meeting Preparation</h2>
-        <p>The Media Manager must pull and organise the following data <strong>before the meeting starts</strong>. Do not arrive at the check-in without this ready. Allow at least 45–60 minutes of prep time before the meeting.</p>
+        <p>The Media Manager must pull and organise this data <strong>before the meeting starts</strong>. Don't arrive without it. Allow at least 45–60 minutes of prep time.</p>
 
         <h3>For Each Brand (Shortcutx &amp; Tradishot)</h3>
         <table class="data">
           <tr><th>Data Point</th><th>Where to Pull From</th><th>What to Note</th></tr>
-          <tr><td>Total spend for the week</td><td>Meta Ads Manager / Google Ads / TikTok Ads Manager</td><td>Split by platform. Flag if pacing is ahead or behind monthly budget.</td></tr>
-          <tr><td>Budget remaining this month</td><td>Budget tracker (Section 4 process)</td><td>How many weeks left and how much remaining — is pacing sustainable?</td></tr>
-          <tr><td>ROAS by campaign</td><td>Ads Manager — campaign view</td><td>Top 3 performing campaigns. Bottom 3. Flag anything below the ROAS threshold.</td></tr>
-          <tr><td>CPC, CTR, CPM, Frequency</td><td>Ads Manager — ad set / ad level</td><td>Frequency above 3 = creative fatigue risk. Flag for Section 6 if confirmed.</td></tr>
-          <tr><td>Conversion rate (website)</td><td>GA4 / Google Data Studio</td><td>Overall CVR for the week. Compare to prior week and to the monthly average.</td></tr>
-          <tr><td>Top landing pages by sessions</td><td>GA4 → Landing Pages report</td><td>Which pages paid traffic arrives at. Note bounce rates and exit rates per page.</td></tr>
-          <tr><td>Conversion rate by landing page</td><td>GA4 → Landing Pages + Goals</td><td>Flag pages with high traffic but low CVR — these are CRO candidates.</td></tr>
-          <tr><td>Observed AOV</td><td>Shopify Analytics or GA4 E-commerce</td><td>Compare to target AOV. Note any deviation and possible cause (promo, product mix, bundle uptake).</td></tr>
-          <tr><td>Ad quality / relevance scores</td><td>Meta: Ad relevance diagnostics. Google: Quality Score. TikTok: Creative performance ranking.</td><td>Flag any ad showing Below Average across quality, engagement, or conversion ranking.</td></tr>
+          <tr><td>Total spend for the week</td><td>Meta Ads Manager / Google Ads / TikTok Ads Manager</td><td>Split by platform. Flag if pacing is ahead or behind the monthly budget.</td></tr>
+          <tr><td>Budget remaining this month</td><td>Budget tracker (Section 4 process)</td><td>How many weeks are left and how much budget remains. Can we keep this pace?</td></tr>
+          <tr><td>ROAS by campaign</td><td>Ads Manager — campaign view</td><td>Top 3 campaigns and bottom 3. Flag anything below the ROAS threshold.</td></tr>
+          <tr><td>CPC, CTR, CPM, Frequency</td><td>Ads Manager — ad set / ad level</td><td>Frequency above 3 means the creative may be tired. Flag for Section 6 if confirmed.</td></tr>
+          <tr><td>Conversion rate (website)</td><td>GA4 / Google Data Studio</td><td>Overall CVR for the week. Compare to last week and the monthly average.</td></tr>
+          <tr><td>Top landing pages by sessions</td><td>GA4 → Landing Pages report</td><td>Which pages paid traffic lands on. Note bounce and exit rates per page.</td></tr>
+          <tr><td>Conversion rate by landing page</td><td>GA4 → Landing Pages + Goals</td><td>Flag pages with lots of traffic but low CVR. These are CRO candidates.</td></tr>
+          <tr><td>Observed AOV</td><td>Shopify Analytics or GA4 E-commerce</td><td>Compare to target AOV. Note any gap and likely cause (promo, product mix, bundle uptake).</td></tr>
+          <tr><td>Ad quality / relevance scores</td><td>Meta: Ad relevance diagnostics. Google: Quality Score. TikTok: Creative performance ranking.</td><td>Flag any ad rated Below Average for quality, engagement, or conversion.</td></tr>
         </table>
 
         <h3 style="margin-top:1.5rem;">Before You Walk In — Checklist</h3>
@@ -1768,7 +1426,7 @@
 
       <div class="card" id="s7-snapshot">
         <h2>Data Snapshot Template</h2>
-        <p>Bring this table to the meeting — one column per brand, filled in before you arrive. It gives attendees a shared view in the first 2 minutes of each brand's segment without needing to navigate dashboards live.</p>
+        <p>Bring this table to the meeting, one column per brand, filled in before you arrive. It gives everyone a shared view in the first 2 minutes of each brand's segment, without opening dashboards live.</p>
         <table class="data">
           <tr>
             <th>Metric</th>
@@ -1801,14 +1459,14 @@
 
       <div class="card" id="s7-agenda">
         <h2>Meeting Agenda</h2>
-        <p>Total: 1 hour. MM leads throughout. eCommerce Manager should come prepared with platform-side context (Shopee performance, fulfilment signals, any product issues affecting conversion).</p>
+        <p>Total: 1 hour. The Media Manager leads throughout. The eCommerce Manager should bring platform context (Shopee performance, fulfilment signals, any product issues affecting conversion).</p>
         <table class="data">
           <tr><th style="width:14%;">Time</th><th style="width:22%;">Segment</th><th>What Gets Covered</th><th style="width:18%;">Who Leads</th></tr>
 
           <tr style="background:var(--blue-light);">
             <td><strong>0:00 – 0:05</strong></td>
             <td><strong>Opening</strong></td>
-            <td>Quick recap of last week's agreed actions — what was done, what is still open. Flag any carry-overs that affect this week's plan.</td>
+            <td>Quick recap of last week's actions: what's done, what's still open. Flag anything carried over that affects this week.</td>
             <td>MM</td>
           </tr>
 
@@ -1818,31 +1476,31 @@
           <tr>
             <td>0:05 – 0:08</td>
             <td>Spend &amp; Pacing</td>
-            <td>Total spend for the week by platform. Pacing against monthly budget — on track, ahead, or behind. Flag immediately if overpacing or underpacing significantly.</td>
+            <td>Total spend for the week by platform. Pacing vs. monthly budget: on track, ahead, or behind. Flag straight away if pacing is well over or under.</td>
             <td>MM presents</td>
           </tr>
           <tr>
             <td>0:08 – 0:16</td>
             <td>Campaign Performance</td>
-            <td>Walk through the data snapshot: overall ROAS, top 3 performing campaigns (name, spend, ROAS), bottom 3 (name, spend, ROAS). Identify what to scale, what to pause, what to watch. Note any campaigns approaching budget cap.</td>
+            <td>Go through the data snapshot: overall ROAS, top 3 campaigns (name, spend, ROAS), bottom 3 (name, spend, ROAS). Decide what to scale, pause, or watch. Note any campaign close to its budget cap.</td>
             <td>MM presents / eCM validates</td>
           </tr>
           <tr>
             <td>0:16 – 0:21</td>
             <td>Landing Pages &amp; CRO</td>
-            <td>Which pages paid traffic is arriving at. Sessions and bounce rate per landing page. Conversion rate by page — flag any page with high traffic but poor CVR as a CRO candidate. Agree whether the flag goes to the DMM or needs further investigation first.</td>
+            <td>Which pages paid traffic lands on. Sessions and bounce rate per landing page. Conversion rate by page. Flag any page with high traffic but low CVR as a CRO candidate. Agree whether the flag goes to the Digital Marketing Manager or needs more checking first.</td>
             <td>MM presents / eCM discusses</td>
           </tr>
           <tr>
             <td>0:21 – 0:26</td>
             <td>Key Metrics: CVR · AOV · Ad Quality</td>
-            <td>Overall website conversion rate vs prior week and target. Observed AOV vs target — note if promo or bundle mechanics are distorting it. Ad quality / relevance scores — flag any Below Average rating and discuss whether it is a creative, audience, or landing page problem.</td>
+            <td>Overall website conversion rate vs. last week and target. Actual AOV vs. target, noting if promo or bundle offers are skewing it. Ad quality scores: flag any Below Average rating and discuss whether the problem is the creative, the audience, or the landing page.</td>
             <td>MM presents / eCM validates AOV</td>
           </tr>
           <tr>
             <td>0:26 – 0:30</td>
             <td>Decisions</td>
-            <td>Agree actions: campaigns to scale (increase budget), campaigns to pause, new tests to set up, CRO pages to action. All decisions are noted with an owner and a deadline. Decisions that require budget changes above the MM's authority are flagged to HoM post-meeting.</td>
+            <td>Agree actions: campaigns to scale (more budget), campaigns to pause, new tests, and CRO pages to fix. Note an owner and deadline for each. Decisions needing budget changes above the Media Manager's authority go to the Head of Marketing after the meeting.</td>
             <td>MM + eCM joint</td>
           </tr>
 
@@ -1852,13 +1510,13 @@
           <tr>
             <td>0:30 – 0:33</td>
             <td>Spend &amp; Pacing</td>
-            <td>Same structure as Shortcutx — total spend by platform, pacing vs budget.</td>
+            <td>Same structure as Shortcutx: total spend by platform, pacing vs. budget.</td>
             <td>MM presents</td>
           </tr>
           <tr>
             <td>0:33 – 0:41</td>
             <td>Campaign Performance</td>
-            <td>ROAS overview, top and bottom campaigns, scale/pause/watch decisions.</td>
+            <td>ROAS overview, top and bottom campaigns, scale / pause / watch decisions.</td>
             <td>MM presents / eCM validates</td>
           </tr>
           <tr>
@@ -1870,7 +1528,7 @@
           <tr>
             <td>0:46 – 0:51</td>
             <td>Key Metrics: CVR · AOV · Ad Quality</td>
-            <td>CVR vs prior week and target. AOV vs target. Ad quality scores.</td>
+            <td>CVR vs. last week and target. AOV vs. target. Ad quality scores.</td>
             <td>MM presents / eCM validates AOV</td>
           </tr>
           <tr>
@@ -1883,49 +1541,24 @@
           <tr style="background:var(--blue-light);">
             <td><strong>0:55 – 1:00</strong></td>
             <td><strong>Wrap-Up</strong></td>
-            <td>Read back all action items — owner, deadline, and expected outcome. Confirm the date and time of next week's check-in. Flag anything that needs to go to HoM before next week.</td>
+            <td>Read back all action items: owner, deadline, and expected result. Confirm the date and time of next week's check-in. Flag anything that needs to go to the Head of Marketing before next week.</td>
             <td>MM</td>
           </tr>
         </table>
 
-        <div class="quote" style="margin-top:1rem;">When Solulu Beauty is added: extend the meeting to 1h15 and allocate 20 minutes per brand (Shortcutx, Tradishot, Solulu) with a 5-minute opening and 10-minute wrap-up. The structure per brand stays identical.</div>
+        <div class="quote" style="margin-top:1rem;">When Solulu Beauty is added, extend the meeting to 1h15 and give each brand (Shortcutx, Tradishot, Solulu) 20 minutes, with a 5-minute opening and 10-minute wrap-up. The structure per brand stays the same.</div>
       </div>
 
       <div class="card" id="s7-postmtg">
         <h2>Post-Meeting Actions</h2>
         <table class="data">
           <tr><th>Action</th><th>Owner</th><th>Deadline</th></tr>
-          <tr><td>Send meeting summary with all agreed action items to eCommerce Manager</td><td>Media Manager</td><td>Same day, by end of business</td></tr>
-          <tr><td>Update ClickUp with each action item — owner, brand, deadline, and context</td><td>Media Manager</td><td>Same day, by end of business</td></tr>
-          <tr><td>Implement campaign changes agreed in the meeting (scale / pause / budget shifts)</td><td>Media Manager</td><td>Within 24 hours of the meeting</td></tr>
-          <tr><td>Escalate any decisions that require HoM sign-off (budget threshold exceedance, campaign pauses with significant commercial impact)</td><td>Media Manager</td><td>Same day</td></tr>
-          <tr><td>Route CRO flags to the Digital Marketing Manager with a brief explaining which page, the CVR issue, and the traffic volume affected</td><td>Media Manager</td><td>Within 24 hours</td></tr>
-          <tr><td>Flag creative fatigue signals (frequency above 3) to the Section 6 Weekly Creative Performance Sync for the following week</td><td>Media Manager</td><td>Added to Section 6 prep before next sync</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s7-exceptions">
-        <h2>Exceptions &amp; Edge Cases</h2>
-        <table class="data">
-          <tr><th>Situation</th><th>Action</th></tr>
-          <tr><td>eCommerce Manager cannot attend a week</td><td>MM sends the completed data snapshot and a written summary of proposed actions. eCM reviews async and replies with approvals or pushback within 24 hours. Do not delay campaign decisions waiting for a response beyond 24 hours.</td></tr>
-          <tr><td>A campaign requires an immediate budget decision mid-week (e.g. a top performer is running out of budget and ROAS is strong)</td><td>MM acts on it within their authority limit, then flags at the check-in as a decision already made. If it exceeds the authority limit, MM raises it with HoM directly — does not wait for the weekly check-in.</td></tr>
-          <tr><td>Data is unavailable or incomplete for one brand</td><td>MM flags at the start of that brand's segment, presents what is available, notes what is missing and why, and carries the gap forward to next week. Do not skip the segment — discuss what is available.</td></tr>
-          <tr><td>A major performance drop is discovered in prep (not a weekly trend — a sudden crash)</td><td>Do not wait for the check-in. Alert eCommerce Manager and HoM immediately. Use the check-in to debrief and agree on recovery actions.</td></tr>
-          <tr><td>A new campaign launches mid-week</td><td>Include it in the check-in with a note that data is too early to be actionable. Monitor for the following week before making scale/pause decisions — do not optimise within 3 days of launch.</td></tr>
-        </table>
-      </div>
-
-      <div class="card" id="s7-metrics">
-        <h2>Metrics</h2>
-        <table class="data">
-          <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
-          <tr><td>Check-in held on schedule</td><td>Every week, no more than 1 skip per month</td><td>Calendar / ClickUp attendance log</td></tr>
-          <tr><td>Data snapshot prepared before the meeting</td><td>100% of weeks — MM arrives with all rows filled in</td><td>Snapshot shared with eCM before the meeting starts</td></tr>
-          <tr><td>Action items recorded and sent same day</td><td>100%</td><td>ClickUp task creation timestamp vs meeting date</td></tr>
-          <tr><td>Campaign changes implemented within 24 hours</td><td>100% of agreed changes</td><td>Ads Manager change log vs meeting date</td></tr>
-          <tr><td>CRO flags actioned within the week</td><td>Flagged to DMM within 24 hours; DMM response within 48 hours</td><td>ClickUp task timestamps</td></tr>
-          <tr><td>Meeting duration</td><td>No more than 60 minutes (75 minutes once Solulu is added)</td><td>Calendar block end time vs actual end time</td></tr>
+          <tr><td>Send the meeting summary with all agreed actions to the eCommerce Manager</td><td>Media Manager</td><td>Same day, by end of business</td></tr>
+          <tr><td>Update ClickUp with each action: owner, brand, deadline, and context</td><td>Media Manager</td><td>Same day, by end of business</td></tr>
+          <tr><td>Make the campaign changes agreed in the meeting (scale / pause / budget shifts)</td><td>Media Manager</td><td>Within 24 hours of the meeting</td></tr>
+          <tr><td>Escalate decisions that need Head of Marketing sign-off (going over budget limits, pausing campaigns with a big commercial impact)</td><td>Media Manager</td><td>Same day</td></tr>
+          <tr><td>Send CRO flags to the Digital Marketing Manager with a short brief: which page, the CVR issue, and how much traffic is affected</td><td>Media Manager</td><td>Within 24 hours</td></tr>
+          <tr><td>Flag tired creative (frequency above 3) to next week's Section 6 Weekly Creative Performance Sync</td><td>Media Manager</td><td>Added to Section 6 prep before the next sync</td></tr>
         </table>
       </div>
 
@@ -1961,5 +1594,6 @@
   }
 </script>
 
+<script src="theme.js"></script>
 </body>
 </html>

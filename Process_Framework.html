@@ -322,11 +322,12 @@
     .collab-item ul li { margin-bottom: 5px; }
   }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
 <header class="top">
-  <a href="index.html">&larr; All roles</a>
+  <a href="index.html">&larr; All documents</a>
   <h1>How We Work — Process Framework</h1>
   <p>This document captures how the team operates across all projects and campaigns: the five stages every initiative passes through, who owns what at each stage, the key approval gates, and how it all plays out in a concrete monthly example.</p>
 </header>
@@ -383,13 +384,12 @@
           <div class="stage-num">Stage 2</div>
           <div class="stage-name">Plan</div>
           <div class="stage-lead">
-            <span class="badge badge-bm">Brand Manager</span>
-            <span class="badge badge-ecm">eCommerce Manager</span>
             <span class="badge badge-dmm">Digital Marketing Manager</span>
+            <span class="badge badge-ecm">eCommerce Manager</span>
           </div>
           <ul>
-            <li>Brand Manager plans campaign: timeline, channels, deliverables</li>
-            <li>Brand Manager issues brief to all executing teams</li>
+            <li>Digital Marketing Manager plans campaign: timeline, channels, deliverables</li>
+            <li>Digital Marketing Manager issues brief to all executing teams</li>
             <li>eCommerce Manager plans quarterly calendar, registers platforms promos</li>
             <li>eCommerce Manager briefs Digital Marketing Manager + Media Manager</li>
             <li>Digital Marketing Manager plans EDM lineup &amp; segmentation</li>
@@ -487,14 +487,14 @@
       <tr>
         <td><strong>eCommerce campaign calendar &amp; mechanics</strong></td>
         <td><span class="badge badge-ecm" style="font-size:11px;">eCommerce Manager</span></td>
-        <td><span class="badge badge-bm" style="font-size:11px;">Brand Manager</span></td>
+        <td><span class="badge badge-hom" style="font-size:11px;">Head of Marketing</span></td>
         <td class="td-tool">Presentation / Google Doc</td>
         <td>1 week turnaround · Planned 1 quarter ahead</td>
       </tr>
       <tr>
         <td><strong>Monthly EDM lineup, segmentation &amp; drafts</strong></td>
         <td><span class="badge badge-dmm" style="font-size:11px;">Digital Marketing Manager</span></td>
-        <td><span class="badge badge-bm" style="font-size:11px;">Brand Manager</span></td>
+        <td><span class="badge badge-hom" style="font-size:11px;">Head of Marketing</span></td>
         <td class="td-tool">Google Doc → Google Drive</td>
         <td>Submitted by 3rd week of prior month</td>
       </tr>
@@ -513,7 +513,7 @@
         <td>Soft / light-touch — before handoff to Media Manager</td>
       </tr>
       <tr>
-        <td><strong>All marketing assets (social, packaging, EDMs, ads)</strong></td>
+        <td><strong>All marketing assets (social, packaging, ads)</strong></td>
         <td>Relevant creator</td>
         <td><span class="badge badge-bm" style="font-size:11px;">Brand Manager</span></td>
         <td class="td-tool">ClickUp / Google Drive</td>
@@ -522,7 +522,7 @@
       <tr>
         <td><strong>Ad budget changes</strong></td>
         <td><span class="badge badge-mm" style="font-size:11px;">Media Manager</span></td>
-        <td><span class="badge badge-bm" style="font-size:11px;">Brand Manager</span></td>
+        <td><span class="badge badge-hom" style="font-size:11px;">Head of Marketing</span></td>
         <td class="td-tool">—</td>
         <td>Required before any budget change is executed</td>
       </tr>
@@ -645,16 +645,16 @@
             </span>
           </div>
           <div class="step-row">
-            <span class="step-badge"><span class="badge badge-bm">Brand Manager</span></span>
-            <span class="step-text"><strong>Issues campaign brief to all teams</strong> — concept, timeline, deliverables, brand standards, and success criteria.
+            <span class="step-badge"><span class="badge badge-dmm">Digital Marketing Manager</span></span>
+            <span class="step-text"><strong>Plans the campaign and issues the brief to all teams</strong> — concept, timeline, deliverables, brand standards, and success criteria.
               <span class="note"><span class="flag flag-deadline">DEADLINE</span> Brief must be issued at least 2 weeks before the earliest asset deadline.</span>
               <span class="note"><span class="flag flag-tool">TOOL</span> ClickUp or Google Drive</span>
             </span>
           </div>
           <div class="step-row">
             <span class="step-badge"><span class="badge badge-ecm">eCommerce Manager</span></span>
-            <span class="step-text"><strong>Submits campaign calendar and mechanics for Brand Manager approval</strong> — platform registrations (Shopify, TikTok Shop, Shopee, Lazada), discount mechanics, GWP sourcing flag.
-              <span class="note"><span class="flag flag-gate">APPROVAL GATE</span> Brand Manager approval required before any platform registration or setup proceeds. Target: 1 week turnaround.</span>
+            <span class="step-text"><strong>Submits campaign calendar and mechanics for Head of Marketing approval</strong> — platform registrations (Shopify, TikTok Shop, Shopee, Lazada), discount mechanics, GWP sourcing flag.
+              <span class="note"><span class="flag flag-gate">APPROVAL GATE</span> Head of Marketing approval required before any platform registration or setup proceeds. Target: 1 week turnaround.</span>
             </span>
           </div>
           <div class="step-row">
@@ -700,8 +700,8 @@
           </div>
           <div class="step-row">
             <span class="step-badge"><span class="badge badge-dmm">Digital Marketing Manager</span></span>
-            <span class="step-text"><strong>Submits EDM lineup, segmentation rules, and drafts to Brand Manager for approval.</strong>
-              <span class="note"><span class="flag flag-gate">APPROVAL GATE</span> Brand Manager must approve before any EDM is scheduled or sent.</span>
+            <span class="step-text"><strong>Submits EDM lineup, segmentation rules, and drafts to Head of Marketing for approval.</strong>
+              <span class="note"><span class="flag flag-gate">APPROVAL GATE</span> Head of Marketing must approve before any EDM is scheduled or sent. (Brand Manager is not in this approval loop.)</span>
               <span class="note"><span class="flag flag-deadline">DEADLINE</span> Must be submitted and approved by 3rd week of Month X-1.</span>
               <span class="note"><span class="flag flag-tool">TOOL</span> Google Doc → Google Drive folder</span>
             </span>
@@ -714,7 +714,7 @@
           </div>
           <div class="step-row">
             <span class="step-badge"><span class="badge badge-ecm">eCommerce Manager</span></span>
-            <span class="step-text"><strong>Submits platform promo registrations</strong> (after Brand Manager approval on calendar) and begins configuring campaign mechanics on each platform — pricing, bundles, campaign pages.
+            <span class="step-text"><strong>Submits platform promo registrations</strong> (after Head of Marketing approval on calendar) and begins configuring campaign mechanics on each platform — pricing, bundles, campaign pages.
             </span>
           </div>
         </div>
@@ -902,5 +902,6 @@
   }
 </script>
 
+<script src="theme.js"></script>
 </body>
 </html>
