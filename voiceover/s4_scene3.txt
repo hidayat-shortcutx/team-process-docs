@@ -1,0 +1,1 @@
+Always hide, and don't delete, unless the platform forces it. Ban a user after three hides in thirty days, or straight away for one severe violation. If it looks like a coordinated attack, don't ban on your own. Escalate. Send the monthly moderation report by the fifth to the Digital Marketing Manager and Head of Marketing.

@@ -1,0 +1,1 @@
+Update each brand's campaign calendar from the upcoming campaigns file. Cross check your figures against each platform's dashboard. If a platform won't open, go ahead with what you have and add a note about the gap. When it's done, message the eCommerce Manager and the Head of Marketing on Slack or Teams with the link and a one line summary.

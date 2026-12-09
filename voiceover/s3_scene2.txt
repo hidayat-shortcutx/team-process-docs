@@ -1,0 +1,1 @@
+Every Monday from ten AM, pull last week's revenue from Shopify, Shopee, TikTok, and Lazada. Use net figures, after returns and cancellations, and only the platforms each brand sells on. Then add this week as a new stacked segment on each brand's chart. Start a new chart on the first of the month, and end it on the last day.
