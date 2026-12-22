@@ -1,0 +1,1 @@
+Every business day before ten, compare yesterday's spend to the daily target. If it's more than fifteen percent off, look into it. If ROAS is below target for three days in a row, tell the Head of Marketing with the cause and a proposed action.

@@ -1,0 +1,1 @@
+Publish on the live date. Then check links, text, display on desktop and mobile, that the old banner is gone, and load speed, in at least two browsers.

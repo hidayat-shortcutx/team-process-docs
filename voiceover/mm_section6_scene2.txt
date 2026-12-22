@@ -1,0 +1,1 @@
+Before the sync, pull CTR, frequency, CPM, and impressions for every live creative. A creative counts as tired if CTR has fallen two weeks in a row, or if it's shown more than three times a week to the same audience.
