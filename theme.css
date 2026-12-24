@@ -627,3 +627,26 @@ html { scroll-behavior: smooth; }
 .range li span { display: block; font: 400 12.5px/1.45 var(--sans); color: var(--muted); }
 .brand-note { font: 400 12.5px/1.5 var(--sans); color: var(--muted); margin: 20px 0 0; }
 @media (max-width: 860px) { .brand-main { grid-template-columns: 1fr; gap: 28px; } .range ul { grid-template-columns: 1fr; } .home-nav, .brand-wrap { padding: 0 20px; } }
+
+/* Compact brand intro: three cards in a row, products collapsed */
+.brand-wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: start; }
+.brand-block { border: 1.5px solid var(--ink) !important; border-top: 5px solid var(--red) !important; padding: 22px 22px 20px !important; background: var(--paper-2); }
+.brand-head { display: block; margin-bottom: 14px; }
+.brand-head h3 { font-size: 30px; margin-bottom: 8px; }
+.brand-main { display: block; }
+.brand-story p { font-size: 15px; margin-bottom: 16px; }
+.brand-story h4 { margin-bottom: 6px; }
+.brand-unique li { font-size: 13.5px; padding: 6px 0 6px 20px; }
+.brand-unique li::before { top: 13px; }
+.brand-focus { font-size: 13px; padding: 10px 14px; margin-bottom: 14px; }
+.brand-links { margin-bottom: 14px; }
+.brand-shop, .brand-soon { padding: 10px 12px; font-size: 11px; }
+details.brand-products { border-top: 2px solid var(--ink); padding-top: 12px; }
+details.brand-products summary { cursor: pointer; font: 700 12px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--red); list-style: none; display: flex; justify-content: space-between; }
+details.brand-products summary::-webkit-details-marker { display: none; }
+details.brand-products summary::after { content: '+'; font-size: 18px; line-height: .8; }
+details.brand-products[open] summary::after { content: '–'; }
+details.brand-products .range { margin-top: 16px; }
+details.brand-products .range ul { grid-template-columns: 1fr; }
+.brand-wrap .brand-note { grid-column: 1 / -1; margin: 4px 0 0; }
+@media (max-width: 960px) { .brand-wrap { grid-template-columns: 1fr; } }
