@@ -7,7 +7,8 @@ section1: [
 section2: [
  {q:"Which details do you collect once a creator agrees to receive the product?", o:["Name, contact, shipping address, and the format agreed","Only their email","Their rate card","Their follower count"], a:0, why:"Step 4. Also send them information about the product we are seeding."},
  {q:"Where do you put the creator's details so the product gets shipped?", o:["The warehouse shipping request form","ClickUp only","An email to the CEO","The Canva report"], a:0, why:"Step 5: insert their details in the warehouse shipping request form."},
- {q:"What do we ask creators to do when they post?", o:["Tag us, and add their affiliate link if they are a Shopee or TikTok affiliate","Follow a script","Post on our account","Wait for approval"], a:0, why:"Seeding is about authentic posts on their own profiles. These are not paid or barter KOLs, so the Influencer guideline doesn't apply."}],
+ {q:"What do we ask creators to do when they post?", o:["Tag us, and add their affiliate link if they are a Shopee or TikTok affiliate","Follow a script","Post on our account","Wait for approval"], a:0, why:"Seeding is about authentic posts on their own profiles. These are not paid or barter KOLs, so the Influencer guideline doesn't apply."},
+ {q:"Which product do you seed for Shortcutx each month?", o:["The monthly product focus, confirmed with the Digital Marketing Manager","Any product","The cheapest product","Whatever the creator asks for"], a:0, why:"Always check in first. For example, January 2027 is Deep Sleep."}],
 section3: [
  {q:"When do you pull the weekly sales data?", o:["Every Monday, from 10am","Every Friday","Daily at 6am","Monthly"], a:0, why:"Data may not be ready before then."},
  {q:"Which figure do you record?", o:["Net revenue/GMV after returns and cancellations","Gross revenue","Ad spend","Profit"], a:0, why:"Net, not gross."},
