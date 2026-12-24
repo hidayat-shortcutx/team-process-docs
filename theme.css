@@ -650,3 +650,17 @@ details.brand-products .range { margin-top: 16px; }
 details.brand-products .range ul { grid-template-columns: 1fr; }
 .brand-wrap .brand-note { grid-column: 1 / -1; margin: 4px 0 0; }
 @media (max-width: 960px) { .brand-wrap { grid-template-columns: 1fr; } }
+
+/* Brand cards on the home page, details on their own pages */
+.brand-card { display: block; text-decoration: none; color: var(--ink); background: var(--paper-2); border: 1.5px solid var(--ink); border-top: 5px solid var(--red); padding: 26px 24px 22px; transition: transform .25s, box-shadow .25s; }
+.brand-card:hover { transform: translateY(-4px); box-shadow: 6px 6px 0 var(--ink); }
+.brand-card h3 { font: 800 32px/1 var(--display); margin: 0 0 10px; letter-spacing: -.02em; }
+.brand-card .brand-tag { margin-bottom: 14px; }
+.brand-card .brand-line { font: 400 15px/1.55 var(--display); color: var(--ink-2); margin: 0 0 22px; }
+.brand-open { display: block; padding-top: 14px; border-top: 1.5px solid var(--ink); font: 700 12px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--red); }
+.brand-open i { font-style: normal; display: inline-block; transition: transform .25s; }
+.brand-card:hover .brand-open i { transform: translateX(5px); }
+.brand-detail { max-width: 1120px; margin: 36px auto 40px; padding: 0 32px; }
+.brand-detail-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; }
+.brand-products-full .range ul { grid-template-columns: 1fr 1fr; }
+@media (max-width: 860px) { .brand-detail-grid { grid-template-columns: 1fr; gap: 28px; } .brand-products-full .range ul { grid-template-columns: 1fr; } .brand-detail { padding: 0 20px; } }
